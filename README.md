@@ -19,3 +19,9 @@ Menu « Choisissez votre langue » : français et anglais actifs en version bêt
 Lumina sans drapeau, avec téléphone portable, montre intelligente et lunettes de communication ; toujours en phase avec l'éducation, droits de l'homme et droits de la terre (28 décembre 2026).
 
 Lumina reste visible en permanence sur toutes les pages, fond en légère trame tissée très fine (28 décembre 2026).
+
+Navigation réparée : tous les liens renseignés, retours accueil et page suivante ; version à écouter comme à la radio avec Lumina, pour malvoyants, non-lecteurs et conduite (28 décembre 2026).
+
+Annexes : bouton Bibliographie à compléter chapitre par chapitre, dictionnaire de la thèse, glossaire des sages de nos sciences et phrase de sagesse quotidienne ; calendrier mondial déchets textiles, teintures et consommation (28 décembre 2026).
+
+Lumina, L-U-M-I-N-A, chaussette animée qui suit les saisons ; date du jour tous les jours en haut du portail ; décor : boule blanche aux chaussettes remplies de sable, de riz ou d'haricots (28 décembre 2026).
