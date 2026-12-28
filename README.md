@@ -25,3 +25,5 @@ Navigation réparée : tous les liens renseignés, retours accueil et page suiva
 Annexes : bouton Bibliographie à compléter chapitre par chapitre, dictionnaire de la thèse, glossaire des sages de nos sciences et phrase de sagesse quotidienne ; calendrier mondial déchets textiles, teintures et consommation (28 décembre 2026).
 
 Lumina, L-U-M-I-N-A, chaussette animée qui suit les saisons ; date du jour tous les jours en haut du portail ; décor : boule blanche aux chaussettes remplies de sable, de riz ou d'haricots (28 décembre 2026).
+
+Petit tourniquet d'objets autour de la planète chaussette : camion, goutte d'eau, fil, teinture et petits symboles qui tournent autour de Lumina ; indications de navigation retirées (28 décembre 2026).
