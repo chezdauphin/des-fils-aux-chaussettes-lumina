@@ -100,3 +100,5 @@ Radio orale interactive pour non-voyants : petits boutons radio sur tous les tex
 Cas Kingly intégré explicitement, coquille « Glinky » corrigée : fiche complète en 7 niveaux ancrée en 02-chapitre-3, renvoi critique en 99-annexes, mentions « Avancé » et « Très bon » à dater et vérifier (28 décembre 2026).
 
 Lumina un peu plus grande, cercle avec ses satellites remis en place autour d'elle (29 décembre 2026).
+
+Navigation unique : double navigation retirée, une seule navigation principale conservée (29 décembre 2026).
