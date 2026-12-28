@@ -41,3 +41,5 @@ Lumina en premier, tout en haut de la page, avant la date et avant le titre (28 
 Cadrage doctoral inséré aux bons liens : problématique, QR1 à QR4, axes, corpus triparti, méthodologie triangulée ; trois plannings, une année maximum, présentation en janvier, soutenance en septembre (28 décembre 2026).
 
 Bibliographie indicative et évolutive : 31 références en quatre rubriques (usages et médiations ; anthropologie, gestes et vêtements ; philosophie des techniques, déchets et environnements ; histoire, psychologie et repères Paris Nanterre / ED 139), reliées aux chapitres, au dictionnaire et au glossaire des sages (28 décembre 2026).
+
+Fiches auteurs de la bibliographie : lien exact de chaque auteur avec la recherche sur la chaussette messagère, le fil du fils et les fils des fils (Perriault usages, marraines de guerre, trivialité, techniques du corps, chaîne opératoire, actant, objet transitionnel), sous chaque référence et reliées aux chapitres (28 décembre 2026).
