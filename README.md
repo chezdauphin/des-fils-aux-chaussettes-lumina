@@ -7,3 +7,5 @@ Site : https://chezdauphin.github.io/des-fils-aux-chaussettes-lumina/
 Banque d'images du corpus : 34 images, doublons retirés — archives, tissage et gestes, matières et environnement (Bangladesh, Ghana, pesticides, atlas eau/minéraux, souveraineté numérique, métaux critiques), chaussettes et récits, Lumina.
 
 Lumina tricote des chaussettes (correction du 28 décembre 2026).
+
+Version française signalée par le drapeau français en haut de page (28 décembre 2026).
