@@ -66,3 +66,5 @@ Boutons réduits avec icônes comme avant pour éviter les chevauchements sur t�
 Titre simplifié : « Thèse », en lien ; l'ancien titre « la chaussette messagère » retiré du titre (28 décembre 2026).
 
 Ajouts à l'arborescence sans déconstruire l'existant : accueil préambule et pacte de lecture (le fil qui abrite plutôt que le fil qui désordonne), Partie I « Du fil tisseur à l'information codée » (Leroi-Gourhan, métier Jacquard et cartes perforées, du textile au calcul et à l'IA), Partie II actualisation 2026 raccommodage et réseaux sociaux chinois, Partie III ouverture IA et NoScience, ressources séparées : fiches d'auteurs, sitographie institutionnelle (Refashion, ADEME, Eurostat) et table des illustrations (Gallica/BnF, V&A, Vindolanda, CNAM, Science Museum, Wikimedia Commons) (28 décembre 2026).
+
+Organisation logique vérifiée : liens renseignés et contrôlés, chevauchements évités, pages sans contenu marquées « notes à venir » (28 décembre 2026).
