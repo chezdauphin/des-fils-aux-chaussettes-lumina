@@ -70,3 +70,5 @@ Ajouts à l'arborescence sans déconstruire l'existant : accueil préambule et p
 Organisation logique vérifiée : liens renseignés et contrôlés, chevauchements évités, pages sans contenu marquées « notes à venir » (28 décembre 2026).
 
 Traduction anglaise complète de tous les textes, automatique au choix de la langue English (28 décembre 2026).
+
+Maquette du manuscrit recentrée dans l'arborescence existante, sans rien déconstruire : Des fils aux chaussettes (SIC, CNU 71 / ED 139, Université Paris Nanterre, moins de 300 pages), grille de cartes cliquables introduction, trois parties et six chapitres dont le sous-chapitre fil, maillage et sophisme, conclusion, annexes et dispositif de soutenance, Lumina et tout l'existant conservés (28 décembre 2026).
