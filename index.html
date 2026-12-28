@@ -665,6 +665,69 @@ nav.principale .panneau{max-height:72vh;overflow:auto}
 .agenda-legende{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin:10px 0 2px;
   font-size:12.5px;font-weight:800;color:var(--muted)}
 .agenda-legende i{display:inline-block;width:13px;height:13px;border-radius:4px;margin-right:5px;vertical-align:-2px}
+
+
+#cadre-phare{background:linear-gradient(170deg,#16294a 0%,#1f3a5f 46%,#274b78 78%,#12806f 130%);
+  border-color:#16294a;color:#eef4fb;overflow:hidden}
+#cadre-phare h2{color:#fff;font-size:24px}
+#cadre-phare .etiquette{background:#fff3df}
+#cadre-phare p{color:#dbe6f2}
+#cadre-phare p b{color:#fff}
+.phare-sous{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:16px;color:#f2b63c!important;margin:2px auto 4px!important}
+.phare-scene{display:block;width:100%;max-width:620px;height:auto;margin:2px auto 0}
+.phare-faisceau{opacity:.16;transition:opacity .5s ease}
+#cadre-phare.allume .phare-faisceau{opacity:.85;animation:phare-balaye 5s ease-in-out infinite alternate;transform-origin:320px 92px}
+@keyframes phare-balaye{from{transform:rotate(-3.5deg)}to{transform:rotate(3.5deg)}}
+.phare-lampe{transition:filter .4s ease}
+#cadre-phare.allume .phare-lampe{filter:drop-shadow(0 0 14px #f2b63c)}
+.phare-orbite{animation:phare-orbite 60s linear infinite;transform-origin:320px 300px}
+@keyframes phare-orbite{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#cadre-phare.allume .phare-faisceau,.phare-orbite{animation:none}}
+.phare-actions{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:8px 0 2px}
+.btn-phare{background:linear-gradient(145deg,#e3a93b,#b57d16);color:#fff;border:none;border-radius:999px;
+  padding:11px 20px;font-size:15px;font-weight:800;min-height:48px;box-shadow:0 8px 18px rgba(217,154,38,.4)}
+.btn-phare:active{transform:scale(.97)}
+.phare-phrase{min-height:24px;font-weight:800;color:#ffe9c9!important}
+.phare-branches{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin:10px 0 4px}
+.phare-branches button{background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.45);color:#fff;
+  border-radius:999px;padding:7px 14px;font-size:13px;font-weight:800;min-height:42px}
+.phare-branches button[aria-pressed="true"]{background:#fff;color:var(--indigo);border-color:#fff}
+.arborescence{list-style:none;margin:14px auto 6px;padding:0;position:relative;max-width:660px;text-align:left}
+.arborescence::before{content:"";position:absolute;left:50%;top:6px;bottom:6px;width:5px;border-radius:5px;
+  background:repeating-linear-gradient(180deg,#f2b63c 0 10px,transparent 10px 19px);transform:translateX(-50%)}
+.arborescence li{position:relative;width:calc(50% - 36px);margin:0 0 12px;transition:opacity .25s ease}
+.arborescence li:nth-child(odd){margin-right:auto}
+.arborescence li:nth-child(even){margin-left:auto}
+.arborescence li::before{content:"";position:absolute;top:26px;width:36px;height:4px;border-radius:4px;background:rgba(255,255,255,.55)}
+.arborescence li:nth-child(odd)::before{right:-36px}
+.arborescence li:nth-child(even)::before{left:-36px}
+.arborescence li.estompe{opacity:.28}
+.phare-etape{display:block;background:#fff;border-radius:16px;padding:11px 13px;text-decoration:none;color:var(--ink);
+  border-top:6px solid var(--terre);box-shadow:0 8px 18px rgba(10,20,32,.3)}
+.phare-etape:active{transform:scale(.98)}
+li[data-branche="1"] .phare-etape{border-top-color:var(--terre)}
+li[data-branche="2"] .phare-etape{border-top-color:var(--teal)}
+li[data-branche="3"] .phare-etape{border-top-color:var(--violet)}
+li[data-branche="horizon"] .phare-etape{border-top-color:var(--or);background:#fff8ea}
+.phare-etape .phare-num{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;
+  border-radius:50%;color:#fff;background:var(--terre);font-family:"Baloo 2",sans-serif;font-weight:800;
+  font-size:14px;margin-right:7px;vertical-align:-7px}
+li[data-branche="2"] .phare-num{background:var(--teal)}
+li[data-branche="3"] .phare-num{background:var(--violet)}
+li[data-branche="horizon"] .phare-num{background:var(--or)}
+.phare-etape-titre{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:15.5px;color:var(--indigo);line-height:1.2}
+.phare-etape-texte{display:block;font-size:13px;color:var(--muted);margin-top:3px;line-height:1.4}
+.phare-etape-chap{display:block;font-size:12px;font-weight:800;color:var(--terre);margin-top:5px}
+@media(max-width:560px){
+  .arborescence::before{left:17px}
+  .arborescence li{width:auto;margin:0 0 11px 46px!important}
+  .arborescence li::before{left:-29px!important;right:auto!important;width:29px}
+  #cadre-phare h2{font-size:21px}
+}
+#cadre-phare .refs .refs-titre{color:#c9d9ec}
+#cadre-phare .ref-img{background:rgba(255,255,255,.94)}
+.phare-legende{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin:8px 0 2px;font-size:12.5px;font-weight:800;color:#dbe6f2}
+.phare-legende i{display:inline-block;width:13px;height:13px;border-radius:4px;margin-right:5px;vertical-align:-2px}
 </style>
 </head>
 <body>
@@ -713,6 +776,7 @@ nav.principale .panneau{max-height:72vh;overflow:auto}
         <div class="panneau" role="menu">
           <div class="titre-menu">La thèse</div>
           <a href="#cadre-sujet" data-scroll="cadre-sujet">Sujet et résumé — plan de la thèse</a>
+          <a href="#cadre-phare" data-scroll="cadre-phare" data-vue="vue-accueil">🗼 Le Phare-Chaussette — première arborescence des Éthers, navigation planétaire</a>
           <a href="#cadre-introduction" data-scroll="cadre-introduction" data-vue="vue-chapitres">Introduction générale</a>
           <a href="#cadre-sommaire" data-scroll="cadre-sommaire" data-vue="vue-chapitres">Sommaire — 3 parties, 9 chapitres</a>
           <div class="titre-menu">Partie I — Archéologie, histoire et sémiotique du fil</div>
@@ -853,9 +917,96 @@ nav.principale .panneau{max-height:72vh;overflow:auto}
         <a href="#cadre-introduction" class="btn btn-terre" data-scroll="cadre-introduction" data-vue="vue-chapitres">Lire l'introduction</a>
         <a href="#vue-chapitres" class="btn btn-blanc" data-aller="vue-chapitres">Lire le sommaire</a>
         <a href="#vue-jeu" class="btn btn-blanc" data-aller="vue-jeu">Médiation interactive</a>
+        <a href="#cadre-phare" class="btn btn-indigo" style="max-width:230px" data-scroll="cadre-phare" data-vue="vue-accueil">🗼 Le Phare-Chaussette</a>
       </div>
       <p><a href="#vue-chapitres" class="lien-sujet" data-aller="vue-chapitres">La Chaussette et le fil — le sujet de la thèse</a></p>
       <p class="petit">Sciences de l'Information et de la Communication · CNU 71 · ED 139, Université Paris Nanterre</p>
+    </div>
+
+
+    <div class="cadre" id="cadre-phare">
+      <span class="etiquette">Visuel de départ · Univers des Éthers</span>
+      <h2>🗼 Le Phare-Chaussette</h2>
+      <p class="phare-sous">Première arborescence des Éthers — la navigation planétaire</p>
+      <p>Voici notre <b>visuel de départ</b>, dessiné à partir des cartes du corpus : un phare en forme de chaussette, planté sur la planète, dont les branches retracent <b>tout le parcours de nos chaussettes messagères</b> — des racines du fil jusqu'au moment où, jetées par milliards, elles sont devenues <b>un poison planétaire</b>. Le phare éclaire la sortie : renseigner les fils pour que le message redevienne lisible. Touchez une branche pour naviguer vers son chapitre ; le bouton de retour vous ramènera ici, au pied du phare.</p>
+      <svg class="phare-scene" viewBox="0 0 640 308" role="img" aria-label="Le Phare-Chaussette : une grande chaussette rayée rouge et blanche, coiffée d'une lampe allumée, plantée sur la planète Terre, ses faisceaux balayant l'univers des Éthers étoilé, entourée d'une orbite de petites chaussettes messagères">
+        <defs>
+          <radialGradient id="phare-planete" cx="50%" cy="0%" r="90%">
+            <stop offset="0%" stop-color="#2b7f9e"/><stop offset="55%" stop-color="#1f5f7a"/><stop offset="100%" stop-color="#173f5c"/>
+          </radialGradient>
+          <linearGradient id="phare-faisceau-g" x1="1" y1="0" x2="0" y2="0">
+            <stop offset="0%" stop-color="#f2b63c" stop-opacity=".95"/><stop offset="100%" stop-color="#f2b63c" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="phare-faisceau-d" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#f2b63c" stop-opacity=".95"/><stop offset="100%" stop-color="#f2b63c" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <g fill="#fff">
+          <circle cx="52" cy="42" r="2.4"/><circle cx="128" cy="96" r="1.8"/><circle cx="196" cy="34" r="2.2"/>
+          <circle cx="452" cy="30" r="2.4"/><circle cx="540" cy="78" r="1.8"/><circle cx="596" cy="36" r="2.6"/>
+          <circle cx="86" cy="168" r="1.7"/><circle cx="566" cy="162" r="1.7"/><circle cx="262" cy="66" r="1.6"/>
+          <circle cx="392" cy="58" r="1.6"/><circle cx="160" cy="206" r="1.6"/><circle cx="492" cy="212" r="1.6"/>
+        </g>
+        <g class="phare-faisceau">
+          <polygon points="320,92 26,34 26,150" fill="url(#phare-faisceau-g)"/>
+          <polygon points="320,92 614,34 614,150" fill="url(#phare-faisceau-d)"/>
+        </g>
+        <g class="phare-orbite" aria-hidden="true">
+          <ellipse cx="320" cy="300" rx="272" ry="196" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="2" stroke-dasharray="3 9"/>
+          <g transform="translate(52,268) rotate(-18)"><path d="M-7,-12 h14 v11 c0 3 2 4.6 3.8 6.4 2 2 2.3 5.4.3 7.7C9.4,15.4 5.8,16.2 2.8,14.8L-7,10.2c-1.8-.9-2.7-2.4-2.7-4.4z" fill="#17967f" stroke="#fff" stroke-width="1.6"/></g>
+          <g transform="translate(588,268) rotate(18) scale(-1,1)"><path d="M-7,-12 h14 v11 c0 3 2 4.6 3.8 6.4 2 2 2.3 5.4.3 7.7C9.4,15.4 5.8,16.2 2.8,14.8L-7,10.2c-1.8-.9-2.7-2.4-2.7-4.4z" fill="#c2527d" stroke="#fff" stroke-width="1.6"/></g>
+          <g transform="translate(320,104)"><circle r="4" fill="#f2b63c"/></g>
+        </g>
+        <circle cx="320" cy="512" r="238" fill="url(#phare-planete)"/>
+        <g fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2">
+          <ellipse cx="320" cy="512" rx="238" ry="66"/>
+          <ellipse cx="320" cy="512" rx="238" ry="140"/>
+          <ellipse cx="320" cy="512" rx="86" ry="238"/>
+          <ellipse cx="320" cy="512" rx="172" ry="238"/>
+        </g>
+        <path d="M150 300 q40-26 86-14 q30 8 22 26 q-8 16-44 14 q-52-2-64-26z" fill="#12806f" opacity=".85"/>
+        <path d="M402 292 q48-20 88 2 q26 14 8 30 q-16 14-56 8 q-46-8-40-40z" fill="#12806f" opacity=".85"/>
+        <g>
+          <path d="M292 118 h56 v74 c0 13 7 20 18 29 c14 12 21 22 21 34 c0 20-16 33-38 33 h-34 c-20 0-31-12-31-31 v-96 c0-22 2-43 8-43z" fill="#fff" stroke="#16294a" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M284 150 h64 M284 182 h66 M286 214 h70" stroke="#c25e3a" stroke-width="13"/>
+          <rect x="284" y="106" width="72" height="22" rx="10" fill="#1f3a5f"/>
+          <rect x="302" y="72" width="36" height="36" rx="8" fill="#16294a"/>
+          <circle class="phare-lampe" cx="320" cy="90" r="12" fill="#f2b63c" stroke="#fff" stroke-width="3"/>
+          <path d="M296 72 l24-20 24 20z" fill="#c25e3a" stroke="#16294a" stroke-width="4" stroke-linejoin="round"/>
+          <circle cx="306" cy="168" r="4.5" fill="#1e2a3a"/><circle cx="334" cy="168" r="4.5" fill="#1e2a3a"/>
+          <path d="M306 186 q14 11 28 0" fill="none" stroke="#1e2a3a" stroke-width="4.5" stroke-linecap="round"/>
+          <circle cx="294" cy="182" r="7" fill="#f3a9a0" opacity=".9"/><circle cx="346" cy="182" r="7" fill="#f3a9a0" opacity=".9"/>
+        </g>
+      </svg>
+      <div class="phare-actions">
+        <button class="btn-phare" type="button" id="btn-phare-allumer" aria-pressed="false">💡 Allumer le phare</button>
+        <a class="btn btn-blanc" href="#chapitre-9" data-chap="8">Le dispositif, au chapitre 9 →</a>
+      </div>
+      <p class="phare-phrase" id="phare-phrase" aria-live="polite">Le phare attend : allumez-le, puis suivez les branches du parcours.</p>
+      <div class="phare-branches" role="group" aria-label="Choisir une branche de l'arborescence">
+        <button type="button" data-phare-filtre="tout" aria-pressed="true">🌍 Tout le parcours</button>
+        <button type="button" data-phare-filtre="1" aria-pressed="false">Partie I · Racines et messages</button>
+        <button type="button" data-phare-filtre="2" aria-pressed="false">Partie II · Fabriques et poison</button>
+        <button type="button" data-phare-filtre="3" aria-pressed="false">Partie III · Machines et signal</button>
+      </div>
+      <ol class="arborescence" id="arborescence-phare">
+<li data-branche="1"><a class="phare-etape" href="#chapitre-1" data-chap="0"><span class="phare-num">1</span><span class="phare-etape-titre">🌱 Les racines du fil</span><span class="phare-etape-texte">Mawangdui, Vindolanda, l'Égypte copte : la maille naît, le pied du messager se protège.</span><span class="phare-etape-chap">Chapitre 1 — Aux origines de la maille et du fil →</span></a></li>
+<li data-branche="1"><a class="phare-etape" href="#chapitre-2" data-chap="1"><span class="phare-num">2</span><span class="phare-etape-titre">💌 Les chaussettes messagères</span><span class="phare-etape-texte">Codes, couleurs, marraines de guerre : la chaussette parle, relie et révèle.</span><span class="phare-etape-chap">Chapitres 2 et 3 — Codes, circulations, sémiotique →</span></a></li>
+<li data-branche="2"><a class="phare-etape" href="#chapitre-4" data-chap="3"><span class="phare-num">3</span><span class="phare-etape-titre">🏭 Les fabriques du monde</span><span class="phare-etape-texte">Datang et Zhuji, la Turquie, Troyes : la production devient planétaire.</span><span class="phare-etape-chap">Chapitre 4 — Cartographie mondiale de la production →</span></a></li>
+<li data-branche="2"><a class="phare-etape" href="#chapitre-5" data-chap="4"><span class="phare-num">4</span><span class="phare-etape-titre">🧶 Les fils mélangés</span><span class="phare-etape-texte">Coton, polyamide, élasthanne entremêlés : le message de la matière se brouille, le tri devient aveugle.</span><span class="phare-etape-chap">Chapitre 5 — Fibres et brouillage du tri →</span></a></li>
+<li data-branche="2"><a class="phare-etape" href="#cadre-pollution" data-scroll="cadre-pollution" data-vue="vue-annexes"><span class="phare-num">5</span><span class="phare-etape-titre">☠️ Le poison planétaire</span><span class="phare-etape-texte">Surproduction, teintures, déchets : les messagères jetées empoisonnent la planète, jusqu'aux plages d'Accra.</span><span class="phare-etape-chap">Annexe au chapitre 5 — Pollution textile →</span></a></li>
+<li data-branche="2"><a class="phare-etape" href="#chapitre-6" data-chap="5"><span class="phare-num">6</span><span class="phare-etape-titre">🪡 La résistance douce</span><span class="phare-etape-texte">Repriser, raccommoder, transmettre le geste : réparer, c'est réécrire l'objet.</span><span class="phare-etape-chap">Chapitre 6 — L'alchimie du fil et la résistance douce →</span></a></li>
+<li data-branche="3"><a class="phare-etape" href="#chapitre-7" data-chap="6"><span class="phare-num">7</span><span class="phare-etape-titre">🤖 Les machines qui ne lisent plus</span><span class="phare-etape-texte">Vision par ordinateur et spectroscopie NIR peinent sur l'objet mou : il faut renseigner les fils.</span><span class="phare-etape-chap">Chapitres 7 et 8 — Limites techniques, renseignement →</span></a></li>
+<li data-branche="horizon"><a class="phare-etape" href="#chapitre-9" data-chap="8"><span class="phare-num">8</span><span class="phare-etape-titre">🗼 Le signal du phare</span><span class="phare-etape-texte">Le Phare-Chaussette émet l'identité, l'histoire et la recyclabilité de chaque chaussette : le fil qui abrite, pour les fils des fils.</span><span class="phare-etape-chap">Chapitre 9 — Dispositifs de médiation · Conclusion →</span></a></li>
+      </ol>
+      <p class="phare-legende">
+        <span><i style="background:var(--terre)"></i>Partie I, chapitres 1 à 3</span>
+        <span><i style="background:var(--teal)"></i>Partie II, chapitres 4 à 6</span>
+        <span><i style="background:var(--violet)"></i>Partie III, chapitres 7 à 9</span>
+        <span><i style="background:var(--or)"></i>Horizon : les fils des fils</span>
+      </p>
+      <div class="refs"><span class="refs-titre">🗺️ Les cartes qui ont servi au visuel — touchez une référence, elle s'ouvre en pop-up</span><div class="refs-ligne"><button class="ref-img" type="button" data-fig="27" aria-label="Ouvrir en pop-up la figure 27 : L'Odyssée de Nathalie, planche de synthèse"><span class="fig-num">Fig. 27</span>L'Odyssée de Nathalie, planche de synthèse</button><button class="ref-img" type="button" data-fig="13" aria-label="Ouvrir en pop-up la figure 13 : Atlas mondial des fibres et normes de la chaussette"><span class="fig-num">Fig. 13</span>Atlas mondial des fibres et des normes</button><button class="ref-img" type="button" data-fig="12" aria-label="Ouvrir en pop-up la figure 12 : 70 tonnes de déchets textiles, la simulation devant un immeuble"><span class="fig-num">Fig. 12</span>70 tonnes de déchets textiles</button><button class="ref-img" type="button" data-fig="16" aria-label="Ouvrir en pop-up la figure 16 : Accra, la dune de vêtements usagés"><span class="fig-num">Fig. 16</span>Accra, la dune de vêtements usagés</button></div></div>
+      <p class="petit" style="color:#c9d9ec">Première arborescence de la thèse dans l'univers des Éthers : elle grandira branche par branche, au fil du corpus, sans rien inventer.</p>
     </div>
 
     <div class="barre-page"><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-accueil">🎧 Écouter cette page comme à la radio, avec Lumina</button><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Accueil</a><a class="lien-retour" href="#cadre-bibliographie" data-scroll="cadre-bibliographie" data-vue="vue-annexes">📚 Bibliographie</a></div>
@@ -1247,7 +1398,7 @@ nav.principale .panneau{max-height:72vh;overflow:auto}
             <div class="fleche-schema" aria-hidden="true">↓ <span class="petit">information structurée</span></div>
             <div class="schema-boite"><h4>Bassin de tri automatisé ETR / recyclage</h4></div>
           </div>
-          <div class="renvoi"><p>→ <a href="#chapitre-7" data-chap="6">Chapitre 7, limites techniques</a> · <a href="#chapitre-8" data-chap="7">Chapitre 8, renseignement des fils</a> · <a href="#vue-lumina" data-aller="vue-lumina">Échanges avec Lumina : émetteur, message, récepteur</a> · <a href="#cadre-dictionnaire" data-scroll="cadre-dictionnaire" data-vue="vue-annexes">Phare-Chaussette, NIR et Deep Learning au dictionnaire</a></p></div>
+          <div class="renvoi"><p>🗼 <b>Le visuel de départ :</b> <a href="#cadre-phare" data-scroll="cadre-phare" data-vue="vue-accueil">le Phare-Chaussette, première arborescence des Éthers</a>, sur l'accueil — tout le parcours des chaussettes messagères devenues un poison planétaire, branche par branche, avec les cartes du corpus. Le bouton de retour ramènera ici, au chapitre 9.</p><p>→ <a href="#chapitre-7" data-chap="6">Chapitre 7, limites techniques</a> · <a href="#chapitre-8" data-chap="7">Chapitre 8, renseignement des fils</a> · <a href="#vue-lumina" data-aller="vue-lumina">Échanges avec Lumina : émetteur, message, récepteur</a> · <a href="#cadre-dictionnaire" data-scroll="cadre-dictionnaire" data-vue="vue-annexes">Phare-Chaussette, NIR et Deep Learning au dictionnaire</a></p></div>
 
           <h3 id="cadrage-corpus">Le corpus de la thèse : corpus triparti évolutif</h3>
           <p>Le corpus de la thèse est un <b>corpus triparti évolutif</b> : il grandira au fur et à mesure du travail, sans rien inventer. Ses trois volets suivent les trois parties du plan — <b>volet 1, archéologique, historique et sémiotique</b> (<a href="#partie-1" data-scroll="partie-1" data-vue="vue-chapitres">partie I, chapitres 1 à 3</a>) ; <b>volet 2, industriel, matériel et réglementaire</b> (<a href="#partie-2" data-scroll="partie-2" data-vue="vue-chapitres">partie II, chapitres 4 à 6</a>) ; <b>volet 3, médiatique, STIC, IA et Phare-Chaussette</b> (<a href="#partie-3" data-scroll="partie-3" data-vue="vue-chapitres">partie III, chapitres 7 à 9</a>).</p>
@@ -1959,6 +2110,7 @@ nav.principale .panneau{max-height:72vh;overflow:auto}
       </div>
     </div>
     <ul class="journal">
+      <li><span class="date">28 décembre 2026 — Le Phare-Chaussette, première arborescence des Éthers</span>À la demande de Nathalie, création du visuel de départ de la thèse : le Phare-Chaussette, première arborescence dans l'univers des Éthers, offrant la navigation planétaire. Dessiné à partir des cartes du corpus (Fig. 27, l'Odyssée de Nathalie ; Fig. 13, l'atlas mondial des fibres et des normes ; Fig. 12, les 70 tonnes de déchets textiles ; Fig. 16, la dune de vêtements usagés d'Accra), il retrace tout le parcours de nos chaussettes messagères devenues un poison planétaire, en huit branches reliées à leurs chapitres : les racines du fil (chapitre 1), les chaussettes messagères (chapitres 2 et 3), les fabriques du monde (chapitre 4), les fils mélangés (chapitre 5), le poison planétaire (annexe pollution textile), la résistance douce (chapitre 6), les machines qui ne lisent plus (chapitres 7 et 8) et le signal du phare (chapitre 9, conclusion, les fils des fils). Le phare s'allume d'un toucher, ses faisceaux balayent les Éthers, et les trois parties de la thèse se lisent branche par branche. Rangé sur l'accueil, juste après Lumina, avec des entrées au menu Thèse, au plan du site et au chapitre 9 ; chaque branche consultée prévoit le bouton Retour au texte, qui ramène au pied du phare. <a href="#cadre-phare" data-scroll="cadre-phare" data-vue="vue-accueil">Voir le Phare-Chaussette sur l'accueil</a></li>
       <li><span class="date">28 décembre 2026 — Méthodologie calée : six mois minimum, une année maximum, à temps plein</span>Méthodologie de recherche ED 139, CNU 71, recalée à la demande de Nathalie : six mois minimum et une année maximum, à temps plein, dans l'horizon de la quatrième année. Protocole en trois temps, sur le corpus triparti évolutif en trois volets (volet 1 archéologique, historique et sémiotique ; volet 2 industriel, matériel et réglementaire ; volet 3 médiatique, STIC, IA et Phare-Chaussette) : mois 1-2, le corpus ; mois 3-6, la rédaction des trois parties et des neuf chapitres ; mois 7-12, la relecture, les articles, le dépôt et la soutenance. À six mois, le manuscrit est complet ; à douze mois au plus tard, la thèse est soutenue. Le chapitre 9, l'introduction, le menu et l'émission radio disent le même calibrage.</li>
       <li><span class="date">28 décembre 2026 — Plan de la thèse et corpus triparti évolutif, dans les liens corrects</span>Plan transmis par Nathalie et rangé partout dans les liens : introduction générale (cadrage et reprise de parcours doctoral à Paris Nanterre, dans le prolongement de Fabrice d'Almeida et Jacques Perriault ; ligne directrice, le fil qui abrite plutôt que le fil qui désordonne ; triple polarité, messagère, tisseuse de liens et révélatrice ; double tension, le fil du fils, les fils des fils ; problématique et QR1 à QR4) ; partie I, archéologie, histoire et sémiotique du fil, chapitres 1 à 3 (origines de la maille, Mawangdui, Vindolanda, Égypte copte ; codes, normes et circulations, marraines de guerre ; sémiotique de la chaussette messagère) ; partie II, géographie industrielle, matières et écologie du rebut, chapitres 4 à 6 (cartographie de la production, Datang/Zhuji, Turquie, Troyes, Perrin, Labonal, Broussaud, Doré Doré ; fibres, brouillage du tri, REACH, ADEME / Refashion, annexe pollution textile désormais au chapitre 5 ; alchimie du fil et résistance douce) ; partie III, médiations technologiques, STIC et intelligence artificielle, chapitres 7 à 9 (lisibilité des textiles déformables, vision et NIR ; renseignement des fils et appropriation ; Phare-Chaussette, protocole et jalons de 6 à 12 mois) ; conclusion générale, les fils des fils. Les textes déjà présents ont été redistribués dans le bon chapitre, sans rien retirer : cadrage et problématique dans l'introduction générale, axes de l'état de l'art aux chapitres 1, 3, 5, 7 et 9, corpus, méthodologie et jalons au chapitre 9. Corpus de la thèse précisé le même jour : corpus triparti évolutif — volet 1 archéologique, historique et sémiotique (partie I), volet 2 industriel, matériel et réglementaire (partie II), volet 3 médiatique, STIC, IA et Phare-Chaussette (partie III) — au chapitre 9 et en résumé sur la page Corpus, chaque volet relié à ses chapitres. Menu Thèse, plan sur l'accueil, sommaire, plan du site, bibliographie, calendrier, frise des sciences et émission radio suivent le même plan.</li>
       <li><span class="date">28 décembre 2026 — Fiches bibliographie alimentées, lien exact par auteur</span>Fiches transmises par Nathalie et rangées dans la bibliographie, auteur par auteur, avec le lien exact de chacun avec la recherche sur la chaussette messagère, le fil du fils, les fils des fils (71e section du CNU, ED 139, Université Paris Nanterre) : Perriault, usages réels et médiation technique ; d'Almeida et Delporte, marraines de guerre 1914–1918 ; Mouchon, espace public ; McLuhan, le support lui-même est message ; Barthes, codes de la chaussette ; Jeanneret, trivialité ; Saussure, homophonie fil / fils ; Mauss, techniques du corps et don ; Leroi-Gourhan, chaîne opératoire ; Ingold, ligne et abri ; Roche et Boucher, histoire du vêtement et du costume ; Simondon, Baudrillard, Akrich et son script, Callon et Latour et l'actant, Haraway et la filiation, Dagognet, Monsaingeon, Fletcher ; Bloch et les traces, Braudel et la longue durée, Winnicott et l'objet transitionnel, Freud et le symbolique. Chaque fiche garde ses références complètes, ses mots-clés et son accès direct par l'index des auteurs en tête de bibliographie ; situations, passages et numéros de page exacts à ajouter fiche par fiche.</li>
@@ -2003,7 +2155,7 @@ nav.principale .panneau{max-height:72vh;overflow:auto}
       <h2>🧭 Plan du site — tous les liens</h2>
       <p>Chaque lien est renseigné : touchez, la page s'ouvre. Rien ne mène nulle part.</p>
       <ul class="plan-site">
-        <li><a href="#vue-accueil" data-aller="vue-accueil">Accueil</a> — <a href="#cadre-lumina-jour" data-scroll="cadre-lumina-jour" data-vue="vue-accueil">Lumina du jour</a> · <a href="#cadre-saisons" data-scroll="cadre-saisons" data-vue="vue-accueil">Lumina au fil des saisons</a> · <a href="#cadre-phrase-jour" data-scroll="cadre-phrase-jour" data-vue="vue-accueil">Découverte du jour et phrase du sage</a> · <a href="#cadre-sujet" data-scroll="cadre-sujet" data-vue="vue-accueil">Sujet et résumé</a> · <a href="#cadre-sciences" data-scroll="cadre-sciences" data-vue="vue-accueil">Le fil de nos sciences depuis 2000 ans avant J.-C.</a> · <a href="#cadre-calendrier" data-scroll="cadre-calendrier" data-vue="vue-accueil">Calendrier planète</a> · <a href="#cadre-installer" data-scroll="cadre-installer" data-vue="vue-accueil">Installer l'application</a></li>
+        <li><a href="#vue-accueil" data-aller="vue-accueil">Accueil</a> — <a href="#cadre-lumina-jour" data-scroll="cadre-lumina-jour" data-vue="vue-accueil">Lumina du jour</a> · <a href="#cadre-saisons" data-scroll="cadre-saisons" data-vue="vue-accueil">Lumina au fil des saisons</a> · <a href="#cadre-phrase-jour" data-scroll="cadre-phrase-jour" data-vue="vue-accueil">Découverte du jour et phrase du sage</a> · <a href="#cadre-phare" data-scroll="cadre-phare" data-vue="vue-accueil">🗼 Le Phare-Chaussette, première arborescence des Éthers</a> · <a href="#cadre-sujet" data-scroll="cadre-sujet" data-vue="vue-accueil">Sujet et résumé</a> · <a href="#cadre-sciences" data-scroll="cadre-sciences" data-vue="vue-accueil">Le fil de nos sciences depuis 2000 ans avant J.-C.</a> · <a href="#cadre-calendrier" data-scroll="cadre-calendrier" data-vue="vue-accueil">Calendrier planète</a> · <a href="#cadre-installer" data-scroll="cadre-installer" data-vue="vue-accueil">Installer l'application</a></li>
         <li><a href="#cadre-sommaire" data-scroll="cadre-sommaire" data-vue="vue-chapitres">Thèse : plan et sommaire — 3 parties, 9 chapitres</a> — <a href="#cadre-introduction" data-scroll="cadre-introduction" data-vue="vue-chapitres">Introduction générale</a> · <a href="#partie-1" data-scroll="partie-1" data-vue="vue-chapitres">Partie I, archéologie, histoire et sémiotique</a> : <a href="#chapitre-1" data-chap="0">chapitre 1</a> · <a href="#chapitre-2" data-chap="1">chapitre 2</a> · <a href="#chapitre-3" data-chap="2">chapitre 3</a> · <a href="#partie-2" data-scroll="partie-2" data-vue="vue-chapitres">Partie II, géographie industrielle, matières et écologie du rebut</a> : <a href="#chapitre-4" data-chap="3">chapitre 4</a> · <a href="#chapitre-5" data-chap="4">chapitre 5</a> · <a href="#chapitre-6" data-chap="5">chapitre 6</a> · <a href="#partie-3" data-scroll="partie-3" data-vue="vue-chapitres">Partie III, médiations technologiques, STIC et IA</a> : <a href="#chapitre-7" data-chap="6">chapitre 7</a> · <a href="#chapitre-8" data-chap="7">chapitre 8</a> · <a href="#chapitre-9" data-chap="8">chapitre 9</a> · <a href="#cadre-conclusion" data-scroll="cadre-conclusion" data-vue="vue-chapitres">Conclusion générale, les fils des fils</a> · Cadrage : <a href="#cadrage-ancrage" data-scroll="cadrage-ancrage" data-vue="vue-chapitres">ancrage ED 139 · CNU 71</a> · <a href="#cadrage-problematique" data-scroll="cadrage-problematique" data-vue="vue-chapitres">problématique et QR1 à QR4</a> · <a href="#cadrage-etat-art" data-scroll="cadrage-etat-art" data-vue="vue-chapitres">état de l'art, axes 1 à 4</a> · <a href="#cadrage-corpus" data-scroll="cadrage-corpus" data-vue="vue-chapitres">corpus triparti évolutif, volets 1 à 3</a> · <a href="#cadrage-methodologie" data-scroll="cadrage-methodologie" data-vue="vue-chapitres">méthodologie ED 139 · CNU 71, 6 à 12 mois à temps plein</a> · <a href="#cadrage-plan" data-scroll="cadrage-plan" data-vue="vue-chapitres">jalons : mois 1-2 corpus, 3-6 rédaction, 7-12 relecture et soutenance</a> · <a href="#agenda-planning" data-scroll="agenda-planning" data-vue="vue-chapitres">📓 agenda du planning, les 12 mois à feuilleter</a></li>
         <li><a href="#vue-annexes" data-aller="vue-annexes">Annexes</a> — <a href="#cadre-bibliographie" data-scroll="cadre-bibliographie" data-vue="vue-annexes">📚 Bibliographie indicative et évolutive (V3)</a> : <a href="#biblio-usages" data-scroll="biblio-usages" data-vue="vue-annexes">usages, médiations, médias</a> · <a href="#biblio-anthropologie" data-scroll="biblio-anthropologie" data-vue="vue-annexes">anthropologie, gestes, vêtements</a> · <a href="#biblio-techniques" data-scroll="biblio-techniques" data-vue="vue-annexes">techniques, objets, déchets</a> · <a href="#biblio-histoire" data-scroll="biblio-histoire" data-vue="vue-annexes">histoire, psychologie, ED 139</a> · <a href="#biblio-transversalites" data-scroll="biblio-transversalites" data-vue="vue-annexes">transversalités, bibliothèque ouverte</a> · <a href="#cadre-dictionnaire" data-scroll="cadre-dictionnaire" data-vue="vue-annexes">Dictionnaire de la thèse</a> · <a href="#cadre-pollution" data-scroll="cadre-pollution" data-vue="vue-annexes">Annexe pollution textile (chapitre 5)</a> · <a href="#cadre-glossaire" data-scroll="cadre-glossaire" data-vue="vue-annexes">Glossaire des sages</a></li>
         <li><a href="#vue-lumina" data-aller="vue-lumina">Échanges avec Lumina</a> · <button class="lien-retour ouvrir-radio" type="button">🎧 Émission radio avec Lumina</button></li>
@@ -3333,6 +3485,55 @@ nav.principale .panneau{max-height:72vh;overflow:auto}
     "📓 Agenda du planning : les 12 mois en un coup d'œil":"📓 Planning diary: the 12 months at a glance",
     "📓 agenda du planning, les 12 mois à feuilleter":"📓 planning diary, the 12 months to leaf through",
     "📓 Agenda de la thèse":"📓 Thesis diary",
+    "🗼 Le Phare-Chaussette, visuel de départ":"🗼 The Sock-Lighthouse, opening visual",
+    "🗼 Le Phare-Chaussette — première arborescence des Éthers, navigation planétaire":"🗼 The Sock-Lighthouse — first tree of the Ethers, planetary navigation",
+    "🗼 Le Phare-Chaussette, première arborescence des Éthers":"🗼 The Sock-Lighthouse, first tree of the Ethers",
+    "Visuel de départ · Univers des Éthers":"Opening visual · Universe of the Ethers",
+    "🗼 Le Phare-Chaussette":"🗼 The Sock-Lighthouse",
+    "Première arborescence des Éthers — la navigation planétaire":"First tree of the Ethers — planetary navigation",
+    "💡 Allumer le phare":"💡 Light the lighthouse",
+    "💡 Éteindre le phare":"💡 Put out the lighthouse",
+    "Le dispositif, au chapitre 9 →":"The device, in chapter 9 →",
+    "Le phare attend : allumez-le, puis suivez les branches du parcours.":"The lighthouse is waiting: light it, then follow the branches of the journey.",
+    "Le phare est allumé : son signal dit l'identité, l'histoire et la recyclabilité de chaque chaussette. Suivez les branches, du fil des racines aux fils des fils.":"The lighthouse is lit: its signal tells the identity, history and recyclability of every sock. Follow the branches, from the thread of the roots to the threads of the sons.",
+    "🌍 Tout le parcours":"🌍 The whole journey",
+    "Partie I · Racines et messages":"Part I · Roots and messages",
+    "Partie II · Fabriques et poison":"Part II · Factories and poison",
+    "Partie III · Machines et signal":"Part III · Machines and signal",
+    "Partie I, chapitres 1 à 3":"Part I, chapters 1 to 3",
+    "Partie II, chapitres 4 à 6":"Part II, chapters 4 to 6",
+    "Partie III, chapitres 7 à 9":"Part III, chapters 7 to 9",
+    "Horizon : les fils des fils":"Horizon: the threads of the sons",
+    "🌱 Les racines du fil":"🌱 The roots of the thread",
+    "Mawangdui, Vindolanda, l'Égypte copte : la maille naît, le pied du messager se protège.":"Mawangdui, Vindolanda, Coptic Egypt: the stitch is born, the messenger's foot is protected.",
+    "Chapitre 1 — Aux origines de la maille et du fil →":"Chapter 1 — At the origins of stitch and thread →",
+    "💌 Les chaussettes messagères":"💌 The messenger socks",
+    "Codes, couleurs, marraines de guerre : la chaussette parle, relie et révèle.":"Codes, colours, wartime godmothers: the sock speaks, connects and reveals.",
+    "Chapitres 2 et 3 — Codes, circulations, sémiotique →":"Chapters 2 and 3 — Codes, circulations, semiotics →",
+    "🏭 Les fabriques du monde":"🏭 The factories of the world",
+    "Datang et Zhuji, la Turquie, Troyes : la production devient planétaire.":"Datang and Zhuji, Turkey, Troyes: production becomes planetary.",
+    "Chapitre 4 — Cartographie mondiale de la production →":"Chapter 4 — World mapping of production →",
+    "🧶 Les fils mélangés":"🧶 The blended threads",
+    "Coton, polyamide, élasthanne entremêlés : le message de la matière se brouille, le tri devient aveugle.":"Cotton, polyamide and elastane intertwined: the message of the material blurs, sorting goes blind.",
+    "Chapitre 5 — Fibres et brouillage du tri →":"Chapter 5 — Fibres and the blurring of sorting →",
+    "☠️ Le poison planétaire":"☠️ The planetary poison",
+    "Surproduction, teintures, déchets : les messagères jetées empoisonnent la planète, jusqu'aux plages d'Accra.":"Overproduction, dyes, waste: the discarded messengers poison the planet, as far as the beaches of Accra.",
+    "Annexe au chapitre 5 — Pollution textile →":"Appendix to chapter 5 — Textile pollution →",
+    "🪡 La résistance douce":"🪡 Gentle resistance",
+    "Repriser, raccommoder, transmettre le geste : réparer, c'est réécrire l'objet.":"Darning, mending, passing on the gesture: to repair is to rewrite the object.",
+    "Chapitre 6 — L'alchimie du fil et la résistance douce →":"Chapter 6 — The alchemy of thread and gentle resistance →",
+    "🤖 Les machines qui ne lisent plus":"🤖 The machines that can no longer read",
+    "Vision par ordinateur et spectroscopie NIR peinent sur l'objet mou : il faut renseigner les fils.":"Computer vision and NIR spectroscopy struggle with the soft object: the threads must be documented.",
+    "Chapitres 7 et 8 — Limites techniques, renseignement →":"Chapters 7 and 8 — Technical limits, documenting →",
+    "🗼 Le signal du phare":"🗼 The lighthouse signal",
+    "Le Phare-Chaussette émet l'identité, l'histoire et la recyclabilité de chaque chaussette : le fil qui abrite, pour les fils des fils.":"The Sock-Lighthouse emits the identity, history and recyclability of every sock: the thread that shelters, for the threads of the sons.",
+    "Chapitre 9 — Dispositifs de médiation · Conclusion →":"Chapter 9 — Mediation devices · Conclusion →",
+    "🗺️ Les cartes qui ont servi au visuel — touchez une référence, elle s'ouvre en pop-up":"🗺️ The maps behind the visual — touch a reference, it opens as a pop-up",
+    "Atlas mondial des fibres et des normes":"World atlas of fibres and standards",
+    "70 tonnes de déchets textiles":"70 tonnes of textile waste",
+    "Accra, la dune de vêtements usagés":"Accra, the dune of used clothes",
+    "Première arborescence de la thèse dans l'univers des Éthers : elle grandira branche par branche, au fil du corpus, sans rien inventer.":"The thesis's first tree in the universe of the Ethers: it will grow branch by branch, as the corpus grows, inventing nothing.",
+
     "Le planning en un coup d'œil : douze mois à temps plein, de la consolidation du corpus à la soutenance. Touchez un mois pour ouvrir sa page.":
       "The planning at a glance: twelve months full time, from consolidating the corpus to the defence. Touch a month to open its page.",
     "Mois 1-2":"Months 1-2","Mois 3-6":"Months 3-6","Mois 7-12":"Months 7-12",
@@ -4196,6 +4397,37 @@ nav.principale .panneau{max-height:72vh;overflow:auto}
   }
   vue6.addEventListener("click",function(){vision(true);});
   vue12.addEventListener("click",function(){vision(false);});
+})();
+</script>
+
+<script>
+/* phare-chaussette : allumer le phare, lire l'arborescence branche par branche */
+(function(){
+  var cadre=document.getElementById("cadre-phare");
+  if(!cadre)return;
+  var btn=document.getElementById("btn-phare-allumer"),
+      phrase=document.getElementById("phare-phrase");
+  var attente="Le phare attend : allumez-le, puis suivez les branches du parcours.",
+      allume="Le phare est allumé : son signal dit l'identité, l'histoire et la recyclabilité de chaque chaussette. Suivez les branches, du fil des racines aux fils des fils.";
+  btn.addEventListener("click",function(){
+    var on=cadre.classList.toggle("allume");
+    btn.setAttribute("aria-pressed",on?"true":"false");
+    btn.textContent=on?"💡 Éteindre le phare":"💡 Allumer le phare";
+    phrase.textContent=on?allume:attente;
+  });
+  var filtres=cadre.querySelectorAll("[data-phare-filtre]"),
+      etapes=cadre.querySelectorAll(".arborescence li");
+  filtres.forEach(function(b){
+    b.addEventListener("click",function(){
+      var f=b.getAttribute("data-phare-filtre");
+      filtres.forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false");});
+      etapes.forEach(function(li){
+        var branche=li.getAttribute("data-branche");
+        var visible=f==="tout"||branche===f||(f==="3"&&branche==="horizon");
+        li.classList.toggle("estompe",!visible);
+      });
+    });
+  });
 })();
 </script>
 <script>(function(){var f=document.querySelector("img.lumina-rond");if(!f)return;document.querySelectorAll('img[src="data:,lumina-partagee"]').forEach(function(i){i.src=f.src;});})();</script></body>

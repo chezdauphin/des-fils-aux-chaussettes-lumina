@@ -50,3 +50,5 @@ Plan de la thèse mis aux bons liens : introduction générale, Partie I archéo
 Méthodologie de recherche calée sur six mois minimum à temps plein et une année maximum : approche sémiotique et historique, analyse industrielle, documentaire et réglementaire, étude critique des médiations techniques et de l'IA, protocole et jalons mois 1 à 12 (28 décembre 2026).
 
 Agenda du planning : visuel comme un véritable agenda, les 12 mois en un coup d'œil, vision du planning de la méthodologie sur six mois minimum et une année maximum (28 décembre 2026).
+
+Phare-Chaussette, première arborescence dans l'univers des Éthers : navigation planétaire par les cartes, visuel de départ reprenant tout le parcours des chaussettes messagères devenues un poison planétaire (28 décembre 2026).
