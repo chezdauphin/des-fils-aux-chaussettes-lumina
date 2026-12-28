@@ -88,3 +88,5 @@ Quiz planète : économies du raccommodage d'une chaussette, eau, énergie, tran
 Fiches détaillées par identifiant dans l'arborescence : 00-intro, 01-chapitre-1, 01-chapitre-2 et sous-chapitre fil sophisme, 02-chapitre-3, 02-chapitre-4, 03-chapitre-5, 03-chapitre-6, 90-conclusion, 99-annexes, cadrage ED 139 / CNU 71, moins de 300 pages, filiations conservées (28 décembre 2026).
 
 Vérification point par point du soir, réajustements sans rien déconstruire : Lumina, liens, chevauchements, anglais automatique, corpus textes d'abord, cartes et identifiants, quiz, messagerie Gmail, accueil sobre, légende Fig. 27 (28 décembre 2026).
+
+Fig. 27 retirée des images citées dans le texte visé, numérotation des autres figures inchangée (28 décembre 2026).
