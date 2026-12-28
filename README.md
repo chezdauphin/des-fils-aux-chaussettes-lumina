@@ -98,3 +98,5 @@ Titre en haut de page : Thèse de Nathalie Courtaux Dauphin, chercheuse en Scien
 Radio orale interactive pour non-voyants : petits boutons radio sur tous les textes, chapitres et liens, lecture complète du texte, arrêter et reprendre la lecture, navigation orale (va à la page corpus, va à la page jeu, calendrier des événements), version bêta français et anglais (28 décembre 2026).
 
 Cas Kingly intégré explicitement, coquille « Glinky » corrigée : fiche complète en 7 niveaux ancrée en 02-chapitre-3, renvoi critique en 99-annexes, mentions « Avancé » et « Très bon » à dater et vérifier (28 décembre 2026).
+
+Lumina un peu plus grande, cercle avec ses satellites remis en place autour d'elle (29 décembre 2026).
