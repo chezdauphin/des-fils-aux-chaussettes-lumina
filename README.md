@@ -46,3 +46,5 @@ Fiches auteurs de la bibliographie : lien exact de chaque auteur avec la recherc
 
 Bouton « Retour au texte » toujours prévu quand le lecteur ou l'auditeur consulte une information supplémentaire liée à la thèse ; bibliographie ouverte aux transversalités entre sciences, non restreinte (28 décembre 2026).
 Plan de la thèse mis aux bons liens : introduction générale, Partie I archéologie, histoire et sémiotique du fil (chapitres 1 à 3), Partie II géographie industrielle, matières et écologie du rebut (chapitres 4 à 6), Partie III médiations technologiques, STIC et intelligence artificielle (chapitres 7 à 9), conclusion autour des fils des fils ; corpus triparti relié aux chapitres, à la bibliographie et à la banque d'images (28 décembre 2026).
+
+Méthodologie de recherche calée sur six mois minimum à temps plein et une année maximum : approche sémiotique et historique, analyse industrielle, documentaire et réglementaire, étude critique des médiations techniques et de l'IA, protocole et jalons mois 1 à 12 (28 décembre 2026).
