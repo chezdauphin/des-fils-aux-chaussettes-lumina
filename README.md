@@ -15,3 +15,5 @@ Images référencées dans les textes en Fig. n, pop-up au toucher (28 décembre
 Introduction en tête du sommaire : le fil qui abrite plutôt que le fil qui désordonne, problématique et plan en trois parties (28 décembre 2026).
 
 Menu « Choisissez votre langue » : français et anglais actifs en version bêta ; chinois, hindi, allemand et russe préparés pour plus tard (28 décembre 2026).
+
+Lumina sans drapeau, avec téléphone portable, montre intelligente et lunettes de communication ; toujours en phase avec l'éducation, droits de l'homme et droits de la terre (28 décembre 2026).
