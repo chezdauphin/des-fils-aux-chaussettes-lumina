@@ -37,3 +37,5 @@ Lumina en tête de la homepage, centrée et plus petite ; installation Android :
 Lumina remontée en tête de la homepage, centrée et plus petite, « Lumina, guide du portail » écrit plus petit, place laissée au menu de navigation ; journal de bord : après les petits boutons, préambule et introduction, tourniquet cliquable à penser plus tard (28 décembre 2026).
 
 Lumina en premier, tout en haut de la page, avant la date et avant le titre (28 décembre 2026).
+
+Cadrage doctoral inséré aux bons liens : problématique, QR1 à QR4, axes, corpus triparti, méthodologie triangulée ; trois plannings, une année maximum, présentation en janvier, soutenance en septembre (28 décembre 2026).
