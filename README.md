@@ -35,3 +35,5 @@ Lumina au milieu tout de suite en haut, comme Vesper dans Villa Notilus, même c
 Lumina en tête de la homepage, centrée et plus petite ; installation Android : icône « Thèse Lumina », bouton « Installer l'application » et instructions Chrome / Samsung Internet (28 décembre 2026).
 
 Lumina remontée en tête de la homepage, centrée et plus petite, « Lumina, guide du portail » écrit plus petit, place laissée au menu de navigation ; journal de bord : après les petits boutons, préambule et introduction, tourniquet cliquable à penser plus tard (28 décembre 2026).
+
+Lumina en premier, tout en haut de la page, avant la date et avant le titre (28 décembre 2026).
