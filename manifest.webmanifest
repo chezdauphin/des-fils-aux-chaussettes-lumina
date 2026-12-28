@@ -1,20 +1,74 @@
 {
-  "name": "La chaussette messagère — Thèse Nathalie Courtaux Dauphin 2026",
-  "short_name": "Lumina",
-  "description": "Portail de la thèse de Nathalie Courtaux Dauphin (2026, ED 139, Université Paris Nanterre). Navigation claire, mots simples, pour les chercheurs et le grand public, avec Lumina, guide des échanges.",
-  "lang": "fr",
-  "start_url": "./index.html",
-  "scope": "./",
+  "background_color": "#f6f1ea",
+  "categories": [
+    "education",
+    "books"
+  ],
+  "description": "Application de la thèse de Nathalie Courtaux Dauphin (2026, ED 139, Université Paris Nanterre) : sémiotique de la chaussette, mots et fils, économie circulaire et IA, avec Lumina au centre des échanges.",
+  "dir": "ltr",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#fff8ee",
-  "theme_color": "#1F3A5F",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
   "icons": [
     {
-      "src": "icon.svg",
+      "purpose": "any",
       "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
+      "src": "icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "any",
+      "src": "icon.svg",
+      "type": "image/svg+xml"
     }
-  ]
+  ],
+  "id": "./index.html",
+  "lang": "fr",
+  "name": "La chaussette messagère — Thèse de Nathalie Courtaux Dauphin",
+  "orientation": "portrait",
+  "scope": "./",
+  "short_name": "Thèse Lumina",
+  "shortcuts": [
+    {
+      "icons": [
+        {
+          "sizes": "any",
+          "src": "icon.svg",
+          "type": "image/svg+xml"
+        }
+      ],
+      "name": "Sommaire de la thèse",
+      "short_name": "Sommaire",
+      "url": "./index.html#vue-chapitres"
+    },
+    {
+      "icons": [
+        {
+          "sizes": "any",
+          "src": "icon.svg",
+          "type": "image/svg+xml"
+        }
+      ],
+      "name": "Échanges avec Lumina",
+      "short_name": "Lumina",
+      "url": "./index.html#vue-lumina"
+    },
+    {
+      "icons": [
+        {
+          "sizes": "any",
+          "src": "icon.svg",
+          "type": "image/svg+xml"
+        }
+      ],
+      "name": "Banque d'images",
+      "short_name": "Corpus",
+      "url": "./index.html#vue-images"
+    }
+  ],
+  "start_url": "./index.html",
+  "theme_color": "#1F3A5F"
 }

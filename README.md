@@ -31,3 +31,5 @@ Petit tourniquet d'objets autour de la planète chaussette : camion, goutte d'ea
 Annexe pollution textile : mot pollution relié au chapitre 3 et à la banque d'images (Ghana, Accra, 70 tonnes de déchets textiles, équivalences en volume et accumulation sur un an), chiffres à vérifier avant citation définitive (28 décembre 2026).
 
 Lumina au milieu tout de suite en haut, comme Vesper dans Villa Notilus, même charte esthétique ; lien pollution textile au niveau du plan avec retour à la page consultée (28 décembre 2026).
+
+Lumina en tête de la homepage, centrée et plus petite ; installation Android : icône « Thèse Lumina », bouton « Installer l'application » et instructions Chrome / Samsung Internet (28 décembre 2026).
