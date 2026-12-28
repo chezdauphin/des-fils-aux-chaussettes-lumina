@@ -1,7 +1,7 @@
 {
   "name": "La chaussette messagère — Thèse Nathalie Courtaux Dauphin 2026",
   "short_name": "Lumina",
-  "description": "Portail ludique de la thèse de Nathalie Courtaux Dauphin (2026, ED 139, Université Paris Nanterre), avec Lumina au centre des échanges.",
+  "description": "Portail de la thèse de Nathalie Courtaux Dauphin (2026, ED 139, Université Paris Nanterre). Navigation claire, mots simples, pour les chercheurs et le grand public, avec Lumina, guide des échanges.",
   "lang": "fr",
   "start_url": "./index.html",
   "scope": "./",
