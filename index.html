@@ -294,6 +294,18 @@ footer button{background:none;border:none;color:var(--indigo);font-weight:800;fo
 .voile .legende{max-width:58ch;margin-left:auto;margin-right:auto}
 .btn-vision{background:#fff;color:var(--indigo);border:none;border-radius:999px;padding:8px 16px;font-size:13.5px;font-weight:800;min-height:40px}
 .btn-vision.retour{background:var(--terre);color:#fff}
+
+/* introduction de la thèse : texte long, aligné à gauche pour la lecture */
+.cadre{scroll-margin-top:196px}
+.texte-these{text-align:left;max-width:62ch;margin:0 auto}
+.texte-these p{margin:9px 0;max-width:none;text-align:justify;hyphens:auto}
+.texte-these h3{margin:18px 0 6px;font-size:16.5px;color:var(--terre);text-align:left}
+.texte-these .parties{margin:8px 0 4px;padding-left:20px}
+.texte-these .parties li{margin:5px 0}
+.versions-anterieures{background:#f4f8fd;border:2px solid var(--line);border-radius:16px;padding:11px 14px;margin:16px auto 4px;max-width:62ch;text-align:left}
+.versions-anterieures p{margin:4px 0;max-width:none}
+.versions-anterieures ul{margin:6px 0 2px;padding-left:20px}
+.versions-anterieures li{margin:4px 0}
 </style>
 </head>
 <body>
@@ -318,6 +330,7 @@ footer button{background:none;border:none;color:var(--indigo);font-weight:800;fo
         <div class="panneau" role="menu">
           <div class="titre-menu">La thèse</div>
           <button type="button" data-scroll="cadre-sujet">Sujet et résumé</button>
+          <button type="button" data-scroll="cadre-introduction" data-vue="vue-chapitres">Introduction</button>
           <button type="button" data-aller="vue-chapitres">Sommaire</button>
           <button type="button" class="niveau2" data-chap="0">Chapitre 1 — Cadrage doctoral</button>
           <button type="button" class="niveau2" data-chap="1">Chapitre 2 — Traité et récits</button>
@@ -386,7 +399,7 @@ footer button{background:none;border:none;color:var(--indigo);font-weight:800;fo
         <span class="etincelle e2" aria-hidden="true">✿</span>
         <span class="etincelle e3" aria-hidden="true">✿</span>
         <button class="btn-lumina" id="btn-lumina-jour" type="button" aria-label="Lumina du jour : afficher son activité, son tissage et son décor">
-          <img data-lumina="1" class="lumina-rond" src="data:," alt="Lumina, la chaussette-bobine qui guide dans la thèse">
+          <img class="lumina-rond" data-lumina="1" src="data:," alt="Lumina, la chaussette-bobine qui guide dans la thèse">
         </button>
       </div>
       <h1><span class="accent">Lumina</span>, guide du portail</h1>
@@ -404,7 +417,8 @@ footer button{background:none;border:none;color:var(--indigo);font-weight:800;fo
         <button class="btn btn-blanc" id="btn-danser" type="button">💃 Animer Lumina</button>
       </div>
       <div class="ligne-btn">
-        <button class="btn btn-terre" type="button" data-aller="vue-chapitres">Lire le sommaire</button>
+        <button class="btn btn-terre" type="button" data-scroll="cadre-introduction" data-vue="vue-chapitres">Lire l'introduction</button>
+        <button class="btn btn-blanc" type="button" data-aller="vue-chapitres">Lire le sommaire</button>
         <button class="btn btn-blanc" type="button" data-aller="vue-jeu">Médiation interactive</button>
       </div>
       <p><button class="lien-sujet" type="button" data-aller="vue-chapitres">La Chaussette et le fil — le sujet de la thèse</button></p>
@@ -458,7 +472,37 @@ footer button{background:none;border:none;color:var(--indigo);font-weight:800;fo
   </section>
 
   <!-- ============ CHAPITRES ============ -->
-  <section class="vue" id="vue-chapitres" aria-label="Les 4 chapitres">
+  <section class="vue" id="vue-chapitres" aria-label="Introduction et les 4 chapitres">
+    <div class="cadre" id="cadre-introduction">
+      <span class="etiquette">Introduction · Une des premières introductions</span>
+      <h2>Introduction</h2>
+      <div class="texte-these">
+        <p>J'ouvre cette recherche par la chaussette et par son fil, autour d'une ligne directrice : le fil qui abrite plutôt que le fil qui désordonne. Ce petit objet ordinaire permet d'aborder des enjeux de communication, de langage, de matière et d'usage sans perdre l'ancrage dans les pratiques humaines. En Sciences de l'Information et de la Communication (71e section du CNU) au sein de l'École doctorale ED 139 à l'Université Paris Nanterre, l'information ne se réduit pas à un flux numérique désincarné : elle s'incarne dans des supports matériels, traverse des gestes techniques et des dispositifs de médiation, et produit du sens dans des contextes sociaux, culturels et industriels.</p>
+        <h3>0.2. Du pied marcheur et messager aux réseaux planétaires et aux passages de la vie</h3>
+        <p>Je suis le trajet qui relie l'humain tisseur, la marche et la protection du pied — l'un des outils qui ont permis d'être messager, de dire une appartenance et de faire circuler des messages, sans jamais constituer le premier absolu — aux réseaux et câbles qui tissent autour de la Terre, dans la mer et dans les maisons, comme une grande paire de chaussettes, jusqu'aux moments sensibles et intimes, de la naissance à la mort.</p>
+        <p>Dans cette perspective, la chaussette apparaît à travers des scènes marquantes de notre histoire et de nos usages : elle peut être mise au jour dans des sites archéologiques comme Mawangdui, servir à la Révolution française, accompagner le tricot solidaire des marraines de guerre de 1914-1918, traverser les codes de la mode, de la SAPE, du cinéma ou du football, s'offrir en cadeau de naissance ou marquer le recueillement dans la prière lorsque l'on se déchausse.</p>
+      </div>
+      <div class="refs"><span class="refs-titre">🖼️ Images citées dans ce passage — touchez une référence, elle s'ouvre en pop-up</span><div class="refs-ligne"><button class="ref-img" type="button" data-fig="27" aria-label="Ouvrir en pop-up la figure 27 : L'Odyssée de Nathalie, planche de synthèse, de Mawangdui à Nanterre"><span class="fig-num">Fig. 27</span>L'Odyssée de Nathalie, de Mawangdui à Nanterre</button><button class="ref-img" type="button" data-fig="31" aria-label="Ouvrir en pop-up la figure 31 : Chine, chaussettes brodées"><span class="fig-num">Fig. 31</span>Chine, chaussettes brodées</button><button class="ref-img" type="button" data-fig="32" aria-label="Ouvrir en pop-up la figure 32 : Bébés, danse et football"><span class="fig-num">Fig. 32</span>Bébés, danse et football</button><button class="ref-img" type="button" data-fig="29" aria-label="Ouvrir en pop-up la figure 29 : Les chaussettes messagères"><span class="fig-num">Fig. 29</span>Les chaussettes messagères</button></div></div>
+      <div class="texte-these">
+        <h3>0.3. Problématique et organisation de la recherche</h3>
+        <p>Je formule ainsi la problématique de ma thèse : comment faire vivre le fil qui abrite plutôt que qui désordonne lorsque la chaussette et le textile deviennent des déchets peu triables à cause de leurs composants (en réservant les nouvelles matières du marché pour plus tard), comment renseigner les fils pour trier et réutiliser, et comment développer une mémoire et une communication simple, accessible, encourageante et à faible coût (notamment sur TikTok et d'autres réseaux) afin que l'IA, l'industrie et le consommateur s'approprient le tri au quotidien.</p>
+        <p>Cette recherche se déploie sur trois années selon un plan en trois grandes parties :</p>
+        <ul class="parties">
+          <li><b>Partie I.</b> Le fil qui abrite, le messager, les mots et la grande paire de chaussettes.</li>
+          <li><b>Partie II.</b> La chaussette, ses trois polarités et le passage au déchet.</li>
+          <li><b>Partie III.</b> Renseigner les fils, communiquer à faible coût et approprier le tri par tous.</li>
+        </ul>
+      </div>
+      <div class="refs"><span class="refs-titre">🖼️ Déchets, tri et fibres — touchez une référence, elle s'ouvre en pop-up</span><div class="refs-ligne"><button class="ref-img" type="button" data-fig="12" aria-label="Ouvrir en pop-up la figure 12 : 70 tonnes de déchets textiles"><span class="fig-num">Fig. 12</span>70 tonnes de déchets textiles</button><button class="ref-img" type="button" data-fig="15" aria-label="Ouvrir en pop-up la figure 15 : Accra, vêtements usagés sur la plage"><span class="fig-num">Fig. 15</span>Accra, vêtements usagés sur la plage</button><button class="ref-img" type="button" data-fig="16" aria-label="Ouvrir en pop-up la figure 16 : Accra, la dune de vêtements"><span class="fig-num">Fig. 16</span>Accra, la dune de vêtements</button><button class="ref-img" type="button" data-fig="13" aria-label="Ouvrir en pop-up la figure 13 : Atlas mondial des fibres et normes"><span class="fig-num">Fig. 13</span>Atlas mondial des fibres et normes</button></div></div>
+      <div class="versions-anterieures">
+        <p><b>Deux versions antérieures, à comparer :</b></p>
+        <ul>
+          <li>Projet de thèse de doctorat — La chaussette et le fil (SIC / ED 139) V2</li>
+          <li>Projet de thèse — Le fil qui conduit (SIC / ED 139)</li>
+        </ul>
+      </div>
+    </div>
+
     <div class="cadre">
       <span class="etiquette">Sommaire</span>
       <h2>Les 4 chapitres, dans l'ordre</h2>
@@ -717,6 +761,7 @@ footer button{background:none;border:none;color:var(--indigo);font-weight:800;fo
       </div>
     </div>
     <ul class="journal">
+      <li><span class="date">28 décembre 2026</span>Introduction ajoutée en tête du sommaire, avant les 4 chapitres : une des premières introductions transmise par Nathalie, texte repris sans le déformer — le fil qui abrite plutôt que le fil qui désordonne, du pied marcheur et messager aux réseaux planétaires et aux passages de la vie (0.2), problématique et organisation en trois parties (0.3). Références d'images en pop-up dans le texte (Fig. 27, 31, 32, 29, puis Fig. 12, 15, 16, 13 pour les déchets, le tri et les fibres). Les deux versions antérieures sont notées en fin d'introduction : « La chaussette et le fil (SIC / ED 139) V2 » et « Le fil qui conduit (SIC / ED 139) ». Accès direct depuis l'accueil (« Lire l'introduction ») et le menu Thèse.</li>
       <li><span class="date">28 décembre 2026</span>Référencement des images, premier essai à ajuster : chaque image de la banque porte un numéro « Fig. 1 » à « Fig. 34 ». Dans les textes (accueil, les 4 chapitres, conclusion, échanges avec Lumina), les références citées s'ouvrent en pop-up avec l'image en grand, son numéro et sa légende complète, sans quitter le texte ; un bouton ramène au texte, un autre montre l'image dans la banque. Les 34 images sont citées au moins une fois, chacune dans le chapitre qui lui correspond.</li>
       <li><span class="date">28 décembre 2026</span>Correction demandée par Nathalie : Lumina tricote des chaussettes. Activité du jour, icône, accessoire et voix enregistrée corrigés.</li>
       <li><span class="date">28 décembre 2026</span>Banque d'images : 17 nouvelles images transmises ce jour, doublons retirés, 34 images au total. Matières et environnement : Bangladesh (TF1), Accra au Ghana (France 24, Liz Ricketts et la décharge textile), carte des pesticides et texte de présentation (Cash Investigation, France 2), puis les planches d'atlas signées dans l'image (eau et minéraux stratégiques, protection et souveraineté numérique avec et sans prévisions, légende grossie, métaux et matières premières critiques en guide, carte et légende). Tissage et gestes : sculpture textile suspendue, tapisseries monumentales en exposition, broderie de la pagode et des glycines. Chaussettes et récits : chaussettes-personnages panda, paresseux et lapin. Captures recadrées sans l'interface du téléphone ; l'atlas de protection reçu en deux exemplaires identiques est rangé une seule fois, et ses variantes presque identiques ont été retirées. Sources visibles notées en légende ; chiffres, libellés approximatifs des planches et droits restent à vérifier avant citation.</li>
@@ -759,7 +804,7 @@ footer button{background:none;border:none;color:var(--indigo);font-weight:800;fo
   <button class="fermer" type="button" data-fermer aria-label="Fermer">✕</button>
   <div class="vision-boite">
     <p class="vision-ref" id="vision-ref">Fig. 34</p>
-    <img data-lumina="1" id="vision-img" src="data:," alt="Image en grand">
+    <img id="vision-img" data-lumina="1" src="data:," alt="Image en grand">
     <p class="legende" id="vision-legende"></p>
     <div class="ligne-btn">
       <button class="btn-vision retour" type="button" data-fermer>↩ Retour au texte</button>
@@ -787,7 +832,7 @@ footer button{background:none;border:none;color:var(--indigo);font-weight:800;fo
   /* Lumina guide chaque page, en haut, et parle */
   var guides={
     "vue-accueil":"vous êtes sur la page d'accueil. Choisissez une rubrique dans le menu ou une carte.",
-    "vue-chapitres":"vous êtes dans le sommaire. Sélectionnez un chapitre, puis touchez une référence « Fig. » : l'image citée s'ouvre en pop-up, sans quitter le texte.",
+    "vue-chapitres":"vous êtes dans l'introduction et le sommaire. Lisez d'abord l'introduction, sélectionnez ensuite un chapitre, et touchez une référence « Fig. » : l'image citée s'ouvre en pop-up, sans quitter le texte.",
     "vue-lumina":"vous êtes dans les échanges. Envoyez un message, Lumina le transmet au récepteur.",
     "vue-jeu":"vous êtes dans la médiation interactive. Chaque exercice annonce son résultat à voix haute.",
     "vue-images":"vous êtes dans la banque d'images du corpus. Chaque image porte un numéro « Fig. » ; touchez-la pour l'afficher en grand.",

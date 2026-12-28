@@ -11,3 +11,5 @@ Lumina tricote des chaussettes (correction du 28 décembre 2026).
 Version française signalée par le drapeau français en haut de page (28 décembre 2026).
 
 Images référencées dans les textes en Fig. n, pop-up au toucher (28 décembre 2026).
+
+Introduction en tête du sommaire : le fil qui abrite plutôt que le fil qui désordonne, problématique et plan en trois parties (28 décembre 2026).
