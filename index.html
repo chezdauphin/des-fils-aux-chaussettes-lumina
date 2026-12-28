@@ -609,6 +609,62 @@ nav.principale .panneau{max-height:72vh;overflow:auto}
   padding:12px 14px;margin:12px auto 4px;max-width:66ch;text-align:left;scroll-margin-top:64px}
 .transversalites h3{color:var(--terre);text-align:left}
 .transversalites p{margin:6px 0;max-width:none;text-align:left}
+
+.agenda{margin:16px auto 14px;max-width:66ch;text-align:left;scroll-margin-top:64px}
+.agenda-couverture{position:relative;background:linear-gradient(160deg,#274b78,#1f3a5f 60%,#18304f);
+  border-radius:18px 18px 6px 6px;padding:26px 16px 14px;text-align:center;color:#fff;
+  box-shadow:0 12px 26px rgba(31,58,95,.28)}
+.agenda-couverture::before{content:"";position:absolute;top:9px;left:18px;right:18px;height:12px;
+  background:radial-gradient(circle at 6px 6px,#f6f1ea 0 4px,#93a9c4 4.5px 6px,transparent 6.5px);
+  background-size:34px 12px;background-repeat:repeat-x}
+.agenda-couverture::after{content:"";position:absolute;top:0;right:34px;width:16px;height:64px;
+  background:linear-gradient(180deg,#d06a42,#a44a28);clip-path:polygon(0 0,100% 0,100% 100%,50% 86%,0 100%)}
+.agenda-couverture h4{margin:2px 0 3px;color:#fff;font-size:21px;text-align:center}
+.agenda-couverture p{margin:2px auto;color:#dbe6f2;font-size:13.5px;text-align:center}
+.agenda-corps{background:#fffdf7;border:2px solid #e4d9c8;border-top:none;border-radius:6px 6px 18px 18px;
+  padding:14px 12px 12px;box-shadow:0 10px 22px rgba(31,58,95,.12)}
+.agenda-frise{display:flex;border-radius:12px;overflow:hidden;border:2px solid #e4d9c8;margin:2px 0 6px}
+.agenda-frise div{padding:8px 4px;color:#fff;text-align:center;font-weight:800;font-size:12px;line-height:1.3}
+.agenda-frise .f-corpus{flex:2;background:var(--teal)}
+.agenda-frise .f-redaction{flex:4;background:var(--terre)}
+.agenda-frise .f-relecture{flex:6;background:var(--violet)}
+.agenda-frise b{display:block;font-family:"Baloo 2",sans-serif;font-size:13.5px}
+.agenda-bascule{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 4px}
+.agenda-bascule button{background:#fff;border:2.5px solid var(--line);border-radius:999px;
+  padding:8px 15px;font-size:13.5px;font-weight:800;color:var(--indigo);min-height:44px}
+.agenda-bascule button[aria-pressed="true"]{background:var(--indigo);color:#fff;border-color:var(--indigo)}
+.agenda-mois{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0 4px}
+@media(max-width:560px){.agenda-mois{grid-template-columns:repeat(3,1fr)}}
+.mois-page{position:relative;background:#fff;border:2px solid #e4d9c8;border-radius:6px 12px 12px 6px;
+  padding:0 7px 9px;text-align:center;min-height:96px;color:var(--ink);
+  background-image:repeating-linear-gradient(180deg,transparent 0 17px,rgba(31,58,95,.09) 17px 18px);
+  background-position:0 34px;transition:opacity .2s ease,transform .15s ease}
+.mois-page:active{transform:scale(.97)}
+.mois-page .onglet{display:block;margin:0 -7px 6px;padding:4px 2px;color:#fff;border-radius:4px 10px 0 0;
+  font-family:"Baloo 2",sans-serif;font-weight:800;font-size:13px}
+.mois-page.p-corpus .onglet{background:var(--teal)}
+.mois-page.p-redaction .onglet{background:var(--terre)}
+.mois-page.p-relecture .onglet{background:var(--violet)}
+.mois-page .quoi{display:block;font-size:12px;font-weight:800;line-height:1.3}
+.mois-page .jalon{display:block;margin-top:4px;font-size:11px;font-weight:800;color:var(--terre)}
+.mois-page[aria-pressed="true"]{outline:3.5px solid var(--or);outline-offset:1px}
+.agenda.vue-6 .mois-page.p-relecture{opacity:.38}
+.agenda-page-ouverte{margin-top:12px;background:#fff;border:2px solid #e4d9c8;border-radius:14px;
+  padding:13px 15px 11px;position:relative}
+.agenda-page-ouverte::before{content:"";position:absolute;top:0;bottom:0;left:26px;width:2px;
+  background:rgba(194,94,58,.35)}
+.agenda-page-ouverte .date-page{display:inline-block;color:#fff;border-radius:999px;padding:3px 13px;
+  font-family:"Baloo 2",sans-serif;font-weight:800;font-size:13.5px;margin-left:16px}
+.agenda-page-ouverte h4{margin:8px 0 4px 16px;font-size:17px;color:var(--indigo)}
+.agenda-page-ouverte p{margin:4px 0 4px 16px;font-size:14px}
+.agenda-page-ouverte .agenda-lien{margin-left:16px;font-weight:800}
+.agenda-nav{display:flex;justify-content:space-between;gap:8px;margin:11px 0 2px 16px}
+.agenda-nav button{background:#eef4fb;border:2px solid var(--line);border-radius:999px;
+  padding:7px 14px;font-size:13px;font-weight:800;color:var(--indigo);min-height:42px}
+.agenda-nav button:disabled{opacity:.4}
+.agenda-legende{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin:10px 0 2px;
+  font-size:12.5px;font-weight:800;color:var(--muted)}
+.agenda-legende i{display:inline-block;width:13px;height:13px;border-radius:4px;margin-right:5px;vertical-align:-2px}
 </style>
 </head>
 <body>
@@ -678,6 +734,7 @@ nav.principale .panneau{max-height:72vh;overflow:auto}
           <a href="#cadrage-corpus" class="niveau2" data-scroll="cadrage-corpus" data-vue="vue-chapitres">Corpus triparti (chapitre 9)</a>
           <a href="#cadrage-methodologie" class="niveau2" data-scroll="cadrage-methodologie" data-vue="vue-chapitres">Méthodologie ED 139 · CNU 71, 6 à 12 mois à temps plein (chapitre 9)</a>
           <a href="#cadrage-plan" class="niveau2" data-scroll="cadrage-plan" data-vue="vue-chapitres">Jalons : mois 1-2 corpus, 3-6 rédaction, 7-12 relecture et soutenance</a>
+          <a href="#agenda-planning" class="niveau2" data-scroll="agenda-planning" data-vue="vue-chapitres">📓 Agenda du planning : les 12 mois en un coup d'œil</a>
           <a href="#cadre-bibliographie" data-scroll="cadre-bibliographie" data-vue="vue-annexes">📚 Bibliographie</a>
           <a href="#biblio-usages" class="niveau2" data-scroll="biblio-usages" data-vue="vue-annexes">Bibliographie : usages, médiations, médias</a>
           <a href="#biblio-anthropologie" class="niveau2" data-scroll="biblio-anthropologie" data-vue="vue-annexes">Bibliographie : anthropologie, gestes, vêtements</a>
@@ -1243,6 +1300,54 @@ nav.principale .panneau{max-height:72vh;overflow:auto}
 
           <h3 id="cadrage-plan">Plan d'action et jalons : de six mois minimum à une année maximum, à temps plein</h3>
           <p>Un seul protocole, calé sur <b>six mois minimum et une année maximum, à temps plein</b>, dans l'horizon de la <b>quatrième année</b> : <b>mois 1-2, le corpus</b> en trois volets ; <b>mois 3-6, la rédaction</b> ; <b>mois 7-12, la relecture et la soutenance</b>. À six mois, le manuscrit est complet ; à douze mois au plus tard, la thèse est relue, déposée et soutenue.</p>
+
+          <div class="agenda" id="agenda-planning">
+            <div class="agenda-couverture">
+              <h4>📓 Agenda de la thèse</h4>
+              <p>Le planning en un coup d'œil : douze mois à temps plein, de la consolidation du corpus à la soutenance. Touchez un mois pour ouvrir sa page.</p>
+            </div>
+            <div class="agenda-corps">
+              <div class="agenda-frise" aria-label="Vision du planning : mois 1-2 corpus, mois 3-6 rédaction, mois 7-12 relecture et soutenance">
+                <div class="f-corpus"><b>Mois 1-2</b>Corpus</div>
+                <div class="f-redaction"><b>Mois 3-6</b>Rédaction</div>
+                <div class="f-relecture"><b>Mois 7-12</b>Relecture et soutenance</div>
+              </div>
+              <div class="agenda-bascule" role="group" aria-label="Choisir la vision du planning">
+                <button type="button" id="agenda-vue-6" aria-pressed="false">⭐ 6 mois : manuscrit complet</button>
+                <button type="button" id="agenda-vue-12" aria-pressed="true">🎓 12 mois : jusqu'à la soutenance</button>
+              </div>
+              <div class="agenda-mois" role="group" aria-label="Les douze mois de l'agenda">
+                <button type="button" class="mois-page p-corpus" data-mois="1" aria-pressed="true"><span class="onglet">Mois 1</span><span class="quoi">Corpus : consolidation, QR1 à QR4</span></button>
+                <button type="button" class="mois-page p-corpus" data-mois="2" aria-pressed="false"><span class="onglet">Mois 2</span><span class="quoi">Corpus : les trois volets indexés</span></button>
+                <button type="button" class="mois-page p-redaction" data-mois="3" aria-pressed="false"><span class="onglet">Mois 3</span><span class="quoi">Rédaction : partie I, chapitres 1 à 3</span></button>
+                <button type="button" class="mois-page p-redaction" data-mois="4" aria-pressed="false"><span class="onglet">Mois 4</span><span class="quoi">Rédaction : partie II, chapitres 4 à 6</span></button>
+                <button type="button" class="mois-page p-redaction" data-mois="5" aria-pressed="false"><span class="onglet">Mois 5</span><span class="quoi">Rédaction : partie III, chapitres 7 à 9</span></button>
+                <button type="button" class="mois-page p-redaction" data-mois="6" aria-pressed="false"><span class="onglet">Mois 6</span><span class="quoi">Conclusion, les fils des fils</span><span class="jalon">⭐ Manuscrit complet</span></button>
+                <button type="button" class="mois-page p-relecture" data-mois="7" aria-pressed="false"><span class="onglet">Mois 7</span><span class="quoi">Relecture critique</span></button>
+                <button type="button" class="mois-page p-relecture" data-mois="8" aria-pressed="false"><span class="onglet">Mois 8</span><span class="quoi">Bibliographie harmonisée</span></button>
+                <button type="button" class="mois-page p-relecture" data-mois="9" aria-pressed="false"><span class="onglet">Mois 9</span><span class="quoi">Articles CNU 71</span></button>
+                <button type="button" class="mois-page p-relecture" data-mois="10" aria-pressed="false"><span class="onglet">Mois 10</span><span class="quoi">Finalisation du manuscrit</span></button>
+                <button type="button" class="mois-page p-relecture" data-mois="11" aria-pressed="false"><span class="onglet">Mois 11</span><span class="quoi">Dépôt, préparation de la soutenance</span></button>
+                <button type="button" class="mois-page p-relecture" data-mois="12" aria-pressed="false"><span class="onglet">Mois 12</span><span class="quoi">Soutenance à Paris Nanterre</span><span class="jalon">🎓 Au plus tard</span></button>
+              </div>
+              <div class="agenda-page-ouverte" aria-live="polite">
+                <span class="date-page" id="agenda-date" style="background:var(--teal)">Mois 1 · Corpus</span>
+                <h4 id="agenda-titre">Consolidation du corpus, questions stabilisées</h4>
+                <p id="agenda-texte">Consolidation du corpus triparti, stabilisation des questions de recherche QR1 à QR4 et arbitrage des sources : on garde ce qui sert la démonstration, on écarte le reste, sans rien inventer.</p>
+                <p class="agenda-lien" id="agenda-lien-boite">→ <a id="agenda-lien" href="#cadrage-corpus" data-scroll="cadrage-corpus" data-vue="vue-chapitres">Le corpus triparti, en trois volets</a></p>
+                <div class="agenda-nav">
+                  <button type="button" id="agenda-prec" disabled>← Mois d'avant</button>
+                  <button type="button" id="agenda-suiv">Mois suivant →</button>
+                </div>
+              </div>
+              <p class="agenda-legende">
+                <span><i style="background:var(--teal)"></i>Corpus, mois 1-2</span>
+                <span><i style="background:var(--terre)"></i>Rédaction, mois 3-6</span>
+                <span><i style="background:var(--violet)"></i>Relecture et soutenance, mois 7-12</span>
+              </p>
+            </div>
+          </div>
+
           <div class="annees">
             <article class="annee"><h4>Mois 1-2 — Le corpus, en trois volets</h4><ul><li><b>Volet 1, archéologique, historique et sémiotique</b> (partie I) : Mawangdui, Vindolanda, Égypte copte, codes, marraines de guerre, sémiotique de la chaussette messagère</li><li><b>Volet 2, industriel, matériel et réglementaire</b> (partie II) : Datang/Zhuji, Turquie, Troyes, fibres et mélanges, REACH, ADEME / Refashion</li><li><b>Volet 3, médiatique, STIC, IA et Phare-Chaussette</b> (partie III) : vision par ordinateur, spectroscopie NIR, renseignement des fils</li><li>Codage et indexation des documents de travail, grille de décodage du « message textile »</li></ul></article>
             <article class="annee"><h4>Mois 3-6 — La rédaction</h4><ul><li>Rédaction des trois parties et des neuf chapitres, dans l'ordre du plan</li><li>Expérimentation Phare-Chaussette intégrée au chapitre 9 : limites de la vision et du NIR, modèle de médiation</li><li>Synthèse médiologique et prospective, conclusion « les fils des fils »</li><li>À la fin du mois 6 : manuscrit complet, le minimum de six mois à temps plein est atteint</li></ul></article>
@@ -1899,7 +2004,7 @@ nav.principale .panneau{max-height:72vh;overflow:auto}
       <p>Chaque lien est renseigné : touchez, la page s'ouvre. Rien ne mène nulle part.</p>
       <ul class="plan-site">
         <li><a href="#vue-accueil" data-aller="vue-accueil">Accueil</a> — <a href="#cadre-lumina-jour" data-scroll="cadre-lumina-jour" data-vue="vue-accueil">Lumina du jour</a> · <a href="#cadre-saisons" data-scroll="cadre-saisons" data-vue="vue-accueil">Lumina au fil des saisons</a> · <a href="#cadre-phrase-jour" data-scroll="cadre-phrase-jour" data-vue="vue-accueil">Découverte du jour et phrase du sage</a> · <a href="#cadre-sujet" data-scroll="cadre-sujet" data-vue="vue-accueil">Sujet et résumé</a> · <a href="#cadre-sciences" data-scroll="cadre-sciences" data-vue="vue-accueil">Le fil de nos sciences depuis 2000 ans avant J.-C.</a> · <a href="#cadre-calendrier" data-scroll="cadre-calendrier" data-vue="vue-accueil">Calendrier planète</a> · <a href="#cadre-installer" data-scroll="cadre-installer" data-vue="vue-accueil">Installer l'application</a></li>
-        <li><a href="#cadre-sommaire" data-scroll="cadre-sommaire" data-vue="vue-chapitres">Thèse : plan et sommaire — 3 parties, 9 chapitres</a> — <a href="#cadre-introduction" data-scroll="cadre-introduction" data-vue="vue-chapitres">Introduction générale</a> · <a href="#partie-1" data-scroll="partie-1" data-vue="vue-chapitres">Partie I, archéologie, histoire et sémiotique</a> : <a href="#chapitre-1" data-chap="0">chapitre 1</a> · <a href="#chapitre-2" data-chap="1">chapitre 2</a> · <a href="#chapitre-3" data-chap="2">chapitre 3</a> · <a href="#partie-2" data-scroll="partie-2" data-vue="vue-chapitres">Partie II, géographie industrielle, matières et écologie du rebut</a> : <a href="#chapitre-4" data-chap="3">chapitre 4</a> · <a href="#chapitre-5" data-chap="4">chapitre 5</a> · <a href="#chapitre-6" data-chap="5">chapitre 6</a> · <a href="#partie-3" data-scroll="partie-3" data-vue="vue-chapitres">Partie III, médiations technologiques, STIC et IA</a> : <a href="#chapitre-7" data-chap="6">chapitre 7</a> · <a href="#chapitre-8" data-chap="7">chapitre 8</a> · <a href="#chapitre-9" data-chap="8">chapitre 9</a> · <a href="#cadre-conclusion" data-scroll="cadre-conclusion" data-vue="vue-chapitres">Conclusion générale, les fils des fils</a> · Cadrage : <a href="#cadrage-ancrage" data-scroll="cadrage-ancrage" data-vue="vue-chapitres">ancrage ED 139 · CNU 71</a> · <a href="#cadrage-problematique" data-scroll="cadrage-problematique" data-vue="vue-chapitres">problématique et QR1 à QR4</a> · <a href="#cadrage-etat-art" data-scroll="cadrage-etat-art" data-vue="vue-chapitres">état de l'art, axes 1 à 4</a> · <a href="#cadrage-corpus" data-scroll="cadrage-corpus" data-vue="vue-chapitres">corpus triparti évolutif, volets 1 à 3</a> · <a href="#cadrage-methodologie" data-scroll="cadrage-methodologie" data-vue="vue-chapitres">méthodologie ED 139 · CNU 71, 6 à 12 mois à temps plein</a> · <a href="#cadrage-plan" data-scroll="cadrage-plan" data-vue="vue-chapitres">jalons : mois 1-2 corpus, 3-6 rédaction, 7-12 relecture et soutenance</a></li>
+        <li><a href="#cadre-sommaire" data-scroll="cadre-sommaire" data-vue="vue-chapitres">Thèse : plan et sommaire — 3 parties, 9 chapitres</a> — <a href="#cadre-introduction" data-scroll="cadre-introduction" data-vue="vue-chapitres">Introduction générale</a> · <a href="#partie-1" data-scroll="partie-1" data-vue="vue-chapitres">Partie I, archéologie, histoire et sémiotique</a> : <a href="#chapitre-1" data-chap="0">chapitre 1</a> · <a href="#chapitre-2" data-chap="1">chapitre 2</a> · <a href="#chapitre-3" data-chap="2">chapitre 3</a> · <a href="#partie-2" data-scroll="partie-2" data-vue="vue-chapitres">Partie II, géographie industrielle, matières et écologie du rebut</a> : <a href="#chapitre-4" data-chap="3">chapitre 4</a> · <a href="#chapitre-5" data-chap="4">chapitre 5</a> · <a href="#chapitre-6" data-chap="5">chapitre 6</a> · <a href="#partie-3" data-scroll="partie-3" data-vue="vue-chapitres">Partie III, médiations technologiques, STIC et IA</a> : <a href="#chapitre-7" data-chap="6">chapitre 7</a> · <a href="#chapitre-8" data-chap="7">chapitre 8</a> · <a href="#chapitre-9" data-chap="8">chapitre 9</a> · <a href="#cadre-conclusion" data-scroll="cadre-conclusion" data-vue="vue-chapitres">Conclusion générale, les fils des fils</a> · Cadrage : <a href="#cadrage-ancrage" data-scroll="cadrage-ancrage" data-vue="vue-chapitres">ancrage ED 139 · CNU 71</a> · <a href="#cadrage-problematique" data-scroll="cadrage-problematique" data-vue="vue-chapitres">problématique et QR1 à QR4</a> · <a href="#cadrage-etat-art" data-scroll="cadrage-etat-art" data-vue="vue-chapitres">état de l'art, axes 1 à 4</a> · <a href="#cadrage-corpus" data-scroll="cadrage-corpus" data-vue="vue-chapitres">corpus triparti évolutif, volets 1 à 3</a> · <a href="#cadrage-methodologie" data-scroll="cadrage-methodologie" data-vue="vue-chapitres">méthodologie ED 139 · CNU 71, 6 à 12 mois à temps plein</a> · <a href="#cadrage-plan" data-scroll="cadrage-plan" data-vue="vue-chapitres">jalons : mois 1-2 corpus, 3-6 rédaction, 7-12 relecture et soutenance</a> · <a href="#agenda-planning" data-scroll="agenda-planning" data-vue="vue-chapitres">📓 agenda du planning, les 12 mois à feuilleter</a></li>
         <li><a href="#vue-annexes" data-aller="vue-annexes">Annexes</a> — <a href="#cadre-bibliographie" data-scroll="cadre-bibliographie" data-vue="vue-annexes">📚 Bibliographie indicative et évolutive (V3)</a> : <a href="#biblio-usages" data-scroll="biblio-usages" data-vue="vue-annexes">usages, médiations, médias</a> · <a href="#biblio-anthropologie" data-scroll="biblio-anthropologie" data-vue="vue-annexes">anthropologie, gestes, vêtements</a> · <a href="#biblio-techniques" data-scroll="biblio-techniques" data-vue="vue-annexes">techniques, objets, déchets</a> · <a href="#biblio-histoire" data-scroll="biblio-histoire" data-vue="vue-annexes">histoire, psychologie, ED 139</a> · <a href="#biblio-transversalites" data-scroll="biblio-transversalites" data-vue="vue-annexes">transversalités, bibliothèque ouverte</a> · <a href="#cadre-dictionnaire" data-scroll="cadre-dictionnaire" data-vue="vue-annexes">Dictionnaire de la thèse</a> · <a href="#cadre-pollution" data-scroll="cadre-pollution" data-vue="vue-annexes">Annexe pollution textile (chapitre 5)</a> · <a href="#cadre-glossaire" data-scroll="cadre-glossaire" data-vue="vue-annexes">Glossaire des sages</a></li>
         <li><a href="#vue-lumina" data-aller="vue-lumina">Échanges avec Lumina</a> · <button class="lien-retour ouvrir-radio" type="button">🎧 Émission radio avec Lumina</button></li>
         <li><a href="#vue-jeu" data-aller="vue-jeu">Médiation interactive</a> — <a href="#cadre-memo" data-scroll="cadre-memo" data-vue="vue-jeu">Mémoire des paires</a> · <a href="#cadre-quiz" data-scroll="cadre-quiz" data-vue="vue-jeu">Quiz</a> · <a href="#cadre-gestes" data-scroll="cadre-gestes" data-vue="vue-jeu">Pratiques responsables</a></li>
@@ -3225,6 +3330,92 @@ nav.principale .panneau{max-height:72vh;overflow:auto}
     "Mois 3-6 — La rédaction":"Months 3-6 — Writing",
     "Minimum : six mois à temps plein":"Minimum: six months full time",
     "Maximum : une année à temps plein":"Maximum: one year full time",
+    "📓 Agenda du planning : les 12 mois en un coup d'œil":"📓 Planning diary: the 12 months at a glance",
+    "📓 agenda du planning, les 12 mois à feuilleter":"📓 planning diary, the 12 months to leaf through",
+    "📓 Agenda de la thèse":"📓 Thesis diary",
+    "Le planning en un coup d'œil : douze mois à temps plein, de la consolidation du corpus à la soutenance. Touchez un mois pour ouvrir sa page.":
+      "The planning at a glance: twelve months full time, from consolidating the corpus to the defence. Touch a month to open its page.",
+    "Mois 1-2":"Months 1-2","Mois 3-6":"Months 3-6","Mois 7-12":"Months 7-12",
+    "Corpus":"Corpus","Rédaction":"Writing","Relecture et soutenance":"Proofreading and defence",
+    "⭐ 6 mois : manuscrit complet":"⭐ 6 months: complete manuscript",
+    "🎓 12 mois : jusqu'à la soutenance":"🎓 12 months: through to the defence",
+    "Mois 1":"Month 1","Mois 2":"Month 2","Mois 3":"Month 3","Mois 4":"Month 4",
+    "Mois 5":"Month 5","Mois 6":"Month 6","Mois 7":"Month 7","Mois 8":"Month 8",
+    "Mois 9":"Month 9","Mois 10":"Month 10","Mois 11":"Month 11","Mois 12":"Month 12",
+    "Corpus : consolidation, QR1 à QR4":"Corpus: consolidation, QR1 to QR4",
+    "Corpus : les trois volets indexés":"Corpus: the three parts indexed",
+    "Rédaction : partie I, chapitres 1 à 3":"Writing: part I, chapters 1 to 3",
+    "Rédaction : partie II, chapitres 4 à 6":"Writing: part II, chapters 4 to 6",
+    "Rédaction : partie III, chapitres 7 à 9":"Writing: part III, chapters 7 to 9",
+    "Conclusion, les fils des fils":"Conclusion, the threads of the sons",
+    "⭐ Manuscrit complet":"⭐ Complete manuscript",
+    "Relecture critique":"Critical proofreading",
+    "Bibliographie harmonisée":"Bibliography harmonised",
+    "Articles CNU 71":"CNU 71 articles",
+    "Finalisation du manuscrit":"Finalising the manuscript",
+    "Dépôt, préparation de la soutenance":"Submission, preparing the defence",
+    "Soutenance à Paris Nanterre":"Defence at Paris Nanterre",
+    "🎓 Au plus tard":"🎓 At the latest",
+    "Mois 1 · Corpus":"Month 1 · Corpus",
+    "Consolidation du corpus, questions stabilisées":"Consolidating the corpus, questions stabilised",
+    "Consolidation du corpus triparti, stabilisation des questions de recherche QR1 à QR4 et arbitrage des sources : on garde ce qui sert la démonstration, on écarte le reste, sans rien inventer.":
+      "Consolidation of the three-part corpus, stabilisation of research questions QR1 to QR4 and arbitration of sources: keep what serves the demonstration, set the rest aside, invent nothing.",
+    "Le corpus triparti, en trois volets":"The three-part corpus",
+    "← Mois d'avant":"← Previous month","Mois suivant →":"Next month →",
+    "Corpus, mois 1-2":"Corpus, months 1-2","Rédaction, mois 3-6":"Writing, months 3-6",
+    "Relecture et soutenance, mois 7-12":"Proofreading and defence, months 7-12",
+    "Les trois volets réunis, indexés et analysés":"The three parts gathered, indexed and analysed",
+    "Volet 1, archéologique, historique et sémiotique ; volet 2, industriel, matériel et réglementaire ; volet 3, médiatique, STIC, IA et Phare-Chaussette. Codage et indexation des documents de travail, grille de décodage du « message textile ».":
+      "Part 1, archaeological, historical and semiotic; part 2, industrial, material and regulatory; part 3, media, ICT, AI and Phare-Chaussette. Coding and indexing of working documents, decoding grid for the “textile message”.",
+    "La méthodologie, étape par étape":"The methodology, step by step",
+    "Partie I : archéologie, histoire et sémiotique du fil":"Part I: archaeology, history and semiotics of the thread",
+    "Rédaction croisée des chapitres 1 à 3 : aux origines de la maille et du fil, codes, normes et circulations symboliques, sémiotique de la chaussette messagère.":
+      "Cross-writing of chapters 1 to 3: origins of knitting and thread, codes, norms and symbolic circulations, semiotics of the messenger sock.",
+    "Partie I, chapitres 1 à 3":"Part I, chapters 1 to 3",
+    "Partie II : géographie industrielle, matières et écologie du rebut":"Part II: industrial geography, materials and ecology of waste",
+    "Rédaction des chapitres 4 à 6 : cartographie mondiale de la production, typologie des fibres et brouillage du tri, l'alchimie du fil et la résistance douce.":
+      "Writing chapters 4 to 6: world map of production, fibre typology and sorting confusion, the alchemy of the thread and gentle resistance.",
+    "Partie II, chapitres 4 à 6":"Part II, chapters 4 to 6",
+    "Partie III : médiations technologiques, STIC et intelligence artificielle":"Part III: technological mediations, ICT and artificial intelligence",
+    "Rédaction des chapitres 7 à 9 : lisibilité des textiles déformables et limites techniques, renseignement des fils et appropriation, dispositifs de médiation et Phare-Chaussette.":
+      "Writing chapters 7 to 9: legibility of deformable textiles and technical limits, documenting threads and appropriation, mediation devices and Phare-Chaussette.",
+    "Partie III, chapitres 7 à 9":"Part III, chapters 7 to 9",
+    "Inter-conclusion et conclusion : les fils des fils ⭐":"Inter-conclusion and conclusion: the threads of the sons ⭐",
+    "Intégration de l'inter-conclusion et de la conclusion générale, synthèse autour des « fils des fils ». À la fin du mois 6, le manuscrit est complet : le minimum de six mois à temps plein est atteint.":
+      "Integration of the inter-conclusion and general conclusion, synthesis around the “threads of the sons”. At the end of month 6, the manuscript is complete: the six-month full-time minimum is reached.",
+    "Conclusion générale, les fils des fils":"General conclusion, the threads of the sons",
+    "Relecture critique de l'ensemble : le fil du fils, les fils des fils, tient-il d'un bout à l'autre ? Corrections de fond et de forme, chapitre par chapitre.":
+      "Critical proofreading of the whole: does the thread of the son, the threads of the sons, hold from end to end? Corrections of substance and form, chapter by chapter.",
+    "Relire le plan : 3 parties, 9 chapitres":"Reread the plan: 3 parts, 9 chapters",
+    "Harmonisation bibliographique":"Bibliography harmonisation",
+    "Harmonisation de la bibliographie, vérification des citations et des pages exactes dans les ouvrages, fiches auteur par auteur complétées.":
+      "Harmonising the bibliography, checking quotations and exact pages in the works, author-by-author files completed.",
+    "La bibliographie, auteur par auteur":"The bibliography, author by author",
+    "Articles dans des revues qualifiantes CNU 71":"Articles in qualifying CNU 71 journals",
+    "Deux articles tirés de la thèse, pour des revues qualifiantes de la 71e section du CNU : la chaussette messagère entre dans la conversation scientifique.":
+      "Two articles drawn from the thesis, for qualifying journals of the 71st section of the CNU: the messenger sock enters the scientific conversation.",
+    "L'ancrage ED 139 · CNU 71":"The ED 139 · CNU 71 anchoring",
+    "Finalisation du manuscrit de reprise":"Finalising the resumption manuscript",
+    "Finalisation du manuscrit de reprise : dernières corrections, sommaire, annexes et bibliographie arrêtés, dans l'horizon de la quatrième année.":
+      "Finalising the resumption manuscript: last corrections, contents, appendices and bibliography settled, within the horizon of the fourth year.",
+    "Le plan d'action et les jalons":"The action plan and milestones",
+    "Dépôt du mémoire, préparation de la soutenance":"Submitting the thesis, preparing the defence",
+    "Dépôt du mémoire de thèse et préparation de la présentation de soutenance : le parcours, la problématique, les résultats, en mots simples comme en mots savants.":
+      "Submission of the thesis and preparation of the defence presentation: the journey, the research question, the results, in simple words as in scholarly words.",
+    "La méthodologie ED 139 · CNU 71":"The ED 139 · CNU 71 methodology",
+    "Soutenance de doctorat 🎓":"Doctoral defence 🎓",
+    "Soutenance de doctorat à l'Université Paris Nanterre (ED 139, CNU 71), au plus tard à la fin du mois 12 : une année maximum à temps plein, pas un mois de plus.":
+      "Doctoral defence at Paris Nanterre University (ED 139, CNU 71), by the end of month 12 at the latest: one year maximum full time, not a month more.",
+    "L'introduction générale":"The general introduction",
+    "Mois 2 · Corpus":"Month 2 · Corpus",
+    "Mois 3 · Rédaction":"Month 3 · Writing","Mois 4 · Rédaction":"Month 4 · Writing",
+    "Mois 5 · Rédaction":"Month 5 · Writing","Mois 6 · Rédaction":"Month 6 · Writing",
+    "Mois 7 · Relecture et soutenance":"Month 7 · Proofreading and defence",
+    "Mois 8 · Relecture et soutenance":"Month 8 · Proofreading and defence",
+    "Mois 9 · Relecture et soutenance":"Month 9 · Proofreading and defence",
+    "Mois 10 · Relecture et soutenance":"Month 10 · Proofreading and defence",
+    "Mois 11 · Relecture et soutenance":"Month 11 · Proofreading and defence",
+    "Mois 12 · Relecture et soutenance":"Month 12 · Proofreading and defence",
     "Partie I.":"Part I.","Partie II.":"Part II.","Partie III.":"Part III.",
     "Le fil qui abrite, le messager, les mots et la grande paire de chaussettes.":
       "The thread that shelters, the messenger, words and the great pair of socks.",
@@ -3923,6 +4114,89 @@ nav.principale .panneau{max-height:72vh;overflow:auto}
   majMenu();
 })();
 </script>
-<script>(function(){var f=document.querySelector("img.lumina-rond");if(!f)return;document.querySelectorAll('img[src="data:,lumina-partagee"]').forEach(function(i){i.src=f.src;});})();</script>
-</body>
+<script>
+/* agenda du planning : ouvrir la page de chaque mois, vision 6 ou 12 mois */
+(function(){
+  var agenda=document.getElementById("agenda-planning");
+  if(!agenda)return;
+  var pages={
+    1:{phase:"Corpus",couleur:"var(--teal)",titre:"Consolidation du corpus, questions stabilisées",
+      texte:"Consolidation du corpus triparti, stabilisation des questions de recherche QR1 à QR4 et arbitrage des sources : on garde ce qui sert la démonstration, on écarte le reste, sans rien inventer.",
+      lien:"#cadrage-corpus",cible:"cadrage-corpus",vue:"vue-chapitres",libelle:"Le corpus triparti, en trois volets"},
+    2:{phase:"Corpus",couleur:"var(--teal)",titre:"Les trois volets réunis, indexés et analysés",
+      texte:"Volet 1, archéologique, historique et sémiotique ; volet 2, industriel, matériel et réglementaire ; volet 3, médiatique, STIC, IA et Phare-Chaussette. Codage et indexation des documents de travail, grille de décodage du « message textile ».",
+      lien:"#cadrage-methodologie",cible:"cadrage-methodologie",vue:"vue-chapitres",libelle:"La méthodologie, étape par étape"},
+    3:{phase:"Rédaction",couleur:"var(--terre)",titre:"Partie I : archéologie, histoire et sémiotique du fil",
+      texte:"Rédaction croisée des chapitres 1 à 3 : aux origines de la maille et du fil, codes, normes et circulations symboliques, sémiotique de la chaussette messagère.",
+      lien:"#partie-1",cible:"partie-1",vue:"vue-chapitres",libelle:"Partie I, chapitres 1 à 3"},
+    4:{phase:"Rédaction",couleur:"var(--terre)",titre:"Partie II : géographie industrielle, matières et écologie du rebut",
+      texte:"Rédaction des chapitres 4 à 6 : cartographie mondiale de la production, typologie des fibres et brouillage du tri, l'alchimie du fil et la résistance douce.",
+      lien:"#partie-2",cible:"partie-2",vue:"vue-chapitres",libelle:"Partie II, chapitres 4 à 6"},
+    5:{phase:"Rédaction",couleur:"var(--terre)",titre:"Partie III : médiations technologiques, STIC et intelligence artificielle",
+      texte:"Rédaction des chapitres 7 à 9 : lisibilité des textiles déformables et limites techniques, renseignement des fils et appropriation, dispositifs de médiation et Phare-Chaussette.",
+      lien:"#partie-3",cible:"partie-3",vue:"vue-chapitres",libelle:"Partie III, chapitres 7 à 9"},
+    6:{phase:"Rédaction",couleur:"var(--terre)",titre:"Inter-conclusion et conclusion : les fils des fils ⭐",
+      texte:"Intégration de l'inter-conclusion et de la conclusion générale, synthèse autour des « fils des fils ». À la fin du mois 6, le manuscrit est complet : le minimum de six mois à temps plein est atteint.",
+      lien:"#cadre-conclusion",cible:"cadre-conclusion",vue:"vue-chapitres",libelle:"Conclusion générale, les fils des fils"},
+    7:{phase:"Relecture et soutenance",couleur:"var(--violet)",titre:"Relecture critique",
+      texte:"Relecture critique de l'ensemble : le fil du fils, les fils des fils, tient-il d'un bout à l'autre ? Corrections de fond et de forme, chapitre par chapitre.",
+      lien:"#cadre-sommaire",cible:"cadre-sommaire",vue:"vue-chapitres",libelle:"Relire le plan : 3 parties, 9 chapitres"},
+    8:{phase:"Relecture et soutenance",couleur:"var(--violet)",titre:"Harmonisation bibliographique",
+      texte:"Harmonisation de la bibliographie, vérification des citations et des pages exactes dans les ouvrages, fiches auteur par auteur complétées.",
+      lien:"#cadre-bibliographie",cible:"cadre-bibliographie",vue:"vue-annexes",libelle:"La bibliographie, auteur par auteur"},
+    9:{phase:"Relecture et soutenance",couleur:"var(--violet)",titre:"Articles dans des revues qualifiantes CNU 71",
+      texte:"Deux articles tirés de la thèse, pour des revues qualifiantes de la 71e section du CNU : la chaussette messagère entre dans la conversation scientifique.",
+      lien:"#cadrage-ancrage",cible:"cadrage-ancrage",vue:"vue-chapitres",libelle:"L'ancrage ED 139 · CNU 71"},
+    10:{phase:"Relecture et soutenance",couleur:"var(--violet)",titre:"Finalisation du manuscrit de reprise",
+      texte:"Finalisation du manuscrit de reprise : dernières corrections, sommaire, annexes et bibliographie arrêtés, dans l'horizon de la quatrième année.",
+      lien:"#cadrage-plan",cible:"cadrage-plan",vue:"vue-chapitres",libelle:"Le plan d'action et les jalons"},
+    11:{phase:"Relecture et soutenance",couleur:"var(--violet)",titre:"Dépôt du mémoire, préparation de la soutenance",
+      texte:"Dépôt du mémoire de thèse et préparation de la présentation de soutenance : le parcours, la problématique, les résultats, en mots simples comme en mots savants.",
+      lien:"#cadrage-methodologie",cible:"cadrage-methodologie",vue:"vue-chapitres",libelle:"La méthodologie ED 139 · CNU 71"},
+    12:{phase:"Relecture et soutenance",couleur:"var(--violet)",titre:"Soutenance de doctorat 🎓",
+      texte:"Soutenance de doctorat à l'Université Paris Nanterre (ED 139, CNU 71), au plus tard à la fin du mois 12 : une année maximum à temps plein, pas un mois de plus.",
+      lien:"#cadre-introduction",cible:"cadre-introduction",vue:"vue-chapitres",libelle:"L'introduction générale"}
+  };
+  var actuel=1;
+  var dateEl=document.getElementById("agenda-date"),
+      titreEl=document.getElementById("agenda-titre"),
+      texteEl=document.getElementById("agenda-texte"),
+      lienEl=document.getElementById("agenda-lien"),
+      prec=document.getElementById("agenda-prec"),
+      suiv=document.getElementById("agenda-suiv");
+  function ouvrir(n){
+    actuel=Math.max(1,Math.min(12,n));
+    var p=pages[actuel];
+    dateEl.textContent="Mois "+actuel+" · "+p.phase;
+    dateEl.style.background=p.couleur;
+    titreEl.textContent=p.titre;
+    texteEl.textContent=p.texte;
+    lienEl.setAttribute("href",p.lien);
+    lienEl.setAttribute("data-scroll",p.cible);
+    lienEl.setAttribute("data-vue",p.vue);
+    lienEl.textContent=p.libelle;
+    prec.disabled=actuel===1;
+    suiv.disabled=actuel===12;
+    agenda.querySelectorAll(".mois-page").forEach(function(b){
+      b.setAttribute("aria-pressed",+b.getAttribute("data-mois")===actuel?"true":"false");
+    });
+  }
+  agenda.querySelectorAll(".mois-page").forEach(function(b){
+    b.addEventListener("click",function(){ouvrir(+b.getAttribute("data-mois"));});
+  });
+  prec.addEventListener("click",function(){ouvrir(actuel-1);});
+  suiv.addEventListener("click",function(){ouvrir(actuel+1);});
+  var vue6=document.getElementById("agenda-vue-6"),
+      vue12=document.getElementById("agenda-vue-12");
+  function vision(six){
+    agenda.classList.toggle("vue-6",six);
+    vue6.setAttribute("aria-pressed",six?"true":"false");
+    vue12.setAttribute("aria-pressed",six?"false":"true");
+    if(six&&actuel>6)ouvrir(6);
+  }
+  vue6.addEventListener("click",function(){vision(true);});
+  vue12.addEventListener("click",function(){vision(false);});
+})();
+</script>
+<script>(function(){var f=document.querySelector("img.lumina-rond");if(!f)return;document.querySelectorAll('img[src="data:,lumina-partagee"]').forEach(function(i){i.src=f.src;});})();</script></body>
 </html>
