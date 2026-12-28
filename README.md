@@ -74,3 +74,17 @@ Traduction anglaise complète de tous les textes, automatique au choix de la lan
 Maquette du manuscrit recentrée dans l'arborescence existante, sans rien déconstruire : Des fils aux chaussettes (SIC, CNU 71 / ED 139, Université Paris Nanterre, moins de 300 pages), grille de cartes cliquables introduction, trois parties et six chapitres dont le sous-chapitre fil, maillage et sophisme, conclusion, annexes et dispositif de soutenance, Lumina et tout l'existant conservés (28 décembre 2026).
 
 Cartes rattachées en liens dans les chapitres, depuis la bibliothèque d'images déjà transmise (28 décembre 2026).
+
+Légende Fig. 27 réduite à son titre seul ; aucune mention de Théo et Mete dans les textes de la thèse, personnages d'une autre histoire (28 décembre 2026).
+
+Messagerie : adresse Chezdauphin@gmail.com, envoi par Gmail dans le navigateur seulement, jamais Outlook (28 décembre 2026).
+
+Page d'accueil sobre avec Lumina, design à reprendre ensuite selon l'autrice (28 décembre 2026).
+
+Jeu Mémoire : objets cachés uniquement des chaussettes, quatre paires distinctes (28 décembre 2026).
+
+Quiz planète : économies du raccommodage d'une chaussette, eau, énergie, transport, pesticides, pollution et durée de vie, ordres de grandeur sourcés (28 décembre 2026).
+
+Fiches détaillées par identifiant dans l'arborescence : 00-intro, 01-chapitre-1, 01-chapitre-2 et sous-chapitre fil sophisme, 02-chapitre-3, 02-chapitre-4, 03-chapitre-5, 03-chapitre-6, 90-conclusion, 99-annexes, cadrage ED 139 / CNU 71, moins de 300 pages, filiations conservées (28 décembre 2026).
+
+Vérification point par point du soir, réajustements sans rien déconstruire : Lumina, liens, chevauchements, anglais automatique, corpus textes d'abord, cartes et identifiants, quiz, messagerie Gmail, accueil sobre, légende Fig. 27 (28 décembre 2026).
