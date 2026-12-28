@@ -4,4 +4,4 @@ Portail de la thèse de Nathalie Courtaux Dauphin 2026, CNU 71, ED 139, Universi
 
 Site : https://chezdauphin.github.io/des-fils-aux-chaussettes-lumina/
 
-Banque d'images du corpus : 17 images — archives, tissage et gestes dont le reprisage maille par maille, matières et environnement dont « 70 tonnes de déchets textiles » et l'« Atlas mondial des fibres et normes de la chaussette », chaussettes et récits dont la planche « Odyssée de Nathalie en terres de chaussettes » et le livre textile.
+Banque d'images du corpus : 34 images, doublons retirés — archives, tissage et gestes, matières et environnement (Bangladesh, Ghana, pesticides, atlas eau/minéraux, souveraineté numérique, métaux critiques), chaussettes et récits, Lumina.
