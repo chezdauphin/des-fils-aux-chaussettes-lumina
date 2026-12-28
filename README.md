@@ -94,3 +94,5 @@ Fig. 27 retirée des images citées dans le texte visé, numérotation des autre
 Titre remonté en haut de page, Lumina en plus petit (28 décembre 2026).
 
 Titre en haut de page : Thèse de Nathalie Courtaux Dauphin, chercheuse en Sciences et Techniques de l'information et de la Communication (STIC), Lumina en plus petit (28 décembre 2026).
+
+Radio orale interactive pour non-voyants : petits boutons radio sur tous les textes, chapitres et liens, lecture complète du texte, arrêter et reprendre la lecture, navigation orale (va à la page corpus, va à la page jeu, calendrier des événements), version bêta français et anglais (28 décembre 2026).

@@ -925,6 +925,96 @@ nav.bas{border-top:1px solid var(--line);background:#fff}
   #vue-accueil .lien-sujet{font-size:21px}
   header .titre{font-size:24px}
 }
+
+
+.mini-radio{display:inline-flex;align-items:center;justify-content:center;gap:5px;
+  background:#fff;color:var(--indigo);border:2px solid var(--terre);border-radius:999px;
+  padding:5px 12px;font-size:12.5px;font-weight:800;line-height:1.2;min-height:34px;
+  margin:0 auto 8px;box-shadow:0 3px 9px rgba(194,94,58,.18);vertical-align:middle}
+.mini-radio:active{transform:scale(.96)}
+.mini-radio[aria-pressed="true"]{background:var(--terre);color:#fff}
+.mini-radio-bloc{display:flex;width:fit-content;max-width:100%}
+.cadre>.mini-radio-bloc:first-child{margin-bottom:9px}
+.texte-these .mini-radio-bloc,.plan-site .mini-radio-bloc,.biblio-chap>.mini-radio-bloc,
+.fiche-biblio>.mini-radio-bloc,.sage>.mini-radio-bloc,.question-recherche>.mini-radio-bloc,
+.transversalites>.mini-radio-bloc,.versions-anterieures>.mini-radio-bloc{margin-left:0;margin-right:auto}
+.chap .corps>.mini-radio-bloc{margin-top:2px}
+details.maquette-carte>.mini-radio-bloc,details.mq-sous>.mini-radio-bloc{margin:8px 12px 4px}
+.pole>.mini-radio-bloc{margin-bottom:5px;padding:3px 9px;min-height:30px;font-size:11.5px}
+.partie-titre>.mini-radio-bloc{background:#fff;margin-bottom:7px}
+#cadre-phare>.mini-radio-bloc{background:#fff}
+.mini-radio-lien{width:27px;height:27px;min-height:27px;padding:0;margin:0 2px 0 4px;
+  font-size:13px;line-height:1;flex:none;box-shadow:none}
+.mini-radio-figure{position:absolute;top:6px;left:6px;z-index:3;width:34px;height:34px;
+  min-height:34px;padding:0;margin:0;font-size:16px;background:rgba(255,255,255,.95)}
+.galerie figure{position:relative}
+.parcours li>.mini-radio-lien,.arborescence li>.mini-radio-lien{position:absolute;top:6px;right:6px;z-index:3;
+  background:#fff;width:27px;height:27px;min-height:27px;padding:0;display:inline-flex}
+.galerie figure>.mini-radio-figure{width:34px;height:34px;min-height:34px;padding:0;display:inline-flex}
+nav.principale .panneau .lien-radio-wrap>.mini-radio-lien{width:27px;height:27px;min-height:27px;
+  padding:0;display:inline-flex;text-align:center}
+.parcours li>a{padding-right:38px}
+.arborescence li>a.phare-etape{padding-right:40px}
+.tuile-wrap{position:relative;display:block}
+.tuile-wrap>.tuile{display:block;width:100%;height:100%}
+.tuile-wrap>.mini-radio-lien{position:absolute;right:6px;bottom:6px;z-index:3;background:#fff;margin:0}
+nav.principale .panneau .lien-radio-wrap{display:flex;align-items:center}
+nav.principale .panneau .lien-radio-wrap>a{flex:1;min-width:0}
+nav.principale .panneau .mini-radio-lien{margin:0 4px 0 2px}
+.index-auteurs .mini-radio-lien{margin-left:-1px}
+.ligne-btn>.mini-radio-lien{align-self:center;width:34px;height:34px;min-height:34px}
+.refs-ligne>.mini-radio-lien{align-self:center}
+.radio-en-cours{outline:3px solid var(--terre)!important;outline-offset:2px}
+header .in{flex-wrap:wrap}
+header .btn-parler{background:var(--terre);color:#fff;border:1.5px solid var(--terre);
+  border-radius:999px;font-size:13px;font-weight:800;padding:8px 14px;min-height:40px;white-space:nowrap}
+header .btn-parler:active{transform:scale(.97)}
+
+#lecteur-barre{position:fixed;z-index:55;left:50%;transform:translateX(-50%);
+  bottom:calc(58px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  width:min(744px,calc(100vw - 14px));background:#fff;border:2.5px solid var(--indigo);
+  border-radius:18px;box-shadow:0 16px 38px rgba(31,58,95,.32);padding:9px 11px 10px;
+  display:none;text-align:left}
+#lecteur-barre.visible{display:block}
+#lecteur-titre{font-weight:800;color:var(--indigo);font-size:14.5px;line-height:1.25;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#lecteur-etat{font-size:12.5px;font-weight:700;color:var(--muted);line-height:1.3;margin:1px 0 6px}
+#lecteur-progres{height:6px;background:#eef4fb;border-radius:999px;overflow:hidden;margin:0 0 8px}
+#lecteur-progres i{display:block;height:100%;width:0;background:var(--terre);border-radius:999px}
+.lecteur-boutons{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+.lecteur-boutons button{border-radius:999px;padding:9px 15px;font-size:14px;font-weight:800;min-height:44px}
+#lecteur-arreter{background:#fff;color:var(--terre);border:2.5px solid var(--terre)}
+#lecteur-reprendre{background:var(--terre);color:#fff;border:2.5px solid var(--terre)}
+#lecteur-debut,#lecteur-parler{background:#eef4fb;color:var(--indigo);border:2px solid var(--line)}
+#lecteur-fermer{background:none;border:none;color:var(--muted);font-size:17px;padding:9px 10px;margin-left:auto}
+.lecteur-boutons button:disabled{opacity:.45}
+body.lecteur-ouvert{padding-bottom:calc(292px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+body.lecteur-ouvert .lumina-toujours{bottom:calc(206px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+body.lecteur-ouvert .retour-texte{bottom:calc(206px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+
+#panneau-voix{position:fixed;inset:0;z-index:70;background:rgba(20,30,48,.93);
+  display:none;align-items:center;justify-content:center;padding:14px}
+#panneau-voix.ouvert{display:flex}
+.voix-boite{background:#fff;border-radius:20px;max-width:560px;width:100%;max-height:92vh;
+  overflow:auto;padding:18px 16px;text-align:center}
+.voix-boite h2{color:var(--indigo);font-size:22px;margin-bottom:6px}
+.voix-boite p{margin:6px auto;max-width:48ch}
+#voix-micro{background:var(--terre);color:#fff;border:none;border-radius:999px;
+  padding:15px 26px;font-size:18px;font-weight:800;min-height:60px;margin:10px auto 4px;
+  box-shadow:0 10px 24px rgba(194,94,58,.35)}
+#voix-micro.ecoute{background:var(--teal);animation:pulse-voix 1.1s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){#voix-micro.ecoute{animation:none}}
+#voix-etat{font-weight:800;color:var(--teal);min-height:26px}
+.commandes-voix{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin:10px 0}
+.commandes-voix button{background:#eef4fb;border:2px solid var(--line);border-radius:999px;
+  padding:9px 14px;font-size:13.5px;font-weight:800;color:var(--indigo);min-height:44px}
+.voix-fermer{background:#fff;color:var(--indigo);border:2px solid var(--line);border-radius:999px;
+  padding:10px 18px;font-size:14px;font-weight:800;min-height:46px;margin-top:6px}
+@media(max-width:640px){
+  header .ecouter.radio,header .btn-parler{font-size:12.5px;padding:7px 11px;min-height:38px}
+  .lecteur-boutons button{padding:8px 12px;font-size:13.5px}
+  #lecteur-fermer{margin-left:0}
+}
 </style>
 </head>
 <body>
@@ -960,7 +1050,8 @@ nav.bas{border-top:1px solid var(--line);background:#fff}
     <div>
       <a class="titre" href="#vue-chapitres" data-aller="vue-chapitres">Thèse</a>
     </div>
-    <button class="ecouter radio" id="btn-radio-header" type="button">🎧 Écouter · radio</button>
+    <button class="ecouter radio" id="btn-radio-header" type="button" data-no-i18n aria-label="Lire tout le document en entier">🎧 Lire le document</button>
+    <button class="btn-parler" id="btn-parler-header" type="button" data-no-i18n aria-label="Parler à Lumina : dire par exemple va à la page corpus">🎤 Parler</button>
   </div>
   <div class="guide-barre" style="display:none">
     <p class="phrase" id="guide-phrase" aria-live="polite"><b>Lumina, guide :</b> la chaussette messagère, le fil qui abrite plutôt que le fil qui désordonne.</p>
@@ -1034,7 +1125,7 @@ nav.bas{border-top:1px solid var(--line);background:#fff}
         <div class="panneau" role="menu">
           <div class="titre-menu">Jeux, échanges et radio</div>
           <div class="menu-explique">C’est cela, la « médiation » : jouer, écouter et échanger pour comprendre la thèse, sans la lire en entier.</div>
-          <button type="button" class="ouvrir-radio">🎧 Émission radio avec Lumina</button>
+          <button type="button" class="ouvrir-radio">🎧 Lire tout le document en entier</button>
           <a href="#vue-lumina" data-aller="vue-lumina">Échanges avec Lumina</a>
           <a href="#vue-jeu" data-aller="vue-jeu">Exercices interactifs</a>
           <a href="#cadre-memo" class="niveau2" data-scroll="cadre-memo" data-vue="vue-jeu">Mémoire des paires</a>
@@ -1136,7 +1227,7 @@ nav.bas{border-top:1px solid var(--line);background:#fff}
       <a href="#vue-jeu" class="tuile c-teal" data-aller="vue-jeu"><span class="ico"><svg class="ico-svg ico-tuile" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" fill="#fff"/><circle cx="8.6" cy="8.6" r="1.9" fill="#12806f"/><circle cx="15.4" cy="8.6" r="1.9" fill="#12806f"/><circle cx="12" cy="12" r="1.9" fill="#c25e3a"/><circle cx="8.6" cy="15.4" r="1.9" fill="#12806f"/><circle cx="15.4" cy="15.4" r="1.9" fill="#12806f"/></svg></span><span class="t">Jeux et exercices</span><span class="d">Comprendre en jouant : mémoire, quiz, gestes, planète</span></a>
       <a href="#vue-images" class="tuile c-indigo" data-aller="vue-images"><span class="ico"><svg class="ico-svg ico-tuile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C10 4.4 7 4 4 4.6v13c3-.6 6-.2 8 1.4 2-1.6 5-2 8-1.4v-13C17 4 14 4.4 12 6z" fill="#fff"/><path d="M12 6v13" stroke="#1f3a5f" stroke-width="2"/></svg></span><span class="t">Corpus</span><span class="d">Textes et images, en trois volets</span></a>
       <a class="tuile c-rose" href="#cadre-bibliographie" data-scroll="cadre-bibliographie" data-vue="vue-annexes"><span class="ico"><svg class="ico-svg ico-tuile" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="15" width="16" height="4.4" rx="1" fill="#fff"/><rect x="5.5" y="10.2" width="13" height="4.4" rx="1" fill="#ffe0ec"/><rect x="7" y="5.4" width="10" height="4.4" rx="1" fill="#fff3df"/></svg></span><span class="t">Bibliographie</span><span class="d">Annexes : dictionnaire et glossaire des sages</span></a>
-      <button class="tuile c-or ouvrir-radio" type="button" data-radio-page="vue-accueil"><span class="ico"><svg class="ico-svg ico-tuile" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15v-2a8 8 0 0 1 16 0v2" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><rect x="3" y="14" width="5" height="7" rx="2" fill="#fff"/><rect x="16" y="14" width="5" height="7" rx="2" fill="#fff"/></svg></span><span class="t">Radio Lumina</span><span class="d">Écouter sans lire, même en voiture</span></button>
+      <button class="tuile c-or ouvrir-radio" type="button" data-radio-page="vue-accueil" data-radio-document="1" data-no-i18n><span class="ico"><svg class="ico-svg ico-tuile" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15v-2a8 8 0 0 1 16 0v2" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><rect x="3" y="14" width="5" height="7" rx="2" fill="#fff"/><rect x="16" y="14" width="5" height="7" rx="2" fill="#fff"/></svg></span><span class="t">Lire tout le document</span><span class="d">Tout le texte, en entier, sans lire</span></button>
     </div>
     <div class="cadre" id="cadre-phare">
       <span class="etiquette">Univers des Éthers</span>
@@ -1222,7 +1313,7 @@ nav.bas{border-top:1px solid var(--line);background:#fff}
       <div class="refs"><span class="refs-titre">🗺️ Les cartes du corpus</span><div class="refs-ligne"><button class="ref-img" type="button" data-fig="27" aria-label="Figure 27 : L'Odyssée de Nathalie, planche de synthèse"><span class="fig-num">Fig. 27</span>L'Odyssée de Nathalie, planche de synthèse</button><button class="ref-img" type="button" data-fig="13" aria-label="Figure 13 : Atlas mondial des fibres et normes de la chaussette"><span class="fig-num">Fig. 13</span>Atlas mondial des fibres et des normes</button><button class="ref-img" type="button" data-fig="12" aria-label="Figure 12 : 70 tonnes de déchets textiles, la simulation devant un immeuble"><span class="fig-num">Fig. 12</span>70 tonnes de déchets textiles</button><button class="ref-img" type="button" data-fig="16" aria-label="Figure 16 : Accra, la dune de vêtements usagés"><span class="fig-num">Fig. 16</span>Accra, la dune de vêtements usagés</button></div></div>
     </div>
 
-    <div class="barre-page"><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-accueil">🎧 Écouter cette page comme à la radio, avec Lumina</button><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Accueil</a><a class="lien-retour" href="#cadre-bibliographie" data-scroll="cadre-bibliographie" data-vue="vue-annexes">📚 Bibliographie</a></div>
+    <div class="barre-page"><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-accueil">🎧 Lire toute cette page en entier</button><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Accueil</a><a class="lien-retour" href="#cadre-bibliographie" data-scroll="cadre-bibliographie" data-vue="vue-annexes">📚 Bibliographie</a></div>
     <div class="cadre" id="cadre-phrase-jour">
       <span class="etiquette">Almanach de Nathalie 2026–2027</span>
       <h2>📚 La découverte du jour</h2>
@@ -1305,12 +1396,12 @@ nav.bas{border-top:1px solid var(--line);background:#fff}
       <p class="petit">Et au fil de l'actualité : Lumina suit les rendez-vous du <a href="#cadre-calendrier" data-scroll="cadre-calendrier" data-vue="vue-accueil">calendrier planète</a> et la <a href="#cadre-phrase-jour" data-scroll="cadre-phrase-jour" data-vue="vue-accueil">découverte scientifique du jour</a>.</p>
       <div class="ligne-btn"><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-accueil">🎧 Écouter Lumina raconter sa saison</button></div>
     </div>
-    <div class="barre-page"><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Retour à l’accueil</a><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-accueil">🎧 Réécouter comme à la radio</button><a class="lien-retour" href="#vue-chapitres" data-aller="vue-chapitres">Page suivante : Sommaire et introduction →</a></div>
+    <div class="barre-page"><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Retour à l’accueil</a><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-accueil">🎧 Lire toute cette page en entier</button><a class="lien-retour" href="#vue-chapitres" data-aller="vue-chapitres">Page suivante : Sommaire et introduction →</a></div>
   </section>
 
   
   <section class="vue" id="vue-chapitres" aria-label="Introduction générale, trois parties et neuf chapitres">
-    <div class="barre-page"><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-chapitres">🎧 Écouter cette page comme à la radio, avec Lumina</button><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Accueil</a><a class="lien-retour" href="#cadre-bibliographie" data-scroll="cadre-bibliographie" data-vue="vue-annexes">📚 Bibliographie</a></div>
+    <div class="barre-page"><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-chapitres">🎧 Lire toute cette page en entier</button><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Accueil</a><a class="lien-retour" href="#cadre-bibliographie" data-scroll="cadre-bibliographie" data-vue="vue-annexes">📚 Bibliographie</a></div>
 
     <div class="cadre" id="cadre-maquette">
       <span class="etiquette">Maquette du manuscrit · moins de 300 pages</span>
@@ -1835,13 +1926,13 @@ nav.bas{border-top:1px solid var(--line);background:#fff}
       <div class="ligne-btn"><a href="#vue-lumina" class="btn btn-terre" data-aller="vue-lumina">Échanger avec Lumina</a></div>
     </div>
   
-    <div class="barre-page"><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Retour à l’accueil</a><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-chapitres">🎧 Réécouter comme à la radio</button><a class="lien-retour" href="#vue-annexes" data-aller="vue-annexes">Page suivante : Annexes : bibliographie, dictionnaire, sages →</a></div>
+    <div class="barre-page"><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Retour à l’accueil</a><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-chapitres">🎧 Lire toute cette page en entier</button><a class="lien-retour" href="#vue-annexes" data-aller="vue-annexes">Page suivante : Annexes : bibliographie, dictionnaire, sages →</a></div>
   </section>
 
 
   
   <section class="vue" id="vue-annexes" aria-label="Annexes : bibliographie, dictionnaire de la thèse, glossaire des sages">
-    <div class="barre-page"><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-annexes">🎧 Écouter cette page comme à la radio, avec Lumina</button><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Accueil</a><a class="lien-retour" href="#cadre-bibliographie" data-scroll="cadre-bibliographie" data-vue="vue-annexes">📚 Bibliographie</a></div>
+    <div class="barre-page"><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-annexes">🎧 Lire toute cette page en entier</button><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Accueil</a><a class="lien-retour" href="#cadre-bibliographie" data-scroll="cadre-bibliographie" data-vue="vue-annexes">📚 Bibliographie</a></div>
 
     <div class="cadre" id="cadre-bibliographie">
       <span class="etiquette">Annexe · Très important</span>
@@ -2294,12 +2385,12 @@ nav.bas{border-top:1px solid var(--line);background:#fff}
         <p class="notes-a-venir"><b>Notes à venir :</b> aucune page de ce plan n'est vide. Quand une rubrique n'a pas encore son contenu définitif, elle le dit sur place, sous le titre « Notes à venir », plutôt que de rester blanche.</p>
       </div>
     </div>
-    <div class="barre-page"><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Retour à l'accueil</a><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-annexes">🎧 Réécouter comme à la radio</button><a class="lien-retour" href="#vue-lumina" data-aller="vue-lumina">Page suivante : Échanges avec Lumina →</a></div>
+    <div class="barre-page"><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Retour à l'accueil</a><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-annexes">🎧 Lire toute cette page en entier</button><a class="lien-retour" href="#vue-lumina" data-aller="vue-lumina">Page suivante : Échanges avec Lumina →</a></div>
   </section>
 
   
   <section class="vue" id="vue-lumina" aria-label="Échanges avec Lumina">
-    <div class="barre-page"><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-lumina">🎧 Écouter cette page comme à la radio, avec Lumina</button><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Accueil</a><a class="lien-retour" href="#cadre-bibliographie" data-scroll="cadre-bibliographie" data-vue="vue-annexes">📚 Bibliographie</a></div>
+    <div class="barre-page"><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-lumina">🎧 Lire toute cette page en entier</button><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Accueil</a><a class="lien-retour" href="#cadre-bibliographie" data-scroll="cadre-bibliographie" data-vue="vue-annexes">📚 Bibliographie</a></div>
     <div class="cadre">
       <span class="etiquette">Émetteur → Lumina → récepteur</span>
       <h2>Lumina, au centre des échanges</h2>
@@ -2340,12 +2431,12 @@ nav.bas{border-top:1px solid var(--line);background:#fff}
       </div>
     </div>
   
-    <div class="barre-page"><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Retour à l’accueil</a><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-lumina">🎧 Réécouter comme à la radio</button><a class="lien-retour" href="#vue-jeu" data-aller="vue-jeu">Page suivante : Jeux et exercices →</a></div>
+    <div class="barre-page"><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Retour à l’accueil</a><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-lumina">🎧 Lire toute cette page en entier</button><a class="lien-retour" href="#vue-jeu" data-aller="vue-jeu">Page suivante : Jeux et exercices →</a></div>
   </section>
 
   
   <section class="vue" id="vue-jeu" aria-label="Jeux et exercices : comprendre la thèse en jouant">
-    <div class="barre-page"><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-jeu">🎧 Écouter cette page comme à la radio, avec Lumina</button><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Accueil</a><a class="lien-retour" href="#cadre-bibliographie" data-scroll="cadre-bibliographie" data-vue="vue-annexes">📚 Bibliographie</a></div>
+    <div class="barre-page"><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-jeu">🎧 Lire toute cette page en entier</button><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Accueil</a><a class="lien-retour" href="#cadre-bibliographie" data-scroll="cadre-bibliographie" data-vue="vue-annexes">📚 Bibliographie</a></div>
     <div class="cadre" id="cadre-jeux-intro">
       <span class="etiquette">🎲 Jeux et exercices</span>
       <h2>Comprendre la thèse en jouant</h2>
@@ -2414,12 +2505,12 @@ nav.bas{border-top:1px solid var(--line);background:#fff}
       <p class="eco-sources">Les chiffres sont des ordres de grandeur : ils changent selon la fibre et le pays de fabrication. Sources : ADEME / Ecobalyse 2024 pour l’empreinte eau, étude WRAP pour la durée de vie, chiffres ICAC 2018–2022 pour les pesticides du coton. <a class="lien-externe" href="https://www.lesagencesdeleau.fr/actualites/lademe-et-les-agences-de-leau-developpent-le-calculateur-dempreinte-eau" target="_blank" rel="noopener noreferrer">Empreinte eau, ADEME et Agences de l’eau ↗</a> · <a class="lien-externe" href="https://www.sourcingcitynews.co.uk/kinglys-upcycled-socks-helped-preserve-7-6-million-litres-by-june-2023/" target="_blank" rel="noopener noreferrer">375 litres d’eau par paire de chaussettes, estimation BCome (en anglais) ↗</a></p>
     </div>
 
-    <div class="barre-page"><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Retour à l’accueil</a><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-jeu">🎧 Réécouter comme à la radio</button><a class="lien-retour" href="#vue-images" data-aller="vue-images">Page suivante : Corpus, textes et images →</a></div>
+    <div class="barre-page"><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Retour à l’accueil</a><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-jeu">🎧 Lire toute cette page en entier</button><a class="lien-retour" href="#vue-images" data-aller="vue-images">Page suivante : Corpus, textes et images →</a></div>
   </section>
 
   
   <section class="vue" id="vue-images" aria-label="Le corpus : les textes, puis les images">
-    <div class="barre-page"><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-images">🎧 Écouter cette page comme à la radio, avec Lumina</button><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Accueil</a><a class="lien-retour" href="#cadre-bibliographie" data-scroll="cadre-bibliographie" data-vue="vue-annexes">📚 Bibliographie</a></div>
+    <div class="barre-page"><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-images">🎧 Lire toute cette page en entier</button><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Accueil</a><a class="lien-retour" href="#cadre-bibliographie" data-scroll="cadre-bibliographie" data-vue="vue-annexes">📚 Bibliographie</a></div>
     <div class="cadre" id="cadre-corpus-triparti">
       <span class="etiquette">Corpus · Les textes d'abord</span>
       <h2>Le corpus de la thèse : des textes et des images</h2>
@@ -2518,7 +2609,7 @@ nav.bas{border-top:1px solid var(--line);background:#fff}
         <figcaption><b>Lumina</b>La chaussette messagère au centre des échanges, avec son téléphone portable, sa montre intelligente et ses lunettes de communication. </figcaption></figure>
     </div>
   
-    <div class="barre-page"><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Retour à l’accueil</a><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-images">🎧 Réécouter comme à la radio</button><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">Page suivante : Retour à l’accueil →</a></div>
+    <div class="barre-page"><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Retour à l’accueil</a><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-images">🎧 Lire toute cette page en entier</button><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">Page suivante : Retour à l’accueil →</a></div>
   </section>
 
   <footer>
@@ -2595,6 +2686,34 @@ nav.bas{border-top:1px solid var(--line);background:#fff}
     <p>Sciences de l'Information et de la Communication, section CNU 71, École doctorale ED 139, Université Paris Nanterre.</p>
     <p>Textes et images : © 2026 Nathalie Courtaux Dauphin. Tous droits réservés.</p>
     <div class="ligne-btn"><button class="btn btn-indigo" type="button" data-fermer aria-label="Fermer les mentions légales et revenir au texte">↩ Retour au texte</button></div>
+  </div>
+</div>
+
+
+
+<div id="lecteur-barre" data-no-i18n role="region" aria-label="Lecture radio du texte">
+  <div id="lecteur-titre">🎧 Lecture</div>
+  <div id="lecteur-etat" aria-hidden="true"></div>
+  <div id="lecteur-progres" aria-hidden="true"><i></i></div>
+  <div class="lecteur-boutons">
+    <button id="lecteur-arreter" type="button">⏹ Arrêter</button>
+    <button id="lecteur-reprendre" type="button">▶ Reprendre</button>
+    <button id="lecteur-debut" type="button">↺ Depuis le début</button>
+    <button id="lecteur-parler" type="button">🎤 Parler à Lumina</button>
+    <button id="lecteur-fermer" type="button" aria-label="Fermer la lecture">✕</button>
+  </div>
+</div>
+<p id="lecteur-annonce" data-no-i18n aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap"></p>
+
+
+<div id="panneau-voix" data-no-i18n role="dialog" aria-modal="true" aria-label="Parler à Lumina">
+  <div class="voix-boite">
+    <h2 id="voix-titre">🎤 Parler à Lumina</h2>
+    <p id="voix-aide">Touchez le micro, puis dites par exemple : « Va à la page corpus », « Va à la page jeux », ou « Calendrier des événements ». Lumina y va et lit tout le texte. Dites aussi « Arrêter », « Reprendre », « Lis tout le document », ou « Aide ».</p>
+    <button id="voix-micro" type="button">🎤 Je parle</button>
+    <p id="voix-etat" aria-live="polite"></p>
+    <div class="commandes-voix" id="commandes-voix"></div>
+    <button class="voix-fermer" id="voix-fermer" type="button">↩ Retour au texte</button>
   </div>
 </div>
 
@@ -4521,8 +4640,8 @@ nav.bas{border-top:1px solid var(--line);background:#fff}
     "l'annexe pollution textile du chapitre 5":"the textile pollution appendix to chapter 3",
     "Annexe pollution textile (chapitre 5)":"Textile pollution appendix (chapter 5)",
     "🎧 Écouter · radio":"🎧 Listen · radio",
-    "🎧 Écouter cette page comme à la radio, avec Lumina":"🎧 Listen to this page like the radio, with Lumina",
-    "🎧 Réécouter comme à la radio":"🎧 Listen again like the radio",
+    "🎧 Lire toute cette page en entier":"🎧 Listen to this page like the radio, with Lumina",
+    "🎧 Lire toute cette page en entier":"🎧 Listen again like the radio",
     "⌂ Accueil":"⌂ Home","⌂ Retour à l\u2019accueil":"⌂ Back to home",
     "📚 Bibliographie":"📚 Bibliography","Bibliographie":"Bibliography","Annexes":"Appendices",
     "Usages, médiations, communication, langage et médias":"Uses, mediations, communication, language and media",
@@ -4545,7 +4664,7 @@ nav.bas{border-top:1px solid var(--line);background:#fff}
     "animée, en forme de bobine de fil, qui bouge, qui parle et qui change avec les saisons. Au fil des saisons, elle change de tenue et d'activité.":"in the shape of a spool of thread, who moves, speaks and changes with the seasons. Touch a season: she changes her outfit and tells you what she is doing.",
     "Le fil de nos sciences, depuis 2000 ans avant J.-C.":"The thread of our sciences, since 2000 BC",
     "Calendrier planète : déchets, teintures, consommation":"Planet calendar: waste, dyes, consumption",
-    "🎧 Émission radio avec Lumina":"🎧 Radio programme with Lumina",
+    "🎧 Lire tout le document en entier":"🎧 Radio programme with Lumina",
     "Plan du site — tous les liens":"Site map — all the links",
     "Annexes · Plan du site":"Appendices · Site map",
     "Plan du site — tous les liens, dans l'ordre de la thèse":"Site map — all the links, in the order of the thesis",
@@ -6200,5 +6319,959 @@ nav.bas{border-top:1px solid var(--line);background:#fff}
   });
 })();
 </script>
+<script>
+/* ===== Lecture radio de tout le texte + commande orale =====
+   Chaque petit bouton radio lit le texte en entier, jamais un extrait :
+   le document entier au départ, chaque page, chaque cadre, chaque petit
+   chapitre, chaque fiche, chaque image et chaque lien. Arrêter garde la
+   place exacte ; Reprendre continue toujours où la lecture s'était
+   arrêtée, même après être allé sur une autre page. Et l'on peut parler
+   à Lumina : « va à la page corpus », « va à la page jeux »,
+   « calendrier des événements »… elle y va et lit tout le texte. */
+(function(){
+"use strict";
+function langue(){return document.documentElement.lang==="en"?"en":"fr";}
+var MOTS={
+ fr:{ecouterTexte:"🎧 Écouter ce texte en entier",ecouterChapitre:"🎧 Écouter tout ce chapitre en entier",
+  ecouterFiche:"🎧 Écouter cette fiche en entier",ecouterPartie:"🎧 Écouter toute cette partie en entier",
+  ecouterLien:"Écouter ce lien en entier",ecouterImage:"Écouter cette image et sa légende en entier",
+  lireDocument:"🎧 Lire le document",lireDocumentEntier:"🎧 Lire tout le document en entier",
+  lirePage:"🎧 Lire toute cette page en entier",parler:"🎤 Parler",
+  arreter:"⏹ Arrêter",reprendre:"▶ Reprendre",debut:"↺ Depuis le début",
+  parlerLumina:"🎤 Parler à Lumina",fermerLecture:"Fermer la lecture",lecture:"🎧 Lecture",
+  enLecture:"Lecture en cours, en entier. Arrêter garde la place, Reprendre continue où vous étiez.",
+  arretee:"Lecture arrêtée. Touchez Reprendre : elle continue où vous étiez.",
+  reprise:"La lecture reprend où vous étiez.",fin:"Fin de la lecture, en entier.",
+  phrase:"Phrase",sur:"sur",rien:"Il n'y a pas de texte à lire ici.",
+  voixIndispo:"La voix n'est pas disponible sur cet appareil : le texte reste écrit sur la page.",
+  voixStop:"La voix s'est arrêtée. Touchez Reprendre pour continuer où vous étiez.",
+  lien:"Lien",lienExterieur:"Lien extérieur vers",document:"Tout le document, en entier",
+  page:"Page",ecouter:"Écouter en entier"},
+ en:{ecouterTexte:"🎧 Listen to this whole text",ecouterChapitre:"🎧 Listen to this whole chapter",
+  ecouterFiche:"🎧 Listen to this whole entry",ecouterPartie:"🎧 Listen to this whole part",
+  ecouterLien:"Listen to this whole link",ecouterImage:"Listen to this whole image and its caption",
+  lireDocument:"🎧 Read the document",lireDocumentEntier:"🎧 Read the whole document",
+  lirePage:"🎧 Read this whole page",parler:"🎤 Speak",
+  arreter:"⏹ Stop",reprendre:"▶ Resume",debut:"↺ From the start",
+  parlerLumina:"🎤 Talk to Lumina",fermerLecture:"Close the reading",lecture:"🎧 Reading",
+  enLecture:"Reading the whole text. Stop keeps your place, Resume continues where you were.",
+  arretee:"Reading stopped. Touch Resume: it continues where you were.",
+  reprise:"The reading resumes where you were.",fin:"End of the reading, in full.",
+  phrase:"Sentence",sur:"of",rien:"There is no text to read here.",
+  voixIndispo:"Voice is not available on this device: the text stays written on the page.",
+  voixStop:"The voice stopped. Touch Resume to continue where you were.",
+  lien:"Link",lienExterieur:"External link to",document:"The whole document, in full",
+  page:"Page",ecouter:"Listen in full"}
+};
+function t(cle){return MOTS[langue()][cle]||MOTS.fr[cle]||cle;}
+function propre(s){return (s||"").replace(/\s+/g," ").trim();}
+function sansDessins(s){
+  return (s||"").replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}\u{200D}]/gu," ")
+    .replace(/[✿∞⌂↩⏭⏸⏹▶🎧🎤🔊]/g," ").replace(/\s+/g," ").trim();
+}
+
+/* ---------- lire le texte réel de la page, en entier ---------- */
+var A_SAUTER="script,style,nav,input,textarea,select,.mini-radio,.barre-page,.btn-radio,"+
+  ".btn-voix,.ouvrir-radio,.langue-choix,.lumina-toujours,#retour-texte,#lecteur-barre,"+
+  "#panneau-voix,#lecteur-annonce,.guide-barre,.tourniquet,.filtres,.agenda-bascule,"+
+  ".agenda-nav,.phare-branches,.saisons-btns,.voile";
+var BLOCS={P:1,LI:1,H1:1,H2:1,H3:1,H4:1,H5:1,H6:1,DIV:1,SECTION:1,ARTICLE:1,DETAILS:1,
+  SUMMARY:1,FIGURE:1,FIGCAPTION:1,OL:1,UL:1,BLOCKQUOTE:1,FOOTER:1,HEADER:1,TR:1};
+function recueillir(noeud,racine,sortie){
+  if(noeud.nodeType===3){sortie.push(noeud.nodeValue);return;}
+  if(noeud.nodeType!==1)return;
+  var el=noeud;
+  if(el!==racine){
+    if(el.matches&&el.matches(A_SAUTER))return;
+    if(el.getAttribute&&el.getAttribute("aria-hidden")==="true")return;
+  }
+  var tag=el.tagName;
+  if(tag==="IMG"){if(el.alt)sortie.push("\n"+el.alt+"\n");return;}
+  if(tag==="SVG"){var al=el.getAttribute("aria-label");if(al)sortie.push("\n"+al+"\n");return;}
+  if(tag==="BR"){sortie.push(" ");return;}
+  var bloc=BLOCS[tag];
+  if(bloc)sortie.push("\n");
+  var avant=sortie.length;
+  for(var i=0;i<el.childNodes.length;i++)recueillir(el.childNodes[i],racine,sortie);
+  if((tag==="BUTTON"||tag==="A")&&!propre(sortie.slice(avant).join(""))){
+    var lib=el.getAttribute("aria-label");if(lib)sortie.push(lib);
+  }
+  if(bloc)sortie.push("\n");
+}
+function texteElement(el){
+  if(!el)return "";
+  var sortie=[];recueillir(el,el,sortie);
+  return sortie.join("").split("\n").map(propre).filter(Boolean).join("\n");
+}
+function titreElement(el){
+  if(!el)return "";
+  var h=el.querySelector&&el.querySelector("h1,h2,h3,h4,.mq-titre,figcaption b,summary");
+  var titre=h?propre(h.textContent):"";
+  if(!titre&&el.classList&&el.classList.contains("chap")){
+    var b=el.querySelector(":scope > button");if(b)titre=propre(b.textContent);
+  }
+  if(!titre)titre=propre(el.getAttribute&&el.getAttribute("aria-label")||"");
+  titre=sansDessins(titre);
+  return titre.length>92?titre.slice(0,91).trim()+"…":titre;
+}
+function textePage(vue){
+  if(!vue)return "";
+  var nom=sansDessins(vue.getAttribute("aria-label")||"");
+  return (nom?t("page")+" : "+nom+".\n":"")+texteElement(vue);
+}
+function textePartie(el){
+  var numero=+((el.id||"").replace("partie-",""))||0;
+  var morceaux=[texteElement(el)],debut=(numero-1)*3;
+  document.querySelectorAll(".chap").forEach(function(chap,i){
+    if(i>=debut&&i<debut+3)morceaux.push(texteElement(chap));
+  });
+  return morceaux.join("\n");
+}
+function texteDocument(){
+  var morceaux=[];
+  var portail=document.getElementById("cadre-lumina-jour");
+  if(portail)morceaux.push(texteElement(portail));
+  var date=document.getElementById("ephem-date");
+  if(date)morceaux.push(propre(date.textContent));
+  document.querySelectorAll(".vue").forEach(function(vue){morceaux.push(textePage(vue));});
+  var pied=document.querySelector("footer");
+  if(pied)morceaux.push(texteElement(pied));
+  return morceaux.filter(Boolean).join("\n");
+}
+/* le texte d'un petit chapitre : du titre jusqu'au titre suivant du même niveau */
+function texteSection(titreEl){
+  var conteneur=titreEl.closest(".cadre,.vue,article,section,details,.chap")||document.body;
+  var niveau=+titreEl.tagName.charAt(1);
+  var stop=null;
+  conteneur.querySelectorAll("h2,h3,h4").forEach(function(h){
+    if(stop||h===titreEl)return;
+    if(+h.tagName.charAt(1)<=niveau&&
+       (titreEl.compareDocumentPosition(h)&Node.DOCUMENT_POSITION_FOLLOWING))stop=h;
+  });
+  var zone=document.createRange();
+  zone.setStartBefore(titreEl);
+  if(stop)zone.setEndBefore(stop);else zone.setEndAfter(conteneur.lastChild||conteneur);
+  var boite=document.createElement("div");
+  boite.appendChild(zone.cloneContents());
+  return texteElement(boite);
+}
+function cibleLien(lien){
+  if(lien.hasAttribute("data-chap")){
+    return document.querySelectorAll(".chap")[+lien.getAttribute("data-chap")]||null;
+  }
+  var id=lien.getAttribute("data-scroll")||lien.getAttribute("data-aller")||
+    ((lien.getAttribute("href")||"").charAt(0)==="#"?(lien.getAttribute("href")||"").slice(1):null);
+  return id?document.getElementById(id):null;
+}
+function texteLien(lien){
+  var libelle=sansDessins(texteElement(lien))||sansDessins(lien.getAttribute("aria-label")||"");
+  var cible=cibleLien(lien);
+  if(cible){
+    var texte=cible.classList.contains("vue")?textePage(cible):
+      cible.classList.contains("partie-titre")?textePartie(cible):texteElement(cible);
+    return t("lien")+" : "+libelle+".\n"+texte;
+  }
+  var href=lien.getAttribute("href")||"";
+  var domaine="";
+  try{domaine=new URL(href,document.baseURI).hostname.replace(/^www\./,"");}catch(e){}
+  return t("lien")+" : "+libelle+". "+t("lienExterieur")+" "+domaine+".";
+}
+
+/* ---------- découper en phrases courtes, pour que la voix aille jusqu'au bout ---------- */
+function nettoyerPourVoix(s){
+  var en=langue()==="en";
+  s=s.replace(/https?:\/\/[^\s)]+/g,function(u){
+      try{return new URL(u).hostname.replace(/^www\./,"");}catch(e){return "";}})
+    .replace(/([A-Za-z0-9._-]+)@([A-Za-z0-9.-]+)/g,
+      "$1 "+(en?"at":"arobase")+" $2")
+    .replace(/\bFig\.\s*/g,"Figure ")
+    .replace(/~\s*(\d+)\s*p\./g,(en?"about $1 pages":"environ $1 pages"))
+    .replace(/€/g,en?" euros":" euros")
+    .replace(/%/g,en?" percent":" pour cent")
+    .replace(/∞/g,en?"infinity":"infini")
+    .replace(/\bQR([1-4])\b/g,"Q R $1").replace(/\bRQ([1-4])\b/g,"R Q $1")
+    .replace(/[→·—–]/g,", ").replace(/[«»“”]/g," ")
+    .replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}\u{200D}]/gu," ")
+    .replace(/[✿⌂↩⏭⏸⏹▶🎧🎤🔊✓+]/g," ")
+    .replace(/\s+/g," ").replace(/\s+([,.;:!?])/g,"$1").trim();
+  return s;
+}
+function decouper(texte){
+  var morceaux=[];
+  texte.split("\n").forEach(function(ligne){
+    ligne=nettoyerPourVoix(ligne);
+    if(!/[A-Za-zÀ-ÖØ-öø-ÿ0-9]/.test(ligne))return;
+    var phrases=ligne.match(/[^.!?…]+[.!?…]+["')\]]*\s*|[^.!?…]+$/g)||[ligne];
+    phrases.forEach(function(phrase){
+      phrase=phrase.trim();
+      while(phrase.length>165){
+        var coupe=phrase.lastIndexOf(" ",165);
+        var virgule=Math.max(phrase.lastIndexOf(", ",165),phrase.lastIndexOf("; ",165),
+          phrase.lastIndexOf(": ",165));
+        if(virgule>70)coupe=virgule+1;
+        if(coupe<40)coupe=165;
+        morceaux.push(phrase.slice(0,coupe).trim());
+        phrase=phrase.slice(coupe).trim();
+      }
+      if(phrase)morceaux.push(phrase);
+    });
+  });
+  return morceaux.filter(function(m){return /[A-Za-zÀ-ÖØ-öø-ÿ0-9]/.test(m);})
+    .map(function(m){return /[.!?…]$/.test(m)?m:m+".";});
+}
+
+/* ---------- le lecteur : Arrêter garde la place, Reprendre continue ---------- */
+var session=null,generation=0,vitesse=1,voixDispo=[];
+function chargerVoixLecture(){
+  if(!("speechSynthesis" in window))return;
+  voixDispo=speechSynthesis.getVoices()||[];
+}
+if("speechSynthesis" in window){
+  chargerVoixLecture();
+  if(speechSynthesis.addEventListener)speechSynthesis.addEventListener("voiceschanged",chargerVoixLecture);
+}
+function choisirVoix(){
+  var prefixe=langue()==="en"?"en":"fr";
+  var candidates=voixDispo.filter(function(v){
+    return v.lang&&v.lang.toLowerCase().indexOf(prefixe)===0;});
+  if(!candidates.length)return null;
+  var preferees=candidates.filter(function(v){
+    return /français|french|google|microsoft|natural|naturel/i.test(v.name||"");});
+  return (preferees[0]||candidates[0]);
+}
+function couperAutresSons(){
+  ["audio-lumina","audio-voix"].forEach(function(id){
+    var a=document.getElementById(id);if(a&&!a.paused)a.pause();
+  });
+  document.body.classList.remove("parle");
+}
+var barre=document.getElementById("lecteur-barre"),
+    elTitre=document.getElementById("lecteur-titre"),
+    elEtat=document.getElementById("lecteur-etat"),
+    elProgres=document.querySelector("#lecteur-progres i"),
+    btnArreter=document.getElementById("lecteur-arreter"),
+    btnReprendre=document.getElementById("lecteur-reprendre"),
+    btnDebut=document.getElementById("lecteur-debut"),
+    btnParlerBarre=document.getElementById("lecteur-parler"),
+    btnFermer=document.getElementById("lecteur-fermer"),
+    elAnnonce=document.getElementById("lecteur-annonce");
+function annoncer(msg){if(elAnnonce)elAnnonce.textContent=msg;}
+function majBarre(){
+  if(!session){barre.classList.remove("visible");document.body.classList.remove("lecteur-ouvert");return;}
+  barre.classList.add("visible");document.body.classList.add("lecteur-ouvert");
+  elTitre.textContent="🎧 "+session.titre;
+  var total=session.morceaux.length;
+  var numero=Math.min(session.index+1,total);
+  var etat=session.etat==="lecture"?t("enLecture"):
+    session.etat==="fini"?t("fin"):t("arretee");
+  elEtat.textContent=etat+" "+t("phrase")+" "+numero+" "+t("sur")+" "+total+".";
+  elProgres.style.width=(total?Math.round(100*Math.min(session.index,total)/total):0)+"%";
+  btnArreter.disabled=session.etat!=="lecture";
+  btnReprendre.disabled=session.etat==="lecture";
+  document.querySelectorAll(".mini-radio[aria-pressed='true']").forEach(function(b){
+    if(!session||b.getAttribute("data-radio-cle")!==session.cle||session.etat!=="lecture")
+      b.setAttribute("aria-pressed","false");
+  });
+  if(session.etat==="lecture"){
+    document.querySelectorAll(".mini-radio[data-radio-cle]").forEach(function(b){
+      if(b.getAttribute("data-radio-cle")===session.cle)b.setAttribute("aria-pressed","true");
+    });
+  }
+  document.querySelectorAll(".radio-en-cours").forEach(function(el){
+    if(!session||el!==session.source)el.classList.remove("radio-en-cours");
+  });
+  if(session.source&&session.etat!=="fini")session.source.classList.add("radio-en-cours");
+}
+function parlerMorceau(){
+  if(!session||session.etat!=="lecture")return;
+  if(session.index>=session.morceaux.length){
+    session.etat="fini";session.index=session.morceaux.length;session.decalage=0;
+    majBarre();annoncer(t("fin"));return;
+  }
+  var texte=session.morceaux[session.index].slice(session.decalage).trim();
+  if(!texte){session.index++;session.decalage=0;parlerMorceau();return;}
+  var gen=++generation,depart=session.decalage;
+  var u=new SpeechSynthesisUtterance(texte);
+  u.lang=langue()==="en"?"en-GB":"fr-FR";
+  var voix=choisirVoix();if(voix)u.voice=voix;
+  u.pitch=1;u.rate=vitesse*(langue()==="en"?1:0.98);
+  u.onboundary=function(e){
+    if(gen===generation&&session&&typeof e.charIndex==="number")
+      session.decalage=depart+e.charIndex;
+  };
+  u.onend=function(){
+    if(gen!==generation||!session||session.etat!=="lecture")return;
+    session.erreurs=0;session.index++;session.decalage=0;majBarre();parlerMorceau();
+  };
+  u.onerror=function(e){
+    if(gen!==generation||!session||session.etat!=="lecture")return;
+    if(e&&(e.error==="interrupted"||e.error==="canceled"))return;
+    session.erreurs=(session.erreurs||0)+1;
+    if(session.erreurs>3){
+      session.etat="pause";majBarre();annoncer(t("voixStop"));return;
+    }
+    session.index++;session.decalage=0;majBarre();parlerMorceau();
+  };
+  majBarre();
+  speechSynthesis.speak(u);
+}
+function construireMorceaux(){
+  var texte=(session.prefixe?session.prefixe+"\n":"")+session.texteFn();
+  return decouper(texte);
+}
+function demarrerLecture(cle,titreFn,texteFn,source,prefixe){
+  if(session&&session.cle===cle&&session.etat!=="fini"){
+    if(session.etat==="lecture")pauseLecture();else reprendreLecture();
+    return;
+  }
+  var titre=typeof titreFn==="function"?titreFn():titreFn;
+  session={cle:cle,titreFn:titreFn,titre:titre||t("lecture"),texteFn:texteFn,
+    source:source||null,prefixe:prefixe||"",index:0,decalage:0,etat:"pause",
+    langueSession:langue(),erreurs:0,morceaux:[]};
+  session.morceaux=construireMorceaux();
+  if(!session.morceaux.length){annoncer(t("rien"));session=null;majBarre();return;}
+  if(!("speechSynthesis" in window)){
+    majBarre();elEtat.textContent=t("voixIndispo");annoncer(t("voixIndispo"));return;
+  }
+  couperAutresSons();generation++;speechSynthesis.cancel();
+  session.etat="lecture";majBarre();parlerMorceau();
+}
+function reculerAuMot(){
+  if(!session)return;
+  var morceau=session.morceaux[session.index]||"";
+  var d=Math.min(session.decalage,morceau.length);
+  while(d>0&&morceau.charAt(d-1)!==" ")d--;
+  session.decalage=d;
+}
+function pauseLecture(silencieux){
+  if(!session||session.etat!=="lecture")return;
+  session.etat="pause";reculerAuMot();generation++;
+  if("speechSynthesis" in window)speechSynthesis.cancel();
+  majBarre();if(!silencieux)annoncer(t("arretee"));
+}
+function reprendreLecture(){
+  if(!session)return;
+  if(session.etat==="lecture")return;
+  if(session.etat==="fini"){recommencerLecture();return;}
+  if(!("speechSynthesis" in window)){elEtat.textContent=t("voixIndispo");return;}
+  if(session.langueSession!==langue()){
+    var part=session.morceaux.length?session.index/session.morceaux.length:0;
+    session.titre=typeof session.titreFn==="function"?session.titreFn():session.titre;
+    session.morceaux=construireMorceaux();
+    session.index=Math.min(session.morceaux.length-1,
+      Math.floor(part*session.morceaux.length));
+    if(session.index<0)session.index=0;
+    session.decalage=0;session.langueSession=langue();
+  }
+  couperAutresSons();generation++;speechSynthesis.cancel();
+  session.etat="lecture";session.erreurs=0;majBarre();annoncer(t("reprise"));
+  parlerMorceau();
+}
+function recommencerLecture(){
+  if(!session)return;
+  session.titre=typeof session.titreFn==="function"?session.titreFn():session.titre;
+  session.morceaux=construireMorceaux();
+  session.index=0;session.decalage=0;session.erreurs=0;session.langueSession=langue();
+  if(!("speechSynthesis" in window)){session.etat="pause";majBarre();
+    elEtat.textContent=t("voixIndispo");return;}
+  couperAutresSons();generation++;speechSynthesis.cancel();
+  session.etat="lecture";majBarre();parlerMorceau();
+}
+function fermerLecture(){
+  generation++;
+  if("speechSynthesis" in window)speechSynthesis.cancel();
+  session=null;majBarre();
+}
+btnArreter.addEventListener("click",function(){pauseLecture();});
+btnReprendre.addEventListener("click",function(){reprendreLecture();});
+btnDebut.addEventListener("click",function(){recommencerLecture();});
+btnFermer.addEventListener("click",function(){fermerLecture();});
+
+
+/* ---------- les petits boutons radio, partout ---------- */
+var compteurCle=0;
+function cleElement(el,prefixe){
+  if(el.id)return prefixe+":"+el.id;
+  if(!el.getAttribute("data-radio-cle-el"))
+    el.setAttribute("data-radio-cle-el",prefixe+"-"+(++compteurCle));
+  return el.getAttribute("data-radio-cle-el");
+}
+function etiqueterBouton(b){
+  var type=b.getAttribute("data-radio-type");
+  var titre=b._radioTitreFn?b._radioTitreFn():"";
+  if(type==="lien"){
+    b.textContent="🎧";
+    b.setAttribute("aria-label",t("ecouterLien")+(titre?" : "+titre:""));
+  }else if(type==="image"){
+    b.textContent="🎧";
+    b.setAttribute("aria-label",t("ecouterImage")+(titre?" : "+titre:""));
+  }else{
+    b.textContent=t(type==="chapitre"?"ecouterChapitre":
+      type==="fiche"?"ecouterFiche":type==="partie"?"ecouterPartie":"ecouterTexte");
+    b.setAttribute("aria-label",b.textContent+(titre?" : "+titre:""));
+  }
+  b.setAttribute("aria-pressed",
+    session&&session.etat==="lecture"&&
+    b.getAttribute("data-radio-cle")===session.cle?"true":"false");
+}
+function creerBouton(type,cle,titreFn,texteFn,source,classe){
+  var b=document.createElement("button");
+  b.type="button";
+  b.className="mini-radio "+(classe||"mini-radio-bloc");
+  b.setAttribute("data-no-i18n","");
+  b.setAttribute("data-radio-type",type);
+  b.setAttribute("data-radio-cle",cle);
+  b._radioTitreFn=titreFn;
+  etiqueterBouton(b);
+  b.addEventListener("click",function(e){
+    e.preventDefault();e.stopPropagation();
+    demarrerLecture(cle,titreFn,texteFn,source);
+  });
+  return b;
+}
+function dejaBouton(el,cle){
+  return el.querySelector&&el.querySelector(
+    ":scope > .mini-radio[data-radio-cle='"+cle+"']");
+}
+function boutonBloc(el,type,texteFn){
+  if(!el||el.getAttribute("data-radio-bloc"))return;
+  var cle=cleElement(el,type);
+  el.setAttribute("data-radio-bloc",cle);
+  var b=creerBouton(type,cle,function(){return titreElement(el);},
+    texteFn||function(){return texteElement(el);},el);
+  if(el.classList.contains("chap")){
+    var corps=el.querySelector(".corps");
+    if(corps)corps.insertBefore(b,corps.firstChild);else el.appendChild(b);
+  }else if(el.tagName==="DETAILS"){
+    var resume=el.querySelector("summary");
+    if(resume&&resume.nextSibling)el.insertBefore(b,resume.nextSibling);
+    else el.appendChild(b);
+  }else{
+    el.insertBefore(b,el.firstChild);
+  }
+}
+function injecterBlocs(racine){
+  racine=racine||document;
+  var q=function(sel){return racine.querySelectorAll?racine.querySelectorAll(sel):[];};
+  q(".cadre").forEach(function(el){boutonBloc(el,"texte");});
+  q(".chap").forEach(function(el){boutonBloc(el,"chapitre");});
+  q("details.maquette-carte,details.mq-sous").forEach(function(el){boutonBloc(el,"fiche");});
+  q(".fiche-biblio,.biblio-chap,article.sage,.question-recherche,.transversalites,"+
+    ".versions-anterieures,.pole,.agenda").forEach(function(el){boutonBloc(el,"fiche");});
+  q(".partie-titre").forEach(function(el){
+    boutonBloc(el,"partie",function(){return textePartie(el);});
+  });
+  /* chaque petit chapitre titré, dans les cadres */
+  q(".cadre h3,.cadre h4,.plan-site h3").forEach(function(h){
+    if(h.closest(".fiche-biblio,.biblio-chap,article.sage,.question-recherche,"+
+      ".transversalites,.versions-anterieures,.pole,.agenda,.partie-titre,.chap,details"))
+      return;
+    if(h.getAttribute("data-radio-section"))return;
+    var cle=cleElement(h,"section");
+    h.setAttribute("data-radio-section",cle);
+    var b=creerBouton("texte",cle,function(){return sansDessins(propre(h.textContent));},
+      function(){return texteSection(h);},h);
+    h.parentNode.insertBefore(b,h);
+  });
+  /* chaque image du corpus, avec sa légende et sa description */
+  q("#galerie figure").forEach(function(fig){
+    if(fig.getAttribute("data-radio-image"))return;
+    var cle=cleElement(fig,"image");
+    fig.setAttribute("data-radio-image",cle);
+    var b=creerBouton("image",cle,function(){return titreElement(fig);},
+      function(){return texteElement(fig);},fig,"mini-radio-figure");
+    fig.appendChild(b);
+  });
+  /* les références d'images citées dans les textes */
+  q(".ref-img[data-fig]").forEach(function(ref){
+    if(ref.getAttribute("data-radio-ref"))return;
+    ref.setAttribute("data-radio-ref","1");
+    var n=+ref.getAttribute("data-fig");
+    var fig=document.querySelectorAll("#galerie figure")[n-1];
+    if(!fig)return;
+    var cle="image:fig-"+n;
+    var b=creerBouton("image",cle,function(){return titreElement(fig);},
+      function(){return texteElement(fig);},fig,"mini-radio-lien");
+    ref.parentNode.insertBefore(b,ref.nextSibling);
+  });
+}
+function injecterLiens(racine){
+  racine=racine||document;
+  if(!racine.querySelectorAll)return;
+  racine.querySelectorAll("a[href]").forEach(function(lien){
+    if(lien.getAttribute("data-radio-lien"))return;
+    if(lien.closest("nav.bas,.lumina-toujours,#retour-texte,.langue-choix,.barre-page"))
+      return;
+    if(lien.closest("nav.principale")&&!lien.closest(".panneau"))return;
+    lien.setAttribute("data-radio-lien","1");
+    var cle=cleElement(lien,"lien");
+    var b=creerBouton("lien",cle,
+      function(){return sansDessins(texteElement(lien))||
+        sansDessins(lien.getAttribute("aria-label")||"");},
+      function(){return texteLien(lien);},
+      null,"mini-radio-lien");
+    b.addEventListener("click",function(){
+      if(session){session.source=cibleLien(lien);majBarre();}
+    });
+    if(lien.classList.contains("tuile")){
+      var enveloppe=document.createElement("span");
+      enveloppe.className="tuile-wrap";
+      lien.parentNode.insertBefore(enveloppe,lien);
+      enveloppe.appendChild(lien);enveloppe.appendChild(b);
+    }else if(lien.closest("nav.principale .panneau")){
+      var wrap=document.createElement("span");
+      wrap.className="lien-radio-wrap";
+      lien.parentNode.insertBefore(wrap,lien);
+      wrap.appendChild(lien);wrap.appendChild(b);
+    }else{
+      lien.parentNode.insertBefore(b,lien.nextSibling);
+    }
+  });
+}
+function injecterTout(racine){injecterBlocs(racine);injecterLiens(racine);}
+
+/* les anciens boutons radio lisaient un résumé : ils lisent maintenant
+   la page entière, ou tout le document depuis le départ */
+function etiqueterGrandsBoutons(){
+  document.querySelectorAll(".ouvrir-radio,#btn-radio-header").forEach(function(b){
+    b.setAttribute("data-no-i18n","");
+    if(b.id==="btn-radio-header"){b.textContent=t("lireDocument");
+      b.setAttribute("aria-label",t("lireDocumentEntier"));}
+    else if(b.classList.contains("tuile")){
+      var titre=b.querySelector(".t"),desc=b.querySelector(".d");
+      if(titre)titre.textContent=langue()==="en"?"Read the whole document":"Lire tout le document";
+      if(desc)desc.textContent=langue()==="en"?"The whole text, in full, without reading":
+        "Tout le texte, en entier, sans lire";
+      b.setAttribute("aria-label",t("lireDocumentEntier"));
+    }
+    else if(b.closest(".barre-page"))b.textContent=t("lirePage");
+    else b.textContent=t("lireDocumentEntier");
+  });
+  var parler=document.getElementById("btn-parler-header");
+  if(parler){parler.textContent=t("parler");
+    parler.setAttribute("aria-label",t("parlerLumina"));}
+  btnArreter.textContent=t("arreter");
+  btnReprendre.textContent=t("reprendre");
+  btnDebut.textContent=t("debut");
+  btnParlerBarre.textContent=t("parlerLumina");
+  btnFermer.setAttribute("aria-label",t("fermerLecture"));
+  barre.setAttribute("aria-label",t("lecture"));
+  document.querySelectorAll(".mini-radio").forEach(etiqueterBouton);
+  if(session){
+    session.titre=typeof session.titreFn==="function"?session.titreFn():session.titre;
+    majBarre();
+  }
+  etiqueterPanneauVoix();
+}
+document.addEventListener("click",function(e){
+  var b=e.target.closest?e.target.closest(".ouvrir-radio,#btn-radio-header"):null;
+  if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.id==="btn-radio-header"||b.hasAttribute("data-radio-document")||
+     b.classList.contains("tuile")||!b.closest(".barre-page")){
+    demarrerLecture("document",function(){return t("document");},
+      texteDocument,document.querySelector(".vue.actif"));
+  }else{
+    var vue=document.getElementById(b.getAttribute("data-radio-page")||"")||
+      document.querySelector(".vue.actif");
+    demarrerLecture("page:"+(vue?vue.id:""),function(){
+        return sansDessins(vue?vue.getAttribute("aria-label")||"":"")||t("page");},
+      function(){return textePage(vue);},vue);
+  }
+},true);
+/* le dictionnaire : son petit haut-parleur passe par le même lecteur,
+   avec Arrêter et Reprendre */
+document.addEventListener("click",function(e){
+  var b=e.target.closest?e.target.closest("#dico-liste li > button"):null;
+  if(!b)return;
+  var li=b.closest("li");if(!li)return;
+  e.preventDefault();e.stopPropagation();
+  demarrerLecture(cleElement(li,"dico"),
+    function(){var fort=li.querySelector("b");
+      return fort?sansDessins(propre(fort.textContent)):t("lecture");},
+    function(){return texteElement(li);},li);
+},true);
+/* un autre son commence : la lecture s'arrête, mais garde sa place */
+document.addEventListener("click",function(e){
+  if(!session||session.etat!=="lecture")return;
+  var autre=e.target.closest?e.target.closest(
+    ".btn-voix,#btn-ecouter2,[data-saison],#voix-planete,#eco-choix button"):null;
+  if(autre)pauseLecture(true);
+},true);
+/* changer de langue arrête la voix, sans perdre la place */
+document.addEventListener("click",function(e){
+  if(e.target.closest&&e.target.closest("[data-langue]"))pauseLecture(true);
+},true);
+new MutationObserver(function(){
+  etiqueterGrandsBoutons();
+}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
+/* les textes créés après coup reçoivent aussi leurs boutons */
+var injectionEnCours=false;
+new MutationObserver(function(mutations){
+  if(injectionEnCours)return;
+  var aFaire=false;
+  mutations.forEach(function(mu){
+    mu.addedNodes&&mu.addedNodes.forEach(function(n){
+      if(n.nodeType===1&&!n.classList.contains("mini-radio")&&
+         !n.classList.contains("tuile-wrap")&&!n.classList.contains("lien-radio-wrap"))
+        aFaire=true;
+    });
+  });
+  if(!aFaire)return;
+  injectionEnCours=true;
+  setTimeout(function(){injecterTout(document);injectionEnCours=false;},30);
+}).observe(document.body,{childList:true,subtree:true});
+
+/* ---------- parler à Lumina : naviguer et écouter, sans voir l'écran ---------- */
+var panneauVoix=document.getElementById("panneau-voix"),
+    btnMicro=document.getElementById("voix-micro"),
+    elVoixEtat=document.getElementById("voix-etat"),
+    elVoixTitre=document.getElementById("voix-titre"),
+    elVoixAide=document.getElementById("voix-aide"),
+    elCommandes=document.getElementById("commandes-voix"),
+    btnVoixFermer=document.getElementById("voix-fermer");
+var VOIX_MOT={
+ fr:{titre:"🎤 Parler à Lumina",
+  aide:"Touchez le micro, puis dites par exemple : « Va à la page corpus », « Va à la page jeux », ou « Calendrier des événements ». Lumina y va et lit tout le texte. Dites aussi « Arrêter », « Reprendre », « Lis tout le document », ou « Aide ».",
+  micro:"🎤 Je parle",ecoute:"🎤 Je vous écoute… parlez",
+  ecouteEtat:"Je vous écoute. Dites : va à la page corpus, va à la page jeux, calendrier des événements, arrêter, reprendre, ou aide.",
+  retour:"↩ Retour au texte",entendu:"J'ai entendu : ",
+  pasCompris:"Je n'ai pas compris. Dites par exemple : va à la page corpus, va à la page jeux, ou calendrier des événements. Ou touchez un bouton ci-dessous.",
+  pasEntendu:"Je n'ai rien entendu. Touchez le micro et parlez près du téléphone.",
+  microRefuse:"Le micro n'est pas autorisé, ou la reconnaissance vocale ne marche pas ici. Touchez un bouton ci-dessous : Lumina ira à la page et lira tout le texte.",
+  microAbsent:"La reconnaissance vocale n'est pas disponible sur cet appareil. Touchez un bouton ci-dessous : Lumina ira à la page et lira tout le texte.",
+  accord:"D'accord",vousEtes:"Vous êtes sur la page ",lectureEnCours:"Lecture en cours : ",
+  aucuneLecture:"Aucune lecture en cours. Dites : lis tout le document, ou va à la page corpus.",
+  aideLue:"Vous pouvez dire : va à la page accueil. Va à la page corpus. Va à la page jeux. Calendrier des événements. Va au sommaire. Chapitre un, chapitre deux, jusqu'à chapitre neuf. Bibliographie. Dictionnaire. Pollution. Arrêter. Reprendre. Recommencer. Lis tout le document. Lis cette page. Plus vite. Plus lentement. Où suis-je ?",
+  arrete:"Lecture arrêtée. Dites reprendre pour continuer où vous étiez.",
+  rienArreter:"Il n'y a pas de lecture en cours.",
+  plusVite:"Je lis plus vite.",plusLent:"Je lis plus lentement.",
+  commandes:["Va à la page corpus","Va à la page jeux","Calendrier des événements",
+    "Va à l'accueil","Va au sommaire","Bibliographie","Dictionnaire",
+    "Lis tout le document","Arrêter","Reprendre","Aide"]},
+ en:{titre:"🎤 Talk to Lumina",
+  aide:"Touch the microphone, then say for example: “Go to the corpus page”, “Go to the games page”, or “Events calendar”. Lumina goes there and reads the whole text. You can also say “Stop”, “Resume”, “Read the whole document”, or “Help”.",
+  micro:"🎤 I speak",ecoute:"🎤 I am listening… speak",
+  ecouteEtat:"I am listening. Say: go to the corpus page, go to the games page, events calendar, stop, resume, or help.",
+  retour:"↩ Back to the text",entendu:"I heard: ",
+  pasCompris:"I did not understand. Say for example: go to the corpus page, go to the games page, or events calendar. Or touch a button below.",
+  pasEntendu:"I heard nothing. Touch the microphone and speak close to the phone.",
+  microRefuse:"The microphone is not allowed, or voice recognition does not work here. Touch a button below: Lumina will go to the page and read the whole text.",
+  microAbsent:"Voice recognition is not available on this device. Touch a button below: Lumina will go to the page and read the whole text.",
+  accord:"All right",vousEtes:"You are on the page ",lectureEnCours:"Now reading: ",
+  aucuneLecture:"No reading in progress. Say: read the whole document, or go to the corpus page.",
+  aideLue:"You can say: go to the home page. Go to the corpus page. Go to the games page. Events calendar. Go to the contents. Chapter one, chapter two, up to chapter nine. Bibliography. Dictionary. Pollution. Stop. Resume. Start again. Read the whole document. Read this page. Faster. Slower. Where am I?",
+  arrete:"Reading stopped. Say resume to continue where you were.",
+  rienArreter:"There is no reading in progress.",
+  plusVite:"I am reading faster.",plusLent:"I am reading more slowly.",
+  commandes:["Go to the corpus page","Go to the games page","Events calendar",
+    "Go to the home page","Go to the contents","Bibliography","Dictionary",
+    "Read the whole document","Stop","Resume","Help"]}
+};
+function vm(cle){return VOIX_MOT[langue()][cle];}
+function etiqueterPanneauVoix(){
+  elVoixTitre.textContent=vm("titre");
+  elVoixAide.textContent=vm("aide");
+  if(!reconnaissanceActive)btnMicro.textContent=vm("micro");
+  btnVoixFermer.textContent=vm("retour");
+  panneauVoix.setAttribute("aria-label",vm("titre"));
+  elCommandes.innerHTML="";
+  vm("commandes").forEach(function(commande){
+    var b=document.createElement("button");b.type="button";b.textContent=commande;
+    b.addEventListener("click",function(){executerCommande(commande);});
+    elCommandes.appendChild(b);
+  });
+}
+function normaliser(s){
+  return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")
+    .replace(/['’]/g," ").replace(/[^a-z0-9 ]+/g," ").replace(/\s+/g," ").trim();
+}
+function direCourt(texte,apres){
+  annoncer(texte);
+  if(!("speechSynthesis" in window)){if(apres)apres();return;}
+  pauseLecture(true);generation++;speechSynthesis.cancel();
+  var u=new SpeechSynthesisUtterance(texte);
+  u.lang=langue()==="en"?"en-GB":"fr-FR";
+  var voix=choisirVoix();if(voix)u.voice=voix;
+  u.rate=vitesse*(langue()==="en"?1:0.98);
+  if(apres){u.onend=apres;u.onerror=apres;}
+  speechSynthesis.speak(u);
+}
+var DESTINATIONS=[
+ {mots:["calendrier des evenements","calendrier evenements","evenements","rendez vous",
+   "calendrier planete","calendrier","events calendar","calendar","events"],
+  vue:"vue-accueil",cible:"cadre-calendrier"},
+ {mots:["page corpus","corpus","textes et images","texts and images"],
+  vue:"vue-images",page:true},
+ {mots:["banque d images","images du corpus","les images","images"],
+  vue:"vue-images",cible:"cadre-banque-images"},
+ {mots:["textes du corpus","corpus triparti","trois volets"],
+  vue:"vue-images",cible:"cadre-corpus-triparti"},
+ {mots:["page jeux","page jeu","jeux et exercices","jeux","jeu","exercices","games page","games","game"],
+  vue:"vue-jeu",page:true},
+ {mots:["memoire des paires","memoire","paires de chaussettes","memory"],
+  vue:"vue-jeu",cible:"cadre-memo"},
+ {mots:["quiz planete","raccommoder","planete","planet quiz"],
+  vue:"vue-jeu",cible:"cadre-planete"},
+ {mots:["quiz de comprehension","quiz","comprehension quiz"],
+  vue:"vue-jeu",cible:"cadre-quiz"},
+ {mots:["pratiques responsables","gestes","responsible practices"],
+  vue:"vue-jeu",cible:"cadre-gestes"},
+ {mots:["page accueil","accueil","home page","home"],vue:"vue-accueil",page:true},
+ {mots:["pacte de lecture","preambule"],vue:"vue-accueil",cible:"cadre-preambule"},
+ {mots:["plan de la these","sujet de la these"],vue:"vue-accueil",cible:"cadre-sujet"},
+ {mots:["phare chaussette","phare","sock beacon","beacon"],
+  vue:"vue-accueil",cible:"cadre-phare"},
+ {mots:["decouverte du jour","almanach","discovery of the day"],
+  vue:"vue-accueil",cible:"cadre-phrase-jour"},
+ {mots:["fil de nos sciences","nos sciences","sciences"],
+  vue:"vue-accueil",cible:"cadre-sciences"},
+ {mots:["quatre saisons","saisons","seasons"],vue:"vue-accueil",cible:"cadre-saisons"},
+ {mots:["maquette","manuscrit","moins de 300 pages"],
+  vue:"vue-chapitres",cible:"cadre-maquette"},
+ {mots:["introduction generale","introduction"],vue:"vue-chapitres",cible:"cadre-introduction"},
+ {mots:["problematique","questions de recherche"],vue:"vue-chapitres",cible:"cadrage-problematique"},
+ {mots:["etat de l art"],vue:"vue-chapitres",cible:"cadrage-etat-art"},
+ {mots:["methodologie","methodology"],vue:"vue-chapitres",cible:"cadrage-methodologie"},
+ {mots:["agenda","planning"],vue:"vue-chapitres",cible:"agenda-planning"},
+ {mots:["conclusion generale","conclusion","fils des fils"],
+  vue:"vue-chapitres",cible:"cadre-conclusion"},
+ {mots:["sommaire","trois parties neuf chapitres","page these","these","contents","chapters"],
+  vue:"vue-chapitres",page:true},
+ {mots:["page annexes","annexes","appendices"],vue:"vue-annexes",page:true},
+ {mots:["bibliographie","bibliography"],vue:"vue-annexes",cible:"cadre-bibliographie"},
+ {mots:["sitographie"],vue:"vue-annexes",cible:"cadre-sitographie"},
+ {mots:["table des illustrations","illustrations"],vue:"vue-annexes",cible:"cadre-table-illustrations"},
+ {mots:["pollution textile","pollution"],vue:"vue-annexes",cible:"cadre-pollution"},
+ {mots:["dictionnaire","dictionary"],vue:"vue-annexes",cible:"cadre-dictionnaire"},
+ {mots:["glossaire des sages","glossaire","sages"],vue:"vue-annexes",cible:"cadre-glossaire"},
+ {mots:["plan du site","tous les liens","site map"],vue:"vue-annexes",cible:"cadre-plan-site"},
+ {mots:["echanges avec lumina","echanges","envoyer un message","message","exchanges"],
+  vue:"vue-lumina",page:true}
+];
+var NOMBRES={un:1,une:1,deux:2,trois:3,quatre:4,cinq:5,six:6,sept:7,huit:8,neuf:9,
+  one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9};
+function ouvrirCible(el){
+  var d=el&&el.tagName==="DETAILS"?el:el&&el.closest?el.closest("details"):null;
+  while(d){d.open=true;d=d.parentElement?d.parentElement.closest("details"):null;}
+  var chap=el&&el.closest?el.closest(".chap"):null;
+  if(chap){
+    document.querySelectorAll(".chap").forEach(function(c){
+      var ouvert=c===chap;
+      c.classList.toggle("ouvert",ouvert);
+      var b=c.querySelector(":scope > button");
+      if(b)b.setAttribute("aria-expanded",ouvert?"true":"false");
+    });
+  }
+}
+function allerEtLire(dest){
+  fermerPanneauVoix();
+  if(window.__allerPage)window.__allerPage(dest.vue,true);
+  var cible=dest.page?document.getElementById(dest.vue):
+    document.getElementById(dest.cible);
+  if(!cible)cible=document.getElementById(dest.vue);
+  ouvrirCible(cible);
+  setTimeout(function(){
+    if(cible&&!dest.page)cible.scrollIntoView({behavior:"instant",block:"start"});
+    else window.scrollTo({top:0,behavior:"instant"});
+  },90);
+  var titreFn=function(){
+    return dest.page?
+      (sansDessins(cible.getAttribute("aria-label")||"")||t("page")):
+      (titreElement(cible)||sansDessins(cible.getAttribute("aria-label")||"")||t("page"));
+  };
+  demarrerLecture(dest.page?"page:"+dest.vue:cleElement(cible,"texte"),titreFn,
+    function(){return dest.page?textePage(cible):
+      cible.classList.contains("partie-titre")?textePartie(cible):texteElement(cible);},
+    cible,vm("accord")+". "+titreFn()+".");
+}
+function executerCommande(brut){
+  var dit=normaliser(brut);
+  elVoixEtat.textContent=vm("entendu")+"« "+brut+" »";
+  if(!dit){elVoixEtat.textContent=vm("pasEntendu");return;}
+  if(/\b(aide|help|que puis je dire|que peux tu faire|what can i say)\b/.test(dit)){
+    direCourt(vm("aideLue"));return;
+  }
+  if(/\b(ou suis je|where am i)\b/.test(dit)){
+    var vue=document.querySelector(".vue.actif");
+    var nom=vue?sansDessins(vue.getAttribute("aria-label")||""):"";
+    direCourt(vm("vousEtes")+nom+". "+
+      (session?vm("lectureEnCours")+session.titre+".":vm("aucuneLecture")));
+    return;
+  }
+  if(/\b(arreter|arrete|stop|pause|silence)\b/.test(dit)){
+    if(session&&session.etat==="lecture"){pauseLecture(true);direCourt(vm("arrete"));}
+    else direCourt(vm("rienArreter"));
+    return;
+  }
+  if(/\b(reprendre|reprends|continuer|continue|resume)\b/.test(dit)){
+    fermerPanneauVoix();
+    if(session)reprendreLecture();else direCourt(vm("aucuneLecture"));
+    return;
+  }
+  if(/\b(recommencer|depuis le debut|start again|from the start)\b/.test(dit)){
+    fermerPanneauVoix();
+    if(session)recommencerLecture();else direCourt(vm("aucuneLecture"));
+    return;
+  }
+  if(/\b(plus vite|faster)\b/.test(dit)){
+    vitesse=Math.min(1.35,vitesse+0.12);
+    if(session&&session.etat==="lecture"){pauseLecture(true);reprendreLecture();}
+    else direCourt(vm("plusVite"));
+    return;
+  }
+  if(/\b(plus lentement|plus doucement|slower)\b/.test(dit)){
+    vitesse=Math.max(0.7,vitesse-0.12);
+    if(session&&session.etat==="lecture"){pauseLecture(true);reprendreLecture();}
+    else direCourt(vm("plusLent"));
+    return;
+  }
+  if(/\b(anglais|english)\b/.test(dit)&&/\b(page|version|en|in|parle|speak)\b/.test(dit)){
+    fermerPanneauVoix();
+    var bEn=document.querySelector("[data-langue='en']");if(bEn)bEn.click();
+    setTimeout(function(){direCourt("All right. English version. Say: go to the corpus page.");},350);
+    return;
+  }
+  if(/\b(francais|french)\b/.test(dit)&&/\b(page|version|en|in|parle|speak)\b/.test(dit)){
+    fermerPanneauVoix();
+    var bFr=document.querySelector("[data-langue='fr']");if(bFr)bFr.click();
+    setTimeout(function(){direCourt("D'accord. Version française. Dites : va à la page corpus.");},350);
+    return;
+  }
+  if(/(lis|lire|ecouter|read|listen).*(tout le document|document entier|whole document|entire document)/.test(dit)||
+     dit==="tout le document"||dit==="whole document"){
+    fermerPanneauVoix();
+    demarrerLecture("document",function(){return t("document");},texteDocument,
+      document.querySelector(".vue.actif"),vm("accord")+". "+t("document")+".");
+    return;
+  }
+  if(/(lis|lire|ecouter|read|listen).*(cette page|this page)/.test(dit)){
+    var vueActuelle=document.querySelector(".vue.actif");
+    allerEtLire({vue:vueActuelle?vueActuelle.id:"vue-accueil",page:true});
+    return;
+  }
+  var chapitre=dit.match(/\b(?:chapitre|chapter)\s+(\d|un|une|deux|trois|quatre|cinq|six|sept|huit|neuf|one|two|three|four|five|six|seven|eight|nine)\b/);
+  if(chapitre){
+    var n=/^\d$/.test(chapitre[1])?+chapitre[1]:NOMBRES[chapitre[1]];
+    if(n>=1&&n<=9){
+      allerEtLire({vue:"vue-chapitres",cible:"chapitre-"+n});return;
+    }
+  }
+  var partie=dit.match(/\b(?:partie|part)\s+(1|2|3|un|une|deux|trois|one|two|three)\b/);
+  if(partie){
+    var p=/^\d$/.test(partie[1])?+partie[1]:NOMBRES[partie[1]];
+    if(p>=1&&p<=3){allerEtLire({vue:"vue-chapitres",cible:"partie-"+p});return;}
+  }
+  if(/\bmentions legales\b|\blegal notice\b/.test(dit)){
+    fermerPanneauVoix();
+    var mentions=document.getElementById("mentions");
+    if(mentions)mentions.classList.add("ouvert");
+    demarrerLecture("mentions",function(){return titreElement(mentions);},
+      function(){return texteElement(mentions);},mentions,
+      vm("accord")+". "+titreElement(mentions)+".");
+    return;
+  }
+  var meilleure=null,longueur=0;
+  DESTINATIONS.forEach(function(dest){
+    dest.mots.forEach(function(mot){
+      if(dit.indexOf(mot)>-1&&mot.length>longueur){
+        meilleure=dest;longueur=mot.length;
+      }
+    });
+  });
+  if(meilleure){allerEtLire(meilleure);return;}
+  elVoixEtat.textContent=vm("pasCompris");
+  direCourt(vm("pasCompris"));
+}
+var reconnaissance=null,reconnaissanceActive=false,resultatRecu=false;
+function ouvrirPanneauVoix(){
+  panneauVoix.classList.add("ouvert");
+  elVoixEtat.textContent="";
+  btnMicro.focus();
+}
+function fermerPanneauVoix(){
+  panneauVoix.classList.remove("ouvert");
+  if(reconnaissance&&reconnaissanceActive){
+    try{reconnaissance.stop();}catch(e){}
+  }
+}
+function ecouterCommande(){
+  var Reco=window.SpeechRecognition||window.webkitSpeechRecognition;
+  if(!Reco){
+    elVoixEtat.textContent=vm("microAbsent");
+    direCourt(vm("microAbsent"));
+    return;
+  }
+  pauseLecture(true);
+  if("speechSynthesis" in window){generation++;speechSynthesis.cancel();}
+  couperAutresSons();
+  reconnaissance=new Reco();
+  reconnaissance.lang=langue()==="en"?"en-GB":"fr-FR";
+  reconnaissance.interimResults=true;
+  reconnaissance.maxAlternatives=3;
+  reconnaissance.continuous=false;
+  resultatRecu=false;
+  reconnaissance.onstart=function(){
+    reconnaissanceActive=true;
+    btnMicro.classList.add("ecoute");
+    btnMicro.textContent=vm("ecoute");
+    elVoixEtat.textContent=vm("ecouteEtat");
+  };
+  reconnaissance.onresult=function(e){
+    var texte="",final=false;
+    for(var i=e.resultIndex;i<e.results.length;i++){
+      texte+=e.results[i][0].transcript;
+      if(e.results[i].isFinal)final=true;
+    }
+    elVoixEtat.textContent=vm("entendu")+"« "+texte+" »";
+    if(final&&texte.trim()){
+      resultatRecu=true;
+      try{reconnaissance.stop();}catch(err){}
+      executerCommande(texte.trim());
+    }
+  };
+  reconnaissance.onerror=function(e){
+    reconnaissanceActive=false;
+    btnMicro.classList.remove("ecoute");btnMicro.textContent=vm("micro");
+    if(resultatRecu)return;
+    if(e.error==="no-speech"||e.error==="aborted"){
+      elVoixEtat.textContent=vm("pasEntendu");
+    }else{
+      elVoixEtat.textContent=vm("microRefuse");
+      direCourt(vm("microRefuse"));
+    }
+  };
+  reconnaissance.onend=function(){
+    reconnaissanceActive=false;
+    btnMicro.classList.remove("ecoute");btnMicro.textContent=vm("micro");
+    if(!resultatRecu&&panneauVoix.classList.contains("ouvert")&&
+       !elVoixEtat.textContent)
+      elVoixEtat.textContent=vm("pasEntendu");
+  };
+  try{reconnaissance.start();}
+  catch(e){elVoixEtat.textContent=vm("microRefuse");}
+}
+btnMicro.addEventListener("click",ecouterCommande);
+btnVoixFermer.addEventListener("click",fermerPanneauVoix);
+panneauVoix.addEventListener("click",function(e){
+  if(e.target===panneauVoix)fermerPanneauVoix();
+});
+document.addEventListener("keydown",function(e){
+  if(e.key==="Escape"&&panneauVoix.classList.contains("ouvert"))fermerPanneauVoix();
+});
+btnParlerBarre.addEventListener("click",function(){
+  ouvrirPanneauVoix();ecouterCommande();
+});
+var btnParlerHeader=document.getElementById("btn-parler-header");
+if(btnParlerHeader)btnParlerHeader.addEventListener("click",function(){
+  ouvrirPanneauVoix();ecouterCommande();
+});
+
+/* au départ : les boutons partout, les étiquettes dans la bonne langue */
+injecterTout(document);
+etiqueterGrandsBoutons();
+})();
+</script>
+
 <script>document.querySelectorAll("[data-lumina-copy]").forEach(function(e){var o=document.querySelector(".lumina-rond");if(o)e.src=o.src;});</script></body>
 </html>
