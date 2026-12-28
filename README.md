@@ -9,3 +9,5 @@ Banque d'images du corpus : 34 images, doublons retirés — archives, tissage e
 Lumina tricote des chaussettes (correction du 28 décembre 2026).
 
 Version française signalée par le drapeau français en haut de page (28 décembre 2026).
+
+Images référencées dans les textes en Fig. n, pop-up au toucher (28 décembre 2026).
