@@ -33,3 +33,5 @@ Annexe pollution textile : mot pollution relié au chapitre 3 et à la banque d'
 Lumina au milieu tout de suite en haut, comme Vesper dans Villa Notilus, même charte esthétique ; lien pollution textile au niveau du plan avec retour à la page consultée (28 décembre 2026).
 
 Lumina en tête de la homepage, centrée et plus petite ; installation Android : icône « Thèse Lumina », bouton « Installer l'application » et instructions Chrome / Samsung Internet (28 décembre 2026).
+
+Lumina remontée en tête de la homepage, centrée et plus petite, « Lumina, guide du portail » écrit plus petit, place laissée au menu de navigation ; journal de bord : après les petits boutons, préambule et introduction, tourniquet cliquable à penser plus tard (28 décembre 2026).
