@@ -90,3 +90,5 @@ Fiches détaillées par identifiant dans l'arborescence : 00-intro, 01-chapitre-
 Vérification point par point du soir, réajustements sans rien déconstruire : Lumina, liens, chevauchements, anglais automatique, corpus textes d'abord, cartes et identifiants, quiz, messagerie Gmail, accueil sobre, légende Fig. 27 (28 décembre 2026).
 
 Fig. 27 retirée des images citées dans le texte visé, numérotation des autres figures inchangée (28 décembre 2026).
+
+Titre remonté en haut de page, Lumina en plus petit (28 décembre 2026).
