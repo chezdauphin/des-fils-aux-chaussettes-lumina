@@ -56,3 +56,5 @@ Phare-Chaussette, première arborescence dans l'univers des Éthers : navigation
 Réorganisation académique selon l'arborescence de la thèse ; indications techniques et remarques personnelles retirées des pages publiques (28 décembre 2026).
 
 Typographie de Lumina réduite en tête de page : titre, bulle et étiquette écrits plus petits (28 décembre 2026).
+
+Rôle de Lumina écrit en maigre en tête de page (28 décembre 2026).
