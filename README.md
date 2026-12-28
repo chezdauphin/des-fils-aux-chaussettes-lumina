@@ -54,3 +54,5 @@ Agenda du planning : visuel comme un véritable agenda, les 12 mois en un coup d
 Phare-Chaussette, première arborescence dans l'univers des Éthers : navigation planétaire par les cartes, visuel de départ reprenant tout le parcours des chaussettes messagères devenues un poison planétaire (28 décembre 2026).
 
 Réorganisation académique selon l'arborescence de la thèse ; indications techniques et remarques personnelles retirées des pages publiques (28 décembre 2026).
+
+Typographie de Lumina réduite en tête de page : titre, bulle et étiquette écrits plus petits (28 décembre 2026).
