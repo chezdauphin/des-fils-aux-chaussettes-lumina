@@ -102,3 +102,5 @@ Cas Kingly intégré explicitement, coquille « Glinky » corrigée : fiche comp
 Lumina un peu plus grande, cercle avec ses satellites remis en place autour d'elle (29 décembre 2026).
 
 Navigation unique : double navigation retirée, une seule navigation principale conservée (29 décembre 2026).
+
+Navigation en forme de ferme et de tableau : navigation principale du bas en cadre tableau (29 décembre 2026).
