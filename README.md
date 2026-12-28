@@ -39,3 +39,5 @@ Lumina remontée en tête de la homepage, centrée et plus petite, « Lumina, gu
 Lumina en premier, tout en haut de la page, avant la date et avant le titre (28 décembre 2026).
 
 Cadrage doctoral inséré aux bons liens : problématique, QR1 à QR4, axes, corpus triparti, méthodologie triangulée ; trois plannings, une année maximum, présentation en janvier, soutenance en septembre (28 décembre 2026).
+
+Bibliographie indicative et évolutive : 31 références en quatre rubriques (usages et médiations ; anthropologie, gestes et vêtements ; philosophie des techniques, déchets et environnements ; histoire, psychologie et repères Paris Nanterre / ED 139), reliées aux chapitres, au dictionnaire et au glossaire des sages (28 décembre 2026).
