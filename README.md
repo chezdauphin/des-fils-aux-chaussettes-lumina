@@ -92,3 +92,5 @@ Vérification point par point du soir, réajustements sans rien déconstruire : 
 Fig. 27 retirée des images citées dans le texte visé, numérotation des autres figures inchangée (28 décembre 2026).
 
 Titre remonté en haut de page, Lumina en plus petit (28 décembre 2026).
+
+Titre en haut de page : Thèse de Nathalie Courtaux Dauphin, chercheuse en Sciences et Techniques de l'information et de la Communication (STIC), Lumina en plus petit (28 décembre 2026).
