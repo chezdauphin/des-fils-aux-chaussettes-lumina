@@ -10,15 +10,15 @@
 <meta name="theme-color" content="#1F3A5F">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Thèse Lumina">
-<meta name="application-name" content="Thèse Lumina">
+<meta name="apple-mobile-web-app-title" content="Thèse">
+<meta name="application-name" content="Thèse">
 <script>
 /* installation Android : garder l'invitation du navigateur dès le départ,
    pour que le bouton « Installer l'application » puisse l'ouvrir */
 window.__inviteInstallation=null;
 window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__inviteInstallation=e;});
 </script>
-<title>De la Thèse de Nathalie Courtaux Dauphin — La chaussette messagère</title>
+<title>Thèse</title>
 <meta name="description" content="Portail de la thèse de Nathalie Courtaux Dauphin (2026, ED 139, Université Paris Nanterre). Navigation claire, mots simples, pour les chercheurs et le grand public, avec Lumina, guide des échanges.">
 <meta name="author" content="Nathalie Courtaux Dauphin">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -55,7 +55,7 @@ header .in{max-width:760px;margin:0 auto;padding:5px 12px 2px;display:flex;flex-
 header .in>div{min-width:0}
 .date-portail{max-width:760px;margin:0 auto;padding:6px 12px 0;text-align:center}
 .date-portail span{display:inline-block;background:var(--indigo);color:#fff;border-radius:999px;padding:4px 13px;font-family:"Baloo 2",sans-serif;font-weight:800;font-size:13.5px;line-height:1.25;box-shadow:0 6px 14px rgba(31,58,95,.25)}
-header .titre{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:20px;color:var(--indigo);line-height:1.15;overflow-wrap:break-word;text-align:center}
+header .titre{display:inline-block;font-family:"Baloo 2",sans-serif;font-weight:800;font-size:20px;color:var(--indigo);line-height:1.15;overflow-wrap:break-word;text-align:center;text-decoration:underline;text-decoration-color:var(--terre);text-decoration-thickness:3px;text-underline-offset:4px;padding:4px 6px;min-height:40px}
 header .sous{font-size:12.5px;color:var(--terre);font-weight:800;text-align:center}
 .guide-barre{max-width:760px;margin:0 auto;padding:5px 12px 6px;display:flex;align-items:center;gap:9px}
 .guide-barre .phrase{background:#fdf3ec;border:1.5px solid #f3d3bd;border-radius:14px;border-bottom-left-radius:4px;
@@ -799,8 +799,7 @@ nav.bas a .ico{font-size:17px;line-height:1.15}
   <p class="date-portail" aria-label="Date du jour"><span id="ephem-date">📅 Aujourd'hui</span></p>
   <div class="in">
     <div>
-      <div class="titre">De la Thèse de Nathalie Courtaux Dauphin</div>
-      <div class="sous">La chaussette messagère · 2026</div>
+      <a class="titre" href="#vue-chapitres" data-aller="vue-chapitres">Thèse</a>
     </div>
     <button class="ecouter radio" id="btn-radio-header" type="button">🎧 Écouter · radio</button>
   </div>
