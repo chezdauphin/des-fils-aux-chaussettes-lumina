@@ -58,3 +58,5 @@ Réorganisation académique selon l'arborescence de la thèse ; indications tech
 Typographie de Lumina réduite en tête de page : titre, bulle et étiquette écrits plus petits (28 décembre 2026).
 
 Rôle de Lumina écrit en maigre en tête de page (28 décembre 2026).
+
+Commentaires techniques de Lumina retirés de l'accompagnement ; corpus présenté textes d'abord, images ensuite (28 décembre 2026).
