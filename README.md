@@ -29,3 +29,5 @@ Lumina, L-U-M-I-N-A, chaussette animée qui suit les saisons ; date du jour tous
 Petit tourniquet d'objets autour de la planète chaussette : camion, goutte d'eau, fil, teinture et petits symboles qui tournent autour de Lumina ; indications de navigation retirées (28 décembre 2026).
 
 Annexe pollution textile : mot pollution relié au chapitre 3 et à la banque d'images (Ghana, Accra, 70 tonnes de déchets textiles, équivalences en volume et accumulation sur un an), chiffres à vérifier avant citation définitive (28 décembre 2026).
+
+Lumina au milieu tout de suite en haut, comme Vesper dans Villa Notilus, même charte esthétique ; lien pollution textile au niveau du plan avec retour à la page consultée (28 décembre 2026).
