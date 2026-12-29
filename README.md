@@ -108,3 +108,5 @@ Navigation en forme de ferme et de tableau : navigation principale du bas en cad
 Frame fixe : parties fixes en haut, en bas, à gauche et à droite (29 décembre 2026).
 
 Installation Android : bouton « Installer l'application », icône de l'application et instructions d'installation sur le portable Android (29 décembre 2026).
+
+Corrections reprises : aucune aventure de Nathalie, aucune météo, aucun Théo ni Villa Notilus dans la thèse ; Fig. 27 « Chaussettes-personnages » (29 décembre 2026).
