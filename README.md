@@ -122,3 +122,5 @@ Version du 29 décembre 2026 (matin) : billet prospectif « Journée mondiale du
 Version du 29 décembre 2026 (fin de matinée) : 70 tonnes par jour sourcées au Ghana (Accra, Kantamanto), titre du 28 mars en premier en lien (proposition, pas journée mondiale instituée), textiles intelligents de Troyes à l'agenda et en bibliographie, inspiration du jour, fibres caméléons (prospective), fibres et santé du pied, Ramus retiré.
 
 Version du 29 décembre 2026 (milieu de matinée) : fil soignant et vêtement-infirmier (détecter et traiter), liens extérieurs interdits — consultations des sources dans le site même, indications techniques retirées des pages, chaque bloc interactif.
+
+Version du 29 décembre 2026 (fin de matinée, suite) : journal de bord avec fiche et illustration, renseignements techniques (images générées à l'aide de l'IA, téléphone Samsung Galaxy S24, outils et applications), chapitre des outils utilisés sur le terrain, sur la toile, dans les musées et les témoignages.
