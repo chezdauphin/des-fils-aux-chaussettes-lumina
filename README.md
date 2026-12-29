@@ -120,3 +120,5 @@ Version bêta française : fond noir léger à trame, écriture blanche, présen
 Version du 29 décembre 2026 (matin) : billet prospectif « Journée mondiale du tri et de la récupération des chaussettes » (28 mars, bêta), nouvelles fibres et Chloé Bensahel au calendrier, spectromètre, préambule, menus lisibles, image du Phare-Chaussette, Fig. 11 retirée (34 images), liens réparés.
 
 Version du 29 décembre 2026 (fin de matinée) : 70 tonnes par jour sourcées au Ghana (Accra, Kantamanto), titre du 28 mars en premier en lien (proposition, pas journée mondiale instituée), textiles intelligents de Troyes à l'agenda et en bibliographie, inspiration du jour, fibres caméléons (prospective), fibres et santé du pied, Ramus retiré.
+
+Version du 29 décembre 2026 (milieu de matinée) : fil soignant et vêtement-infirmier (détecter et traiter), liens extérieurs interdits — consultations des sources dans le site même, indications techniques retirées des pages, chaque bloc interactif.
