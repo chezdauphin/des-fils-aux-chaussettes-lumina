@@ -106,3 +106,5 @@ Navigation unique : double navigation retirée, une seule navigation principale 
 Navigation en forme de ferme et de tableau : navigation principale du bas en cadre tableau (29 décembre 2026).
 
 Frame fixe : parties fixes en haut, en bas, à gauche et à droite (29 décembre 2026).
+
+Installation Android : bouton « Installer l'application », icône de l'application et instructions d'installation sur le portable Android (29 décembre 2026).
