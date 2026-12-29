@@ -4361,6 +4361,14 @@ header .in>div.liens-calendrier-haut .lien-calendrier-haut{
 .fiche-journal-illustration{max-width:520px;margin:18px auto;text-align:center}
 .fiche-journal-illustration img{width:100%;height:auto;display:block;border-radius:8px;border:2px solid rgba(247,236,212,.9)}
 .fiche-journal-illustration figcaption{margin-top:9px;text-align:left;line-height:1.6}
+.question-recherche.hypothese{background:#fff8ec;border:2px solid #c9a35f;
+  border-radius:16px;padding:14px 16px;margin:0 0 12px;color:#000}
+.question-recherche.hypothese p{color:#000}
+.question-recherche.hypothese b.qr{color:#7a3410}
+.question-recherche.hypothese a{color:#7a3410;font-weight:800}
+.hypotheses-illu{max-width:520px;margin:18px auto;text-align:center}
+.hypotheses-illu img{width:100%;height:auto;display:block;border-radius:8px;border:2px solid rgba(247,236,212,.9)}
+.hypotheses-illu figcaption{margin-top:9px;text-align:left;line-height:1.6}
 .encart-photo{background:#fffdf7;border:2px dashed #c9a35f;border-radius:16px;
   padding:16px 18px;margin:18px auto;max-width:58ch;text-align:left;color:#173a56}
 .encart-photo h3,.encart-photo h4{color:#173a56!important;margin-top:0}
@@ -4899,6 +4907,155 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
   header .titre{font-size:14px!important}
   header .btn-parler{font-size:10px;padding:6px 8px}
   .saisons-btns button{font-size:12px!important}
+}
+
+/* ===== Contrastes, partout, sans exception (29 déc. 2026) =====
+   Fond blanc, crème, parchemin ou clair : texte noir.
+   Fond noir, bleu nuit ou foncé : texte blanc ou crème très clair.
+   Aucun noir ni brun foncé sur bleu nuit, aucun blanc sur clair. */
+body,.cadre,.chap,.sommaire-partie,.maquette-carte,.biblio-chap,
+.fiche-biblio,.sage,.corpus-carte,.schema-boite,.pole,.annee,
+.phare-etape,.agenda-couverture,.agenda-corps,.agenda-page-ouverte,
+.question-recherche:not(.hypothese),.partie-titre,.mq-partie,
+.texte-these,.plan-site,.encyclo-entree,.dico li,.frise li,
+.calendrier li,.journal li,.protocole li,.regimes li,.kingly-niveaux li,
+.verif-kingly li,.equivalences li,.accumulation li,.concordance li,
+.galerie figure,.strates li,.jeu-comment,.spectro-scene{color:#fff8ec}
+.cadre p,.chap p,.texte-these p,.texte-these li,.chap li,.cadre li,
+.sommaire-partie p,.sommaire-partie li,.maquette-carte p,.biblio-chap p,
+.fiche-biblio p,.sage p,.corpus-carte p,.schema-boite p,.phare-etape p,
+.agenda-page-ouverte p,.question-recherche:not(.hypothese) p,
+.partie-titre p,.plan-site li,.dico li,.frise li,.journal li,
+.protocole li,.strates li,figcaption,.petit,small{color:#fff8ec}
+h1,h2,h3,h4,h5,.cadre h2,.cadre h3,.cadre h4,.texte-these h3,
+.texte-these h4,.chap>button,.sommaire-partie h3,.biblio-chap h3,
+.fiche-biblio h4,.sage h3,.corpus-carte h4,.schema-boite h4,
+.partie-titre h3,.mq-partie,.agenda-page-ouverte h4,.plan-site h3,
+.question-recherche:not(.hypothese) b.qr{color:#fff8ec}
+a{color:#ffe0a3}
+.cadre a,.chap a,.texte-these a,.sommaire-partie a,.maquette-carte a,
+.biblio-chap a,.fiche-biblio a,.sage a,.corpus-carte a,.phare-etape,
+.parcours a,.plan-site a,.question-recherche:not(.hypothese) a,
+.agenda-page-ouverte a,.tuile,.tuile .t,.tuile .d{color:#ffe9b8}
+.tuile .t,.phare-etape .phare-etape-titre{color:#fff8ec}
+b,strong,.texte-these b,.cadre b,.chap b{color:inherit}
+.etiquette,.date-portail span,header .date-portail{color:#ffd98a}
+header .titre,header h1,nav.bas a{color:#fff8ec}
+nav.bas a.actif,nav.bas a[aria-current]{color:#ffd98a}
+.muted,.sous-titre,.jeu-sous-titre,.planche-sous{color:#d7e6f2}
+/* fonds clairs : noir franc, liens brun très foncé lisible */
+.renvoi,.plan-chap,.lien-exact,.transversalites,.versions-anterieures,
+.notes-a-venir,.plan-pollution,.question-recherche.hypothese,
+.encart-photo,.bulle,#saison-phrase,.sage .sagesse,.corpus-carte .objectif,
+.reponse,.eco-expl,.samsung-aide,.bloc-additif,.mq-sous,.spectro-verdict,
+.encadre-resiste,.actualite-article,.pensee-jour,.chiffre,
+.galerie figcaption,.billet-feuille,.jeu-etape,.jeu-bilan,
+.planche-vivante .cartouche,.carte-jeu.retournee,.guide-barre .phrase,
+.portail-lumina,.jeu-niveau,.planche-case span,.case-planche span,
+input,textarea,select{color:#000}
+.renvoi p,.renvoi li,.plan-chap p,.plan-chap li,.lien-exact p,
+.transversalites p,.transversalites li,.versions-anterieures p,
+.notes-a-venir p,.plan-pollution p,.question-recherche.hypothese p,
+.encart-photo p,.encart-photo li,.bulle,.sage .sagesse,
+.corpus-carte .objectif p,.reponse p,.eco-expl p,.samsung-aide p,
+.bloc-additif p,.mq-sous p,.mq-sous li,.spectro-verdict p,
+.encadre-resiste p,.actualite-article p,.pensee-jour p,.chiffre span,
+.galerie figcaption,.billet-feuille p,.billet-feuille li,.jeu-etape p,
+.jeu-bilan li,.planche-vivante .cartouche p,.portail-lumina p,
+.portail-lumina h1,.jeu-niveau small,.petit .renvoi{color:#000}
+.renvoi h2,.renvoi h3,.renvoi h4,.plan-chap h3,.transversalites h3,
+.versions-anterieures h3,.notes-a-venir h3,.plan-pollution h3,
+.encart-photo h3,.encart-photo h4,.samsung-aide h3,.bloc-additif h3,
+.mq-sous h3,.mq-sous h4,.mq-sous summary,.spectro-verdict h3,
+.encadre-resiste h3,.actualite-article h3,.pensee-jour h3,
+.billet-feuille h2,.billet-feuille h3,.jeu-bilan h3,
+.planche-vivante .cartouche h2,.planche-vivante .cartouche h3,
+.question-recherche.hypothese b.qr{color:#000}
+.renvoi a,.plan-chap a,.lien-exact a,.transversalites a,
+.versions-anterieures a,.notes-a-venir a,.plan-pollution a,
+.question-recherche.hypothese a,.encart-photo a,.samsung-aide a,
+.bloc-additif a,.mq-sous a,.spectro-verdict a,.encadre-resiste a,
+.actualite-article a,.pensee-jour a,.billet-feuille a,.mot-pollution{
+  color:#7a3410}
+.renvoi .etiquette,.plan-chap .etiquette,.transversalites .etiquette,
+.encart-photo .etiquette,.billet-feuille .etiquette{color:#6d4405}
+.btn-blanc,.lien-retour,.btn-derouler,header .btn-parler,
+header .lien-calendrier-haut,.saisons-btns button,
+.spectro-choix button[aria-pressed="true"],.filtres button[aria-pressed="true"],
+.phare-branches button[aria-pressed="true"],.agenda-bascule button[aria-pressed="true"],
+.agenda-nav button[aria-pressed="true"],.rubriques-radio button[aria-pressed="true"],
+.commandes-voix button[aria-pressed="true"],.exemples button[aria-pressed="true"],
+.lumina-toujours .nom{color:#000}
+.btn-terre,.btn-indigo,.btn-radio,.btn-installer-grand,.btn-biblio,
+.btn-phare,.renvoi a.btn-terre,.encadre-resiste .liens-resiste a,
+.billet-feuille .billet-liens a{color:#fff8ec!important}
+input,textarea,select{background:#fff8ec}
+::placeholder{color:#444;opacity:1}
+.langue-menu{background:#123a5c;color:#fff8ec}
+.langue-menu .langue-titre,.langue-menu button,.langue-option{color:#fff8ec}
+#lecteur-barre,.consultation,.fiche-source-dialogue{background:#123a5c;color:#fff8ec}
+#lecteur-barre p,#lecteur-barre h2,#lecteur-barre h3,
+.consultation p,.consultation h2,.consultation h3{color:#fff8ec}
+table{color:#fff8ec}
+th,td{color:#fff8ec}
+thead th{background:#1a4f78;color:#fff8ec}
+tbody tr:nth-child(even) td{background:rgba(255,248,236,.08)}
+
+/* contrastes, suite : phrase de Lumina sur bleu nuit en blanc,
+   pastilles et scène du jeu sur fond clair en noir */
+.guide-barre .phrase{color:#fff8ec}
+.guide-barre .phrase b{color:#ffd98a}
+.jeu-tour li{color:#000}
+.jeu-tour li.actuelle{color:#fff}
+.jeu-tour li.franchie{color:#0c6355}
+.jeu-message,.jeu-message p,.jeu-message .grand,.jeu-recit,
+.jeu-item .matiere,.jeu-obstacle small{color:#000}
+.jeu-message.fini .grand{color:#8f1d12}
+.jeu-etape-bandeau{color:#fff8ec}
+.jeu-etape-bandeau small{color:#ffd98a}
+.jeu-legende,.jeu-classement h3{color:#fff8ec}
+footer,footer p{color:#fff8ec}
+footer a{color:#ffe0a3}
+.bd figcaption,.bd-legende,.bd-num{color:#000}
+.mots-cles span{color:#000}
+
+/* boutons réduits au téléphone : légers, fins comme des cartes,
+   petites icônes devant, rien ne dépasse, taille d'un doigt au plus */
+@media(max-width:640px){
+  header .in .lien-calendrier-haut{font-size:10.5px!important;
+    padding:5px 8px!important;min-height:32px!important;line-height:1.2}
+  .btn,.lien-retour,.btn-blanc,.btn-terre,.btn-indigo{
+    font-size:10.5px!important;padding:6px 9px!important;
+    min-height:36px!important;line-height:1.25}
+  .ligne-btn{gap:6px!important;margin-top:10px!important}
+  .tuile{min-height:0!important;padding:10px 7px 9px!important}
+  .tuile .ico{width:30px!important;height:30px!important}
+  .tuile .t{font-size:13px!important;margin-top:5px!important}
+  .tuile .d{font-size:10.5px!important;line-height:1.35!important}
+  .tuiles{gap:8px!important;margin:10px 0!important}
+  .parcours a{padding:9px 10px!important;font-size:13px!important}
+  .parcours li{margin-bottom:8px!important}
+  .phare-etape{padding:9px 11px!important}
+  .sommaire-partie{padding:11px 12px!important}
+  .chap>button{font-size:16px!important;padding:12px 6px!important;
+    min-height:44px!important}
+  .maquette-carte summary{padding:10px 11px!important}
+  .mq-titre{font-size:14px!important}
+  .agenda-mois button,.mois-page{padding:7px 8px!important;
+    min-height:40px!important;font-size:11px!important}
+  .filtres button,.exemples button,.rubriques-radio button,
+  .commandes-voix button,.agenda-bascule button,.agenda-nav button,
+  .bd-controles button,.phare-branches button,.radio-controles button,
+  .spectro-choix button,.jeu-niveau,.quiz-choix button,.geste{
+    font-size:10.5px!important;padding:6px 9px!important;
+    min-height:36px!important}
+  .saisons-btns button{min-height:36px!important;padding:5px 6px!important}
+  .jeu-commandes .jeu-btn{min-width:52px!important;font-size:15px!important;
+    min-height:40px!important;padding:6px 10px!important}
+  .cadre{padding:13px 11px!important}
+  .renvoi,.plan-chap,.transversalites,.encart-photo,
+  .question-recherche.hypothese{padding:11px 12px!important}
+  nav.bas a{font-size:10px!important;min-height:48px!important}
 }
 </style>
 
@@ -5562,7 +5719,7 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
     <div class="cadre" id="cadre-sommaire">
       <span class="etiquette">Sommaire · Plan de la thèse</span>
       <h2>Trois parties, neuf chapitres</h2>
-      <p>L'<a href="#cadre-introduction" data-scroll="cadre-introduction" data-vue="vue-chapitres">introduction générale</a> suit le sommaire, la <a href="#cadre-conclusion" data-scroll="cadre-conclusion" data-vue="vue-chapitres">conclusion générale, les fils des fils</a>, après le chapitre 9, avant la bibliographie et les annexes. Dans la méthodologie de l'introduction, le <a href="#cadrage-outils" data-scroll="cadrage-outils" data-vue="vue-chapitres">chapitre des outils utilisés : sur le terrain, sur la toile, dans les musées, les témoignages</a> ; en annexes, les <a href="#cadre-renseignements-techniques" data-scroll="cadre-renseignements-techniques" data-vue="vue-annexes">renseignements techniques : images générées à l'aide de l'IA, téléphone Samsung Galaxy S24, outils et applications en ligne pour programmer</a> ; et le <a href="#cadre-journal-de-bord" data-scroll="cadre-journal-de-bord" data-vue="vue-annexes">journal de bord de la thèse, sa fiche, son illustration et son encart photo</a>.</p>
+      <p>L'<a href="#cadre-introduction" data-scroll="cadre-introduction" data-vue="vue-chapitres">introduction générale</a> suit le sommaire, la <a href="#cadre-conclusion" data-scroll="cadre-conclusion" data-vue="vue-chapitres">conclusion générale, les fils des fils</a>, après le chapitre 9, avant la bibliographie et les annexes. Dans l'introduction, après la problématique et les questions QR1 à QR4, les <a href="#cadrage-hypotheses" data-scroll="cadrage-hypotheses" data-vue="vue-chapitres">hypothèses de la thèse, H1 à H4</a> : les usages de la chaussette, l'IA comme aide et non comme verdict, la clarté sur le terrain, la filiation du codage du fil et de Jacquard jusqu'à l'IA. Dans la méthodologie de l'introduction, le <a href="#cadrage-outils" data-scroll="cadrage-outils" data-vue="vue-chapitres">chapitre des outils utilisés : sur le terrain, sur la toile, dans les musées, les témoignages</a> ; en annexes, les <a href="#cadre-renseignements-techniques" data-scroll="cadre-renseignements-techniques" data-vue="vue-annexes">renseignements techniques : images générées à l'aide de l'IA, téléphone Samsung Galaxy S24, outils et applications en ligne pour programmer</a> ; et le <a href="#cadre-journal-de-bord" data-scroll="cadre-journal-de-bord" data-vue="vue-annexes">journal de bord de la thèse, sa fiche, son illustration et son encart photo</a>.</p>
       <div class="repartition" aria-label="Répartition du manuscrit, en pages environ">
         <p class="repartition-titre">Répartition du manuscrit · pages environ</p>
         <div class="repartition-barre" aria-hidden="true">
@@ -5687,7 +5844,7 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
           <li><b>Ligne directrice :</b> le fil qui abrite plutôt que le fil qui désordonne.</li>
           <li><b>Triple polarité de l'objet :</b> la chaussette messagère, tisseuse de liens et révélatrice.</li>
           <li><b>Double tension conceptuelle :</b> « le fil du fils, les fils des fils » — de la filiation singulière à la pluralité des matières, des gestes et des tisserands.</li>
-          <li><b>Problématique centrale et questions de recherche (QR1 à QR4) :</b> comment documenter, renseigner et rendre lisibles les textiles mixtes pour l'industrie, les systèmes de tri assistés par l'IA et les usagers ? <a href="#cadrage-problematique" data-scroll="cadrage-problematique" data-vue="vue-chapitres">Lire la problématique et QR1 à QR4, plus bas dans cette introduction</a>.</li>
+          <li><b>Problématique centrale et questions de recherche (QR1 à QR4) :</b> comment documenter, renseigner et rendre lisibles les textiles mixtes pour l'industrie, les systèmes de tri assistés par l'IA et les usagers ? <a href="#cadrage-problematique" data-scroll="cadrage-problematique" data-vue="vue-chapitres">Lire la problématique et QR1 à QR4, plus bas dans cette introduction</a>, puis les <a href="#cadrage-hypotheses" data-scroll="cadrage-hypotheses" data-vue="vue-chapitres">hypothèses H1 à H4</a> qui en découlent.</li>
         </ul></div>
         <p>J'ouvre cette recherche par la chaussette et par son fil, autour d'une ligne directrice : le fil qui abrite plutôt que le fil qui désordonne. Ce petit objet ordinaire permet d'aborder des enjeux de communication, de langage, de matière et d'usage sans perdre l'ancrage dans les pratiques humaines. En Sciences de l'Information et de la Communication (71e section du CNU) dans la proposition pour l'école doctorale 139 (ED 139) à l'Université Paris Nanterre, l'information ne se réduit pas à un flux numérique désincarné : elle s'incarne dans des supports matériels, traverse des gestes techniques et des dispositifs de médiation, et produit du sens dans des contextes sociaux, culturels et industriels.</p>
         <h3>Du pied marcheur et messager aux réseaux planétaires et aux passages de la vie</h3>
@@ -5735,6 +5892,33 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
           <div class="question-recherche" id="cadrage-qr2"><p><b class="qr">QR2 — Histoire et archéologie du fil.</b> De quelle manière la généalogie des techniques de maillage (des vestiges de Mawangdui et de l'Égypte copte aux traditions régionales) préfigure-t-elle les structures modernes du traitement de l'information et du codage binaire ?</p><p>→ Se retrouve <a href="#chapitre-1" data-chap="0">au chapitre 1, aux origines de la maille et du fil</a> et <a href="#cadrage-axe2" data-scroll="cadrage-axe2" data-vue="vue-chapitres">à l'axe 2 de l'état de l'art</a>, dans son chapitre.</p></div>
           <div class="question-recherche" id="cadrage-qr3"><p><b class="qr">QR3 — Écologie politique et brouillage du message.</b> Comment l'industrialisation massive (district de Datang) et la complexification matérielle des mélanges de fibres (coton, polyester, élasthanne, nylon) créent-elles du « bruit » ou un « brouillage » dans le message de la matière, rendant l'objet illisible pour les filières de recyclage et les métrologies environnementales ?</p><p>→ Se retrouve <a href="#chapitre-5" data-chap="4">au chapitre 5, typologie des fibres et brouillage du tri</a>, dans <a href="#cadre-pollution" data-scroll="cadre-pollution" data-vue="vue-annexes">l'annexe pollution textile</a>, dans <a href="#cadre-recyclage-perturbateurs" data-scroll="cadre-recyclage-perturbateurs" data-vue="vue-annexes">l'annexe perturbateurs du recyclage — bonneterie</a>, où l'illisible se lit famille par famille, et <a href="#cadrage-axe3" data-scroll="cadrage-axe3" data-vue="vue-chapitres">à l'axe 3 de l'état de l'art</a>, dans son chapitre.</p></div>
           <div class="question-recherche" id="cadrage-qr4"><p><b class="qr">QR4 — STIC, IA et Phare-Chaussette.</b> Quelles sont les incertitudes et les limites des modèles de vision par ordinateur (<i>Computer Vision</i>) et de spectroscopie NIR dans l'identification automatique des chaussettes ? Comment le concept de « Phare-Chaussette » peut-il fonctionner comme un dispositif signalétique et médiationnel capable de restituer l'information perdue et de réharmoniser la relation entre données numériques et matérialité ?</p><p>→ Se retrouve <a href="#chapitre-7" data-chap="6">au chapitre 7, lisibilité des textiles déformables</a> et <a href="#chapitre-9" data-chap="8">au chapitre 9, dispositifs de médiation</a> et <a href="#cadrage-axe4" data-scroll="cadrage-axe4" data-vue="vue-chapitres">à l'axe 4 de l'état de l'art</a>, dans son chapitre.</p></div>
+
+
+          <h3 id="cadrage-hypotheses">Hypothèses de la thèse (H1 à H4)</h3>
+          <p>Vous trouverez ici les quatre hypothèses de la thèse, déposées dans le cadrage, après la problématique et les questions de recherche. Elles se lisent dans l'ordre H1, H2, H3, H4, et chacune renvoie aux chapitres où vous la retrouverez à l'œuvre.</p>
+          <p><b>Problématique :</b> Comment passer de l'histoire du fil ou du film jusqu'à la chaussette et au tri, en s'appuyant sur l'IA et la sensibilisation sur le terrain, pour que les gens comprennent quoi faire et trient mieux au service de la protection de la Terre ?</p>
+          <figure class="hypotheses-illu">
+            <img src="dup-image-3" alt="Main tenant un fil noir devant les fils de chaîne blancs d'un métier à tisser vertical, tapis noué rouge et orange en cours en dessous : le fil, le geste et le codage du motif">
+            <figcaption><b>Le fil avant le tri.</b> Une main tient le fil devant le métier : le motif se code fil après fil, comme il se lira plus tard, maille après maille, au moment de trier. C'est le point de départ des quatre hypothèses.</figcaption>
+          </figure>
+          <div class="question-recherche hypothese" id="cadrage-h1"><p><b class="qr">H1 — Les usages de la chaussette.</b> Une chaussette ne sert pas qu'à une seule chose (usage courant, sport, grand froid, santé, conservation), et le tri marche mieux si les catégories parlent aux gens au lieu d'être réservées aux spécialistes.</p><p>→ Vous retrouverez H1 <a href="#chapitre-3" data-chap="2">au chapitre 3, sémiotique de la chaussette messagère</a>, pour les usages et les signes ; <a href="#chapitre-5" data-chap="4">au chapitre 5, typologie des fibres et brouillage du tri</a>, pour les catégories de tri ; et <a href="#cadrage-axe1" data-scroll="cadrage-axe1" data-vue="vue-chapitres">à l'axe 1 de l'état de l'art</a>, dans cette introduction.</p></div>
+          <div class="question-recherche hypothese" id="cadrage-h2"><p><b class="qr">H2 — L'IA comme aide, pas comme verdict.</b> L'IA et l'imagerie peuvent repérer des indices pour orienter le tri, mais elles ne sont fiables que si l'on explique leurs limites, leurs marges d'erreur et la façon dont les décisions sont vérifiées.</p><p>→ Vous retrouverez H2 <a href="#vue-spectrometre" data-aller="vue-spectrometre">au spectromètre, qui passe sur toute la chaussette</a> ; <a href="#cadre-spectrometre-limites" data-scroll="cadre-spectrometre-limites" data-vue="vue-spectrometre">dans « Ce que le faisceau voit, et ce qu'il ne voit pas »</a>, pour les limites ; <a href="#chapitre-7" data-chap="6">au chapitre 7, lisibilité des textiles déformables et limites techniques</a> ; et <a href="#cadrage-axe4" data-scroll="cadrage-axe4" data-vue="vue-chapitres">à l'axe 4 de l'état de l'art</a>, dans cette introduction.</p></div>
+          <div class="question-recherche hypothese" id="cadrage-h3"><p><b class="qr">H3 — La clarté sur le terrain.</b> Les gens trient plus durablement quand les consignes sont simples, visibles et reliées à l'histoire du fil ou du film, sans les noyer sous des règles compliquées.</p><p>→ Vous retrouverez H3 <a href="#cadrage-outils" data-scroll="cadrage-outils" data-vue="vue-chapitres">dans les outils utilisés, sur le terrain</a>, dans la méthodologie de cette introduction ; <a href="#cadre-lumina-jeu" data-scroll="cadre-lumina-jeu" data-vue="vue-jeu">dans le jeu Le Fil du doute</a>, la sensibilisation en jouant ; <a href="#chapitre-8" data-chap="7">au chapitre 8, renseignement des fils et appropriation</a> ; et <a href="#chapitre-9" data-chap="8">au chapitre 9, dispositifs de médiation et perspectives</a>.</p></div>
+          <div class="question-recherche hypothese" id="cadrage-h4"><p><b class="qr">H4 — Filiation du codage (fil, Jacquard et IA).</b> Le tissage portait déjà une logique de codage et de mémoire (notamment avec les cartes perforées de Jacquard) ; l'IA prolonge cette histoire et aide mieux le tri quand on montre cette continuité plutôt qu'une rupture.</p><p>→ Vous retrouverez H4 <a href="#partie1-fil-code" data-scroll="partie1-fil-code" data-vue="vue-chapitres">dans « Du fil tisseur à l'information codée »</a>, le métier Jacquard et ses cartes perforées ; <a href="#chapitre-1" data-chap="0">au chapitre 1, aux origines de la maille et du fil</a> ; <a href="#chapitre-2" data-chap="1">au chapitre 2, codes, normes et circulations symboliques</a> ; et <a href="#cadrage-axe2" data-scroll="cadrage-axe2" data-vue="vue-chapitres">à l'axe 2 de l'état de l'art</a>, dans cette introduction.</p></div>
+          <h4>Le lien entre les hypothèses</h4>
+          <p>H1 pose la matière et ses usages concrets ; H4 ancre cette matière dans l'histoire longue du codage ; H2 encadre l'usage actuel de l'IA et de ses limites ; H3 assure le passage vers l'action collective et la protection de la Terre.</p>
+          <div class="encart-photo" id="encart-photo-hypotheses">
+            <h4>Encart photo — la vraie photo à montrer ici</h4>
+            <p>En attendant la vraie photo, voici ce qu'il faudrait y montrer, pour que vous voyiez les quatre hypothèses d'un seul coup d'œil :</p>
+            <ul>
+              <li><b>Le lieu :</b> un lieu de tri ou un atelier, en lumière du jour, où l'on voit à la fois les mains, les chaussettes et les consignes affichées.</li>
+              <li><b>Les objets :</b> des chaussettes d'usages différents — usage courant, sport, grand froid, santé — posées à côté de leurs catégories de tri, écrites en mots simples.</li>
+              <li><b>Le geste :</b> une main qui tient une chaussette devant le faisceau du spectromètre, ou qui la dépose dans le bon bac, sans hésiter.</li>
+              <li><b>Le fil du codage :</b> si possible, un détail de cartes perforées Jacquard ou de fils de chaîne, pour montrer la continuité du codage, du tissage à l'IA.</li>
+            </ul>
+            <p>Quand vous aurez cette photo, elle prendra la place de cet encart, avec sa légende écrite en dessous.</p>
+          </div>
+          <div class="renvoi"><p>🎓 <b>Vous pouvez suivre le fil dans les deux sens :</b> <a href="#cadrage-problematique" data-scroll="cadrage-problematique" data-vue="vue-chapitres">remonter à la problématique centrale et aux questions QR1 à QR4</a> · <a href="#cadrage-etat-art" data-scroll="cadrage-etat-art" data-vue="vue-chapitres">continuer vers l'état de l'art en quatre axes</a> · <a href="#cadrage-methodologie" data-scroll="cadrage-methodologie" data-vue="vue-chapitres">voir comment la méthodologie éprouve ces hypothèses</a> · <a href="#cadre-sommaire" data-scroll="cadre-sommaire" data-vue="vue-chapitres">relire le sommaire, trois parties et neuf chapitres</a></p></div>
 
           <h3 id="cadrage-etat-art">État de l'art structuré</h3>
           <p>Les quatre axes de l'état de l'art, dans l'ordre : <a href="#cadrage-axe2" data-scroll="cadrage-axe2" data-vue="vue-chapitres">axe 2, histoire du fil (chapitre 1)</a> · <a href="#cadrage-axe1" data-scroll="cadrage-axe1" data-vue="vue-chapitres">axe 1, sémiotique (chapitre 3)</a> · <a href="#cadrage-axe3" data-scroll="cadrage-axe3" data-vue="vue-chapitres">axe 3, écologie et brouillage (chapitre 5)</a> · <a href="#cadrage-axe4" data-scroll="cadrage-axe4" data-vue="vue-chapitres">axe 4, STIC et IA (chapitres 7 et 9)</a>.</p>
@@ -5846,6 +6030,7 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
             <li><b>Risque de technicisme :</b> réduire la recherche à une solution d'ingénierie logicielle. <i>Garde-fou :</i> maintien permanent de l'ancrage en CNU 71 par le questionnement constant des médiations sociotechniques et du sens.</li>
           </ul>
 
+          <div class="renvoi"><p>🎓 <b>Cette méthodologie éprouve les <a href="#cadrage-hypotheses" data-scroll="cadrage-hypotheses" data-vue="vue-chapitres">hypothèses H1 à H4</a></b> : les usages et les catégories de tri pour H1, les limites de l'IA et du spectromètre pour H2, la clarté des consignes sur le terrain pour H3, la continuité du codage, du fil et de Jacquard jusqu'à l'IA, pour H4. Vous pouvez y revenir à tout moment depuis ici.</p></div>
           <h4 id="cadrage-outils">Les outils utilisés : sur le terrain, sur la toile, dans les musées, les témoignages</h4>
           <p>Aucun développement scientifique ne peut être lu sans savoir avec quels outils il a été produit. Ce chapitre des outils dit donc, simplement, comment cette recherche se fait : sur le terrain, sur la toile, dans les musées et par les témoignages. C'est l'archéologie et la géologie de ma méthode : comme des couches de terre, chaque outil dépose une strate, et l'ensemble abrite l'histoire. Une étude in situ, sur place, au plus près des objets et des gestes, qui offre un incroyable voyage dans le temps.</p>
           <ul class="parties">
@@ -5979,8 +6164,8 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
           </tbody>
         </table>
         <h3>Sources retrouvées — et ce qui reste à vérifier</h3>
-        <p><b>Ce que les sources confirment.</b> Le Centre de documentation du travail forcé nazi (NS-Zwangsarbeit, Berlin) consacre une page à la chaussette : fabriquer des chaussettes, coudre des sous-vêtements, ressemeler des chaussures faisaient le quotidien de milliers de travailleurs forcés ; le vêtement servait aussi à stigmatiser, et le travail forcé était massif dans l'industrie textile allemande. <a class="lien-consultation" href="#fiche-source-ns-zwangsarbeit" data-consultation="ns-zwangsarbeit" aria-haspopup="dialog">La page « Sock » du NS-Zwangsarbeit</a>.</p>
-        <p>Pour Ravensbrück, l'article de Victoria Martinez et Britta Geschwind, « Unraveling “Sabotage Socks” » (EHRI Document Blog, 27 janvier 2025), étudie une paire de chaussettes tricotées conservée au musée Kulturen de Lund, dans l'exposition <i>Att överleva – Röster från Ravensbrück</i> (« Survivre – Voix de Ravensbrück »). Le tiroir « Sabotage » y cite le témoignage de Zofia D., ancienne prisonnière politique : la production partant surtout pour l'armée allemande, les détenues tentaient de la saboter en tricotant des chaussettes qui se défaisaient vite. Les autrices nuancent toutefois : la matière soyeuse de cette paire précise, reçue comme un cadeau, invite à ne pas en faire une preuve simple du sabotage. <a class="lien-consultation" href="#fiche-source-ehri-sabotage" data-consultation="ehri-sabotage" aria-haspopup="dialog">L'article EHRI sur les « chaussettes de sabotage »</a>.</p>
+        <p><b>Ce que les sources confirment.</b> Le Centre de documentation du travail forcé nazi (NS-Zwangsarbeit, Berlin) consacre une page à la chaussette : fabriquer des chaussettes, coudre des sous-vêtements, ressemeler des chaussures faisaient le quotidien de milliers de travailleurs forcés ; le vêtement servait aussi à stigmatiser, et le travail forcé était massif dans l'industrie textile allemande. <a class="lien-consultation" href="#consultation-source" data-consultation="ns-zwangsarbeit" aria-haspopup="dialog">La page « Sock » du NS-Zwangsarbeit</a>.</p>
+        <p>Pour Ravensbrück, l'article de Victoria Martinez et Britta Geschwind, « Unraveling “Sabotage Socks” » (EHRI Document Blog, 27 janvier 2025), étudie une paire de chaussettes tricotées conservée au musée Kulturen de Lund, dans l'exposition <i>Att överleva – Röster från Ravensbrück</i> (« Survivre – Voix de Ravensbrück »). Le tiroir « Sabotage » y cite le témoignage de Zofia D., ancienne prisonnière politique : la production partant surtout pour l'armée allemande, les détenues tentaient de la saboter en tricotant des chaussettes qui se défaisaient vite. Les autrices nuancent toutefois : la matière soyeuse de cette paire précise, reçue comme un cadeau, invite à ne pas en faire une preuve simple du sabotage. <a class="lien-consultation" href="#consultation-source" data-consultation="ehri-sabotage" aria-haspopup="dialog">L'article EHRI sur les « chaussettes de sabotage »</a>.</p>
         <p><b>À vérifier avant soutenance :</b> le troc précis (pain, margarine, soupe, faveurs, outils), le rôle du « Kanada » d'Auschwitz-Birkenau dans cette circulation, et l'usage des <i>Fusslappen</i> restent à appuyer sur des témoignages et des travaux d'historiens cités nommément. Ce texte est donc versé au chapitre comme élément de travail, sources à l'appui, et non comme un fait clos.</p>
         <div class="renvoi"><p>📚 <b>Dans la bibliographie, rayon Histoire :</b> <a href="#fiche-martinez-geschwind" data-scroll="fiche-martinez-geschwind" data-vue="vue-annexes">fiche Martinez &amp; Geschwind, Ravensbrück</a> · <a href="#fiche-ns-zwangsarbeit" data-scroll="fiche-ns-zwangsarbeit" data-vue="vue-annexes">fiche NS-Zwangsarbeit, la chaussette</a></p><p>🎓 <a href="#chapitre-2" data-chap="1">← Chapitre 2, codes, normes et circulations symboliques</a> · <a href="#chapitre-3" data-chap="2">Chapitre suivant : sémiotique de la chaussette messagère →</a></p></div>
       </div>
@@ -5993,7 +6178,7 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
         <div class="plan-chap"><b>Dans le plan :</b> analyse des signes (couleurs, matières, formes), statut de l'objet trivial et du vêtement comme média.</div>
         <div class="renvoi"><p>→ État de l'art, dans l'introduction générale : <a href="#cadrage-axe1" data-scroll="cadrage-axe1" data-vue="vue-chapitres">axe 1 — Sémiotique de l'objet quotidien</a>.</p></div>
         
-        <div class="renvoi"><p>🎓 <b>Ce chapitre répond à QR1 — Sémiotique et médiation</b>, dans l'introduction générale : <a href="#cadrage-qr1" data-scroll="cadrage-qr1" data-vue="vue-chapitres">lire QR1</a> · <a href="#biblio-usages" data-scroll="biblio-usages" data-vue="vue-annexes">bibliographie : usages, médiations, langage et médias</a> — <a href="#fiche-barthes" data-scroll="fiche-barthes" data-vue="vue-annexes">Barthes</a>, <a href="#fiche-jeanneret" data-scroll="fiche-jeanneret" data-vue="vue-annexes">Jeanneret et la trivialité</a>, <a href="#fiche-saussure" data-scroll="fiche-saussure" data-vue="vue-annexes">Saussure, le fil du fils</a>, <a href="#fiche-mcluhan" data-scroll="fiche-mcluhan" data-vue="vue-annexes">McLuhan</a></p><p>↩ <a href="#chapitre-2" data-chap="1">← Chapitre 2, codes et circulations</a> · <a href="#partie-2" data-scroll="partie-2" data-vue="vue-chapitres">Partie II : géographie industrielle →</a></p></div>
+        <div class="renvoi"><p>🎓 <b>Ce chapitre répond à QR1 — Sémiotique et médiation</b>, dans l'introduction générale : <a href="#cadrage-qr1" data-scroll="cadrage-qr1" data-vue="vue-chapitres">lire QR1</a> · <a href="#cadrage-h1" data-scroll="cadrage-h1" data-vue="vue-chapitres">lire H1, les usages de la chaussette</a> · <a href="#biblio-usages" data-scroll="biblio-usages" data-vue="vue-annexes">bibliographie : usages, médiations, langage et médias</a> — <a href="#fiche-barthes" data-scroll="fiche-barthes" data-vue="vue-annexes">Barthes</a>, <a href="#fiche-jeanneret" data-scroll="fiche-jeanneret" data-vue="vue-annexes">Jeanneret et la trivialité</a>, <a href="#fiche-saussure" data-scroll="fiche-saussure" data-vue="vue-annexes">Saussure, le fil du fils</a>, <a href="#fiche-mcluhan" data-scroll="fiche-mcluhan" data-vue="vue-annexes">McLuhan</a></p><p>↩ <a href="#chapitre-2" data-chap="1">← Chapitre 2, codes et circulations</a> · <a href="#partie-2" data-scroll="partie-2" data-vue="vue-chapitres">Partie II : géographie industrielle →</a></p></div>
 
       </div>
     </div>
@@ -6029,7 +6214,7 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
           <li><b>2. Le tournant du métier Jacquard (cartes perforées).</b> Avec les cartes perforées, le motif quitte la seule mémoire du geste : il devient un codage discret, presque binaire — présence ou absence de trou — qui commande le croisement des fils. La mémoire technique s'externalise : le programme se sépare de la main.</li>
           <li><b>3. Du textile au calcul et à l'IA.</b> De cette externalisation descend une filiation directe : mécanographie, sciences et technologies de l'information et de la communication (STIC), puis algorithmes contemporains de reconnaissance et de tri textile. Les machines qui, en partie III, peinent à relire la chaussette héritent ainsi du métier qui, le premier, a su l'écrire.</li>
         </ul>
-        <div class="renvoi"><p>🎓 <a href="#fiche-leroi-gourhan" data-scroll="fiche-leroi-gourhan" data-vue="vue-annexes">Fiche Leroi-Gourhan, gestes et mémoire technique</a> · <a href="#chapitre-1" data-chap="0">Chapitre 1, origines de la maille</a> · <a href="#chapitre-7" data-chap="6">Chapitre 7, quand les machines relisent le textile</a> · <a href="#cadre-table-illustrations" data-scroll="cadre-table-illustrations" data-vue="vue-annexes">Sources iconographiques : CNAM, Science Museum Group</a></p></div>
+        <div class="renvoi"><p>🎓 <a href="#cadrage-h4" data-scroll="cadrage-h4" data-vue="vue-chapitres">Lire H4, la filiation du codage, fil, Jacquard et IA</a> · <a href="#fiche-leroi-gourhan" data-scroll="fiche-leroi-gourhan" data-vue="vue-annexes">Fiche Leroi-Gourhan, gestes et mémoire technique</a> · <a href="#chapitre-1" data-chap="0">Chapitre 1, origines de la maille</a> · <a href="#chapitre-7" data-chap="6">Chapitre 7, quand les machines relisent le textile</a> · <a href="#cadre-table-illustrations" data-scroll="cadre-table-illustrations" data-vue="vue-annexes">Sources iconographiques : CNAM, Science Museum Group</a></p></div>
       </div>
     </div>
 
@@ -6057,7 +6242,7 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
         <div class="ligne-btn"><a class="btn btn-terre" href="#cadre-pollution" data-scroll="cadre-pollution" data-vue="vue-annexes">♻️ Annexe : pollution textile, 70 tonnes par jour au Ghana</a><a class="btn btn-terre" href="#cadre-recyclage-perturbateurs" data-scroll="cadre-recyclage-perturbateurs" data-vue="vue-annexes">♻️ Annexe : perturbateurs du recyclage — bonneterie</a><a class="btn btn-blanc" href="#vue-images" data-aller="vue-images" data-filtre-theme="environnement">🖼️ Images matières et environnement</a><a class="btn btn-terre" href="#cadre-nouvelles-fibres" data-scroll="cadre-nouvelles-fibres" data-vue="vue-chapitres">🧵 Découvertes actuelles : nouvelles fibres</a></div>
         <div class="refs"><span class="refs-titre">🖼️ Le tableau de ce paragraphe, dans la banque d'images</span><div class="refs-ligne"><button class="ref-img" type="button" data-fig="35" aria-label="Figure 35 : Perturbateurs du recyclage — bonneterie, le tableau"><span class="fig-num">Fig. 35</span>Perturbateurs du recyclage — bonneterie</button></div></div>
         
-        <div class="renvoi"><p>🎓 <b>Ce chapitre répond à QR3 — Écologie politique et brouillage du message</b>, dans l'introduction générale : <a href="#cadrage-qr3" data-scroll="cadrage-qr3" data-vue="vue-chapitres">lire QR3</a> · <a href="#biblio-techniques" data-scroll="biblio-techniques" data-vue="vue-annexes">bibliographie : techniques, objets, déchets et environnements</a> · <a href="#cadre-pollution" data-scroll="cadre-pollution" data-vue="vue-annexes">annexe pollution textile</a> · <a href="#cadre-recyclage-perturbateurs" data-scroll="cadre-recyclage-perturbateurs" data-vue="vue-annexes">annexe perturbateurs du recyclage — bonneterie</a></p><p>↩ <a href="#chapitre-4" data-chap="3">← Chapitre 4, production</a> · <a href="#chapitre-6" data-chap="5">Chapitre suivant : alchimie du fil →</a></p></div>
+        <div class="renvoi"><p>🎓 <b>Ce chapitre répond à QR3 — Écologie politique et brouillage du message</b>, dans l'introduction générale : <a href="#cadrage-qr3" data-scroll="cadrage-qr3" data-vue="vue-chapitres">lire QR3</a> · <a href="#cadrage-h1" data-scroll="cadrage-h1" data-vue="vue-chapitres">lire H1, les catégories de tri qui parlent aux gens</a> · <a href="#biblio-techniques" data-scroll="biblio-techniques" data-vue="vue-annexes">bibliographie : techniques, objets, déchets et environnements</a> · <a href="#cadre-pollution" data-scroll="cadre-pollution" data-vue="vue-annexes">annexe pollution textile</a> · <a href="#cadre-recyclage-perturbateurs" data-scroll="cadre-recyclage-perturbateurs" data-vue="vue-annexes">annexe perturbateurs du recyclage — bonneterie</a></p><p>↩ <a href="#chapitre-4" data-chap="3">← Chapitre 4, production</a> · <a href="#chapitre-6" data-chap="5">Chapitre suivant : alchimie du fil →</a></p></div>
 <div class="refs"><span class="refs-titre">🖼️ Pesticides et produits chimiques</span><div class="refs-ligne"><button class="ref-img" type="button" data-fig="17" aria-label="Figure 17 : Carte des pesticides en France"><span class="fig-num">Fig. 17</span>Carte des pesticides en France</button><button class="ref-img" type="button" data-fig="18" aria-label="Figure 18 : Produits chimiques, nos enfants en danger"><span class="fig-num">Fig. 18</span>Produits chimiques, nos enfants en danger</button><button class="ref-img" type="button" data-fig="19" aria-label="Figure 19 : 12 328 000 € à l'écran"><span class="fig-num">Fig. 19</span>12 328 000 € à l'écran</button></div></div>
 <div class="refs"><span class="refs-titre">🖼️ Atlas : eau, minéraux, souveraineté, métaux critiques</span><div class="refs-ligne"><button class="ref-img" type="button" data-fig="20" aria-label="Figure 20 : Atlas de l'eau et des minéraux"><span class="fig-num">Fig. 20</span>Atlas de l'eau et des minéraux</button><button class="ref-img" type="button" data-fig="21" aria-label="Figure 21 : Souveraineté numérique, avec prévisions"><span class="fig-num">Fig. 21</span>Souveraineté numérique, avec prévisions</button><button class="ref-img" type="button" data-fig="22" aria-label="Figure 22 : Souveraineté numérique, la carte"><span class="fig-num">Fig. 22</span>Souveraineté numérique, la carte</button><button class="ref-img" type="button" data-fig="23" aria-label="Figure 23 : Légende de protection, grossie"><span class="fig-num">Fig. 23</span>Légende de protection, grossie</button><button class="ref-img" type="button" data-fig="24" aria-label="Figure 24 : Métaux critiques, le guide"><span class="fig-num">Fig. 24</span>Métaux critiques, le guide</button><button class="ref-img" type="button" data-fig="25" aria-label="Figure 25 : Métaux critiques, la carte"><span class="fig-num">Fig. 25</span>Métaux critiques, la carte</button><button class="ref-img" type="button" data-fig="26" aria-label="Figure 26 : Métaux critiques, la légende"><span class="fig-num">Fig. 26</span>Métaux critiques, la légende</button></div></div>
       </div>
@@ -6107,7 +6292,7 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
         <div class="ligne-btn"><a href="#vue-spectrometre" class="btn btn-terre lien-spectrometre" data-aller="vue-spectrometre">🔬 Essayer le spectromètre : le faisceau passe sur toute la chaussette</a></div>
         <div class="renvoi"><p>→ État de l'art, dans l'introduction générale : <a href="#cadrage-axe4" data-scroll="cadrage-axe4" data-vue="vue-chapitres">axe 4 — STIC, IA et reconnaissance automatisée</a>.</p></div>
         
-        <div class="renvoi"><p>🎓 <b>Ce chapitre répond à QR4 — STIC, IA et Phare-Chaussette</b> (les limites), dans l'introduction générale : <a href="#cadrage-qr4" data-scroll="cadrage-qr4" data-vue="vue-chapitres">lire QR4</a> · <a href="#chapitre-5" data-chap="4">chapitre 5, le brouillage des fibres</a> · <a href="#cadre-dictionnaire" data-scroll="cadre-dictionnaire" data-vue="vue-annexes">NIR et Deep Learning au dictionnaire</a></p><p>↩ <a href="#partie-2" data-scroll="partie-2" data-vue="vue-chapitres">← Partie II</a> · <a href="#chapitre-8" data-chap="7">Chapitre suivant : renseignement des fils →</a></p></div>
+        <div class="renvoi"><p>🎓 <b>Ce chapitre répond à QR4 — STIC, IA et Phare-Chaussette</b> (les limites), dans l'introduction générale : <a href="#cadrage-qr4" data-scroll="cadrage-qr4" data-vue="vue-chapitres">lire QR4</a> · <a href="#cadrage-h2" data-scroll="cadrage-h2" data-vue="vue-chapitres">lire H2, l'IA comme aide, pas comme verdict</a> · <a href="#chapitre-5" data-chap="4">chapitre 5, le brouillage des fibres</a> · <a href="#cadre-dictionnaire" data-scroll="cadre-dictionnaire" data-vue="vue-annexes">NIR et Deep Learning au dictionnaire</a></p><p>↩ <a href="#partie-2" data-scroll="partie-2" data-vue="vue-chapitres">← Partie II</a> · <a href="#chapitre-8" data-chap="7">Chapitre suivant : renseignement des fils →</a></p></div>
 
       </div>
     </div>
@@ -6158,7 +6343,7 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
             <a href="#cadre-billet-28-mars" data-scroll="cadre-billet-28-mars" data-vue="vue-accueil">🧦 28 mars : journée mondiale du tri et de la récupération des chaussettes, proposée par la thèse</a>
           </p>
         </aside>
-        <p><b>Sources sur Chloé Bensahel :</b> <a class="lien-consultation" href="#fiche-source-palais-tokyo-entretien" data-consultation="palais-tokyo-entretien" aria-haspopup="dialog">Entretien avec Chloé Bensahel, Palais de Tokyo (mars 2024)</a> · <a class="lien-consultation" href="#fiche-source-palais-tokyo-weaving" data-consultation="palais-tokyo-weaving" aria-haspopup="dialog">Palais de Tokyo, <i>Weaving Hybridity</i>, 25 avril – 30 juin 2024 (en anglais)</a> · <a class="lien-consultation" href="#fiche-source-mobilier-national" data-consultation="mobilier-national" aria-haspopup="dialog">Mobilier national, exposition <i>Prière de toucher le Fil</i> (2019)</a></p>
+        <p><b>Sources sur Chloé Bensahel :</b> <a class="lien-consultation" href="#consultation-source" data-consultation="palais-tokyo-entretien" aria-haspopup="dialog">Entretien avec Chloé Bensahel, Palais de Tokyo (mars 2024)</a> · <a class="lien-consultation" href="#consultation-source" data-consultation="palais-tokyo-weaving" aria-haspopup="dialog">Palais de Tokyo, <i>Weaving Hybridity</i>, 25 avril – 30 juin 2024 (en anglais)</a> · <a class="lien-consultation" href="#consultation-source" data-consultation="mobilier-national" aria-haspopup="dialog">Mobilier national, exposition <i>Prière de toucher le Fil</i> (2019)</a></p>
 
         <h3>2. Textiles intelligents, entre création et industrie — Troyes</h3>
         <h4><i>Textiles intelligents ! Entre création et industrie</i>, musée Saint-Loup, Troyes</h4>
@@ -6186,7 +6371,7 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
         <p><b>Pourquoi la fibre textile est plus dure que le blindage.</b> Sur un véhicule, la peau active dispose d'une coque rigide, d'une alimentation et d'un refroidissement embarqués. Sur un vêtement, tout se complique : <b>énergie et câblage</b> — alimenter, piloter et refroidir des milliers de micro-éléments sur un textile mobile reste un verrou majeur ; <b>contrainte mécanique</b> — pliage, abrasion, boue, lavages et chocs dégradent vite l'électronique embarquée ; <b>autonomie et discrétion électromagnétique</b> — toute émission ou dissipation thermique mal maîtrisée peut trahir la cible face à d'autres capteurs. S'y ajoute, pour notre recherche, le verrou de la fin de vie : une fibre qui mélange textile, conducteur, électronique et régulation thermique est un hybride de plus à trier, exactement la question critique posée au <a href="#chapitre-5" data-chap="4">chapitre 5</a>. Les sources le confirment sobrement : un démonstrateur de peau active de 3 m² a été évalué, une fibre fonctionnelle de quelques centimètres a été obtenue en laboratoire, et la déclinaison textile pour le fantassin est présentée comme un horizon, non comme un équipement en service.</p>
         <p><b>Ce qui existe déjà en attendant.</b> Le <b>camouflage multispectral passif</b> : filets, housses et écrans conçus pour casser les silhouettes et limiter la détection thermique sur les postes fixes, les matériels et les véhicules — c'est la voie retenue à court terme, pendant que la peau active mûrit. Les <b>textiles techniques spécialisés</b> : fibres ignifuges, balistiques ou haute ténacité — aramides, mélanges techniques, nylons — qui privilégient la survie et la durabilité avant l'adaptabilité optique. Et les <b>kits modulaires</b> : surblindages, bâches ou revêtements interchangeables, plus réalistes à court terme qu'une « cape d'invisibilité » tissée. Pour la thèse, ces trois voies dessinent une échelle de lisibilité : le passif qui casse la forme, le technique qui protège le corps, l'actif qui réécrit la signature en temps réel.</p>
         <p><b>Questions à garder ouvertes.</b> Si le fil peut émettre, réfléchir, absorber et masquer, alors « renseigner les fils » ne suffit plus : il faut aussi penser la <b>lisibilité sélective</b> — lisible pour le tri, discret pour le capteur hostile, sobre pour la personne qui porte. Qui décide du spectre dans lequel une chaussette parle ? Que devient, en fin de vie, un textile dont la signature a été pensée pour ne pas être lue ? Et comment documenter, dans le corpus, des fibres dont la fonction même est de ne pas laisser de trace lisible ? Ces questions prolongent le chapitre 8 vers le <a href="#chapitre-9" data-chap="8">chapitre 9</a> et ses dispositifs de médiation : le Phare-Chaussette éclaire, la fibre caméléon voile — entre les deux, toute une politique du signal.</p>
-        <p><b>Sources sur Caméléon–Salamandre :</b> <a class="lien-consultation" href="#fiche-source-defense-cameleon" data-consultation="defense-cameleon" aria-haspopup="dialog">Ministère des Armées, fiche « Caméléon – Salamandre »</a> · <a class="lien-consultation" href="#fiche-source-dga-eurosatory" data-consultation="dga-eurosatory" aria-haspopup="dialog">DGA, dossier d'information Eurosatory 2022 : Salamandre, peau active de pixels hexagonaux (PDF)</a> · <a class="lien-consultation" href="#fiche-source-imt-cameleon" data-consultation="imt-cameleon" aria-haspopup="dialog">IMT Atlantique, « Camouflage adaptatif des véhicules militaires : l'effet Caméléon » (2018, mis à jour 2021)</a> · <a class="lien-consultation" href="#fiche-source-fob-cameleon" data-consultation="fob-cameleon" aria-haspopup="dialog">Forces Operations Blog, « Le cap du démonstrateur franchi, le camouflage intelligent CAMELEON vise l'aéronautique et le textile » (7 décembre 2021)</a> · <a class="lien-consultation" href="#fiche-source-opex360-loki" data-consultation="opex360-loki" aria-haspopup="dialog">Opex360 / Zone Militaire, camouflage LOKI et état de Caméléon–Salamandre (1<sup>er</sup> août 2026)</a></p>
+        <p><b>Sources sur Caméléon–Salamandre :</b> <a class="lien-consultation" href="#consultation-source" data-consultation="defense-cameleon" aria-haspopup="dialog">Ministère des Armées, fiche « Caméléon – Salamandre »</a> · <a class="lien-consultation" href="#consultation-source" data-consultation="dga-eurosatory" aria-haspopup="dialog">DGA, dossier d'information Eurosatory 2022 : Salamandre, peau active de pixels hexagonaux (PDF)</a> · <a class="lien-consultation" href="#consultation-source" data-consultation="imt-cameleon" aria-haspopup="dialog">IMT Atlantique, « Camouflage adaptatif des véhicules militaires : l'effet Caméléon » (2018, mis à jour 2021)</a> · <a class="lien-consultation" href="#consultation-source" data-consultation="fob-cameleon" aria-haspopup="dialog">Forces Operations Blog, « Le cap du démonstrateur franchi, le camouflage intelligent CAMELEON vise l'aéronautique et le textile » (7 décembre 2021)</a> · <a class="lien-consultation" href="#consultation-source" data-consultation="opex360-loki" aria-haspopup="dialog">Opex360 / Zone Militaire, camouflage LOKI et état de Caméléon–Salamandre (1<sup>er</sup> août 2026)</a></p>
         <h3 id="fibres-securite-sante">4. Aspect technique des fibres dans le domaine de la sécurité — la chaussette, vecteur et indicateur de santé</h3>
         <h4>Santé du pied, confort thermique, furtivité infrarouge : trois axes, trois maturités</h4>
         <p>La prospective militaire se déplace ici du camouflage vers la sécurité de la personne : la sécurité ne consiste plus seulement à <b>masquer une signature</b>, elle consiste aussi à <b>protéger la personne qui porte</b>. La chaussette y devient un <b>vecteur</b> — elle porte le dispositif au plus près du corps — et un <b>indicateur</b> : elle signale un état, avant que le mal ne s'installe. C'est le deuxième sens de « chaussette messagère » : messagère pour le tri, comme le veut le Phare-Chaussette, mais aussi messagère du corps vers celle ou celui qui la porte. Le pied est une interface : il touche le sol, il transpire, il frotte, il a froid le premier et il chauffe le premier. C'est là que l'alerte peut naître le plus tôt.</p>
@@ -6513,9 +6698,9 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
         <article class="fiche-biblio" id="fiche-bensahel">
           <h4>Chloé Bensahel — tisser l'hybride, fibres végétales et fils conducteurs</h4>
           <ul class="biblio-liste">
-            <li>Bensahel, C. (2024). <i>Tisser l'hybride</i> (<i>Weaving Hybridity</i>), exposition personnelle, Palais de Tokyo, Paris, 25 avril – 30 juin 2024, commissariat d'Amandine Nana ; série <i>The Transplants</i> (depuis 2021), tapisseries interactives en fibres végétales (lin, mûrier, ortie) et fils conducteurs, chant byzantin par le chœur La Tempête. <a class="lien-consultation" href="#fiche-source-palais-tokyo-weaving" data-consultation="palais-tokyo-weaving" aria-haspopup="dialog">Fiche de l'exposition au Palais de Tokyo (en anglais)</a></li>
-            <li>Nana, A. (2024, mars). « Entretien avec Chloé Bensahel », Palais de Tokyo. <a class="lien-consultation" href="#fiche-source-palais-tokyo-entretien" data-consultation="palais-tokyo-entretien" aria-haspopup="dialog">L'entretien avec Chloé Bensahel, Palais de Tokyo</a></li>
-            <li>Bensahel, C. (2019). <i>Words Weave Worlds</i>, résidence Jacquard by Google × Google Arts &amp; Culture, exposition <i>Prière de toucher le Fil</i>, Mobilier national, Paris, 16 – 20 octobre 2019. <a class="lien-consultation" href="#fiche-source-mobilier-national" data-consultation="mobilier-national" aria-haspopup="dialog">Fiche de l'exposition au Mobilier national</a></li>
+            <li>Bensahel, C. (2024). <i>Tisser l'hybride</i> (<i>Weaving Hybridity</i>), exposition personnelle, Palais de Tokyo, Paris, 25 avril – 30 juin 2024, commissariat d'Amandine Nana ; série <i>The Transplants</i> (depuis 2021), tapisseries interactives en fibres végétales (lin, mûrier, ortie) et fils conducteurs, chant byzantin par le chœur La Tempête. <a class="lien-consultation" href="#consultation-source" data-consultation="palais-tokyo-weaving" aria-haspopup="dialog">Fiche de l'exposition au Palais de Tokyo (en anglais)</a></li>
+            <li>Nana, A. (2024, mars). « Entretien avec Chloé Bensahel », Palais de Tokyo. <a class="lien-consultation" href="#consultation-source" data-consultation="palais-tokyo-entretien" aria-haspopup="dialog">L'entretien avec Chloé Bensahel, Palais de Tokyo</a></li>
+            <li>Bensahel, C. (2019). <i>Words Weave Worlds</i>, résidence Jacquard by Google × Google Arts &amp; Culture, exposition <i>Prière de toucher le Fil</i>, Mobilier national, Paris, 16 – 20 octobre 2019. <a class="lien-consultation" href="#consultation-source" data-consultation="mobilier-national" aria-haspopup="dialog">Fiche de l'exposition au Mobilier national</a></li>
           </ul>
           <p class="lien-exact"><b>Lien exact avec la recherche :</b> Première artiste-chercheuse de la rubrique <a href="#cadre-nouvelles-fibres" data-scroll="cadre-nouvelles-fibres" data-vue="vue-chapitres">« Découvertes actuelles : nouvelles fibres »</a>, rangée en partie III, chapitre 8 prolongé — le renseignement des fils — avec passerelle au <a href="#chapitre-5" data-chap="4">chapitre 5, typologie des fibres</a>. Ses tapisseries tissées en fibres végétales (lin, mûrier, ortie, plantes invasives) et en fils conducteurs s'illuminent et chantent au toucher : le renseignement est tissé dans la matière, ancêtre sensible du fil signalétique du Phare-Chaussette, et l'hybridité y est pensée avec <a href="#fiche-haraway" data-scroll="fiche-haraway" data-vue="vue-annexes">Donna Haraway</a>, juste au-dessus dans ce rayon. Question ouverte pour la thèse : comment trier, en fin de vie, un textile intelligent devenu mélange de fibre, de conducteur et d'électronique ?</p>
           <p class="mots-cles" aria-label="Mots-clés de la fiche"><span>nouvelles fibres</span><span>fibres intelligentes</span><span>fibres végétales</span><span>lin, mûrier, ortie</span><span>fils conducteurs</span><span>tapisserie interactive</span><span>hybridité</span><span>Palais de Tokyo</span><span>Mobilier national</span></p>
@@ -6535,11 +6720,11 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
         <article class="fiche-biblio" id="fiche-cameleon-salamandre">
           <h4>Caméléon–Salamandre — prospective militaire, fibres caméléons et signature infrarouge</h4>
           <ul class="biblio-liste">
-            <li>Ministère des Armées. « Caméléon – Salamandre », fiche du programme Scorpion la suite, salon Eurosatory : peau active d'écrans pixelisés appliquée sur le blindage du véhicule, logiciel d'intelligence artificielle, camouflage adapté en temps réel à l'environnement. <a class="lien-consultation" href="#fiche-source-defense-cameleon" data-consultation="defense-cameleon" aria-haspopup="dialog">Ministère des Armées, Caméléon – Salamandre</a></li>
-            <li>Direction générale de l'armement (DGA) (2022). <i>Salon Eurosatory 2022, dossier d'information.</i> Rubrique « Salamandre : système de camouflage adaptatif automatique à l'environnement » : technologie Caméléon, pixels hexagonaux, démonstrateur de 3 m² de peau active sur remorque, bariolages en visible et infrarouge, pilotage en couleur et en température. <a class="lien-consultation" href="#fiche-source-dga-eurosatory" data-consultation="dga-eurosatory" aria-haspopup="dialog">Le dossier DGA (PDF)</a></li>
-            <li>IMT Atlantique (2018, mis à jour le 22 novembre 2021). « Camouflage adaptatif des véhicules militaires : l'effet "Caméléon" ». Peau active à cristaux liquides, caméras et capteurs embarqués, algorithme d'analyse d'image, plaques pixelisées ; horizon de plaques souples pour hélicoptères, bateaux, voire treillis. <a class="lien-consultation" href="#fiche-source-imt-cameleon" data-consultation="imt-cameleon" aria-haspopup="dialog">L'article d'IMT Atlantique</a></li>
-            <li>Forces Operations Blog (FOB) (2021, 7 décembre). « Le cap du démonstrateur franchi, le camouflage intelligent CAMELEON vise l'aéronautique et le textile ». Démonstrateur de 3 m² évalué à Satory, visible et bandes infrarouges II et III, refroidissement liquide, pixel souple, fibre fonctionnelle de 7 cm et horizon textile pour le fantassin. <a class="lien-consultation" href="#fiche-source-fob-cameleon" data-consultation="fob-cameleon" aria-haspopup="dialog">L'article de FOB</a></li>
-            <li>Lagneau, L. (2026, 1<sup>er</sup> août). « Le ministère des Armées a lancé un appel d'offres pour se procurer au moins 57 500 systèmes de camouflage LOKI », Opex360 / Zone Militaire. État des lieux : Caméléon–Salamandre, mené par KNDS France, n'est pas encore opérationnel ; en attendant, camouflage multispectral passif LOKI pour véhicules terrestres, signatures proche infrarouge, infrarouge et thermique. <a class="lien-consultation" href="#fiche-source-opex360-loki" data-consultation="opex360-loki" aria-haspopup="dialog">L'article d'Opex360</a></li>
+            <li>Ministère des Armées. « Caméléon – Salamandre », fiche du programme Scorpion la suite, salon Eurosatory : peau active d'écrans pixelisés appliquée sur le blindage du véhicule, logiciel d'intelligence artificielle, camouflage adapté en temps réel à l'environnement. <a class="lien-consultation" href="#consultation-source" data-consultation="defense-cameleon" aria-haspopup="dialog">Ministère des Armées, Caméléon – Salamandre</a></li>
+            <li>Direction générale de l'armement (DGA) (2022). <i>Salon Eurosatory 2022, dossier d'information.</i> Rubrique « Salamandre : système de camouflage adaptatif automatique à l'environnement » : technologie Caméléon, pixels hexagonaux, démonstrateur de 3 m² de peau active sur remorque, bariolages en visible et infrarouge, pilotage en couleur et en température. <a class="lien-consultation" href="#consultation-source" data-consultation="dga-eurosatory" aria-haspopup="dialog">Le dossier DGA (PDF)</a></li>
+            <li>IMT Atlantique (2018, mis à jour le 22 novembre 2021). « Camouflage adaptatif des véhicules militaires : l'effet "Caméléon" ». Peau active à cristaux liquides, caméras et capteurs embarqués, algorithme d'analyse d'image, plaques pixelisées ; horizon de plaques souples pour hélicoptères, bateaux, voire treillis. <a class="lien-consultation" href="#consultation-source" data-consultation="imt-cameleon" aria-haspopup="dialog">L'article d'IMT Atlantique</a></li>
+            <li>Forces Operations Blog (FOB) (2021, 7 décembre). « Le cap du démonstrateur franchi, le camouflage intelligent CAMELEON vise l'aéronautique et le textile ». Démonstrateur de 3 m² évalué à Satory, visible et bandes infrarouges II et III, refroidissement liquide, pixel souple, fibre fonctionnelle de 7 cm et horizon textile pour le fantassin. <a class="lien-consultation" href="#consultation-source" data-consultation="fob-cameleon" aria-haspopup="dialog">L'article de FOB</a></li>
+            <li>Lagneau, L. (2026, 1<sup>er</sup> août). « Le ministère des Armées a lancé un appel d'offres pour se procurer au moins 57 500 systèmes de camouflage LOKI », Opex360 / Zone Militaire. État des lieux : Caméléon–Salamandre, mené par KNDS France, n'est pas encore opérationnel ; en attendant, camouflage multispectral passif LOKI pour véhicules terrestres, signatures proche infrarouge, infrarouge et thermique. <a class="lien-consultation" href="#consultation-source" data-consultation="opex360-loki" aria-haspopup="dialog">L'article d'Opex360</a></li>
           </ul>
           <p class="lien-exact"><b>Lien exact avec la recherche :</b> Troisième repère de la rubrique <a href="#cadre-nouvelles-fibres" data-scroll="cadre-nouvelles-fibres" data-vue="vue-chapitres">« Découvertes actuelles : nouvelles fibres »</a> (partie III, chapitre 8 prolongé), après <a href="#fiche-bensahel" data-scroll="fiche-bensahel" data-vue="vue-annexes">Chloé Bensahel</a> et <a href="#fiche-textiles-intelligents-troyes" data-scroll="fiche-textiles-intelligents-troyes" data-vue="vue-annexes"><i>Textiles intelligents !</i> à Troyes</a> : <a href="#prospective-cameleon" data-scroll="prospective-cameleon" data-vue="vue-chapitres">prospective militaire, fibres caméléons adaptées à nos fils et à nos chaussettes</a>. Le Phare-Chaussette rend la chaussette lisible pour le tri ; la fibre caméléon cherche à la rendre illisible, en réduisant sa signature visuelle et infrarouge. Même question SIC : qui lit le fil, avec quel capteur, dans quel spectre, pour quel usage ? Passerelles au <a href="#chapitre-5" data-chap="4">chapitre 5, typologie des fibres et brouillage du tri</a> — que trier, en fin de vie, d'un textile actif hybride ? — et au <a href="#chapitre-9" data-chap="8">chapitre 9, dispositifs de médiation</a>. Point inscrit à l'agenda : <a href="#calendrier-cameleon" data-scroll="calendrier-cameleon" data-vue="vue-accueil">calendrier, 29 décembre · prospective</a>.</p>
           <p class="mots-cles" aria-label="Mots-clés de la fiche"><span>prospective militaire</span><span>fibres caméléons</span><span>Caméléon</span><span>Salamandre</span><span>peau active</span><span>signature visuelle</span><span>signature infrarouge</span><span>multispectral</span><span>camouflage adaptatif</span><span>DGA</span><span>KNDS France</span><span>lisibilité sélective</span></p>
@@ -6616,7 +6801,7 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
         <article class="fiche-biblio" id="fiche-martinez-geschwind">
           <h4>Victoria Martinez &amp; Britta Geschwind — Ravensbrück, les « chaussettes de sabotage »</h4>
           <ul class="biblio-liste">
-            <li>Martinez, V. &amp; Geschwind, B. (2025, 27 janvier). « Unraveling “Sabotage Socks”: The Materiality of Nazi Concentration Camps in Sweden ». <i>EHRI Document Blog</i> (European Holocaust Research Infrastructure). <a class="lien-consultation" href="#fiche-source-ehri-sabotage" data-consultation="ehri-sabotage" aria-haspopup="dialog">L'article sur le blog EHRI (en anglais)</a></li>
+            <li>Martinez, V. &amp; Geschwind, B. (2025, 27 janvier). « Unraveling “Sabotage Socks”: The Materiality of Nazi Concentration Camps in Sweden ». <i>EHRI Document Blog</i> (European Holocaust Research Infrastructure). <a class="lien-consultation" href="#consultation-source" data-consultation="ehri-sabotage" aria-haspopup="dialog">L'article sur le blog EHRI (en anglais)</a></li>
           </ul>
           <p class="lien-exact"><b>Lien exact avec la recherche :</b> Citée au <a href="#cadre-monnaie-echange" data-scroll="cadre-monnaie-echange" data-vue="vue-chapitres">chapitre 2 prolongé, « Pour la vie, pour la survie : la chaussette messagère devenue monnaie d'échange »</a>. L'article étudie une paire de chaussettes tricotées conservée au musée Kulturen de Lund, dans l'exposition <i>Att överleva – Röster från Ravensbrück</i>, et le témoignage de Zofia D. sur le sabotage par les tricoteuses (<i>Strickerinnen</i>) forcées de produire pour l'armée allemande ; il nuance aussi ce que cette paire précise, en matière soyeuse et reçue comme un cadeau, permet de conclure. C'est la source de référence, et la source critique, de ce passage.</p>
           <p class="mots-cles" aria-label="Mots-clés de la fiche"><span>Ravensbrück</span><span>Strickerinnen</span><span>sabotage</span><span>Kulturen, Lund</span><span>matérialité</span><span>survie</span></p>
@@ -6624,7 +6809,7 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
         <article class="fiche-biblio" id="fiche-ns-zwangsarbeit">
           <h4>Centre de documentation du travail forcé nazi (NS-Zwangsarbeit) — la chaussette</h4>
           <ul class="biblio-liste">
-            <li>Dokumentationszentrum NS-Zwangsarbeit (Berlin). « Sock », série <i>Traces / contained traces of forced labour</i>. <a class="lien-consultation" href="#fiche-source-ns-zwangsarbeit" data-consultation="ns-zwangsarbeit" aria-haspopup="dialog">La page « Sock » du NS-Zwangsarbeit (en anglais)</a></li>
+            <li>Dokumentationszentrum NS-Zwangsarbeit (Berlin). « Sock », série <i>Traces / contained traces of forced labour</i>. <a class="lien-consultation" href="#consultation-source" data-consultation="ns-zwangsarbeit" aria-haspopup="dialog">La page « Sock » du NS-Zwangsarbeit (en anglais)</a></li>
           </ul>
           <p class="lien-exact"><b>Lien exact avec la recherche :</b> Citée au <a href="#cadre-monnaie-echange" data-scroll="cadre-monnaie-echange" data-vue="vue-chapitres">même chapitre 2 prolongé, « Pour la vie, pour la survie »</a>. Source institutionnelle : fabriquer des chaussettes, coudre des sous-vêtements et ressemeler des chaussures faisaient le quotidien de milliers de travailleurs forcés ; le vêtement servait aussi à stigmatiser, et le travail forcé était massif dans l'industrie textile allemande. Elle fonde le cadre historique ; le troc précis dans les camps reste à appuyer sur des témoignages nommés.</p>
           <p class="mots-cles" aria-label="Mots-clés de la fiche"><span>travail forcé</span><span>industrie textile</span><span>stigmatisation par le vêtement</span><span>chaussette</span><span>survie</span></p>
@@ -6658,10 +6843,10 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
       <div class="texte-these">
         <p>Les sources institutionnelles suivies pour la filière, le tri et les volumes — distinctes de la bibliographie des auteurs, ci-dessus.</p>
         <ul class="parties">
-          <li><b>Refashion</b> — veille sur le tri optique et état de l'art 2026 de la filière textile ; données de collecte, de tri et de recyclage. <a class="lien-consultation" href="#fiche-source-refashion" data-consultation="refashion" aria-haspopup="dialog">Refashion, nos champs d'action</a></li>
-          <li><b>ADEME</b> — agence de la transition écologique : déchets textiles, impacts des fibres et des teintures, économie circulaire. <a class="lien-consultation" href="#fiche-source-ademe" data-consultation="ademe" aria-haspopup="dialog">ADEME, agence de la transition écologique</a></li>
-          <li><b>Eurostat</b> — statistiques européennes : production, échanges et déchets textiles à l'échelle de l'Union. <a class="lien-consultation" href="#fiche-source-eurostat" data-consultation="eurostat" aria-haspopup="dialog">Eurostat, statistiques européennes en français</a></li>
-          <li><b>Agence européenne pour l'environnement</b> — état de l'environnement, textiles et économie circulaire en Europe. <a class="lien-consultation" href="#fiche-source-aee-textiles" data-consultation="aee-textiles" aria-haspopup="dialog">Agence européenne pour l'environnement, les déchets textiles en Europe (en anglais)</a></li>
+          <li><b>Refashion</b> — veille sur le tri optique et état de l'art 2026 de la filière textile ; données de collecte, de tri et de recyclage. <a class="lien-consultation" href="#consultation-source" data-consultation="refashion" aria-haspopup="dialog">Refashion, nos champs d'action</a></li>
+          <li><b>ADEME</b> — agence de la transition écologique : déchets textiles, impacts des fibres et des teintures, économie circulaire. <a class="lien-consultation" href="#consultation-source" data-consultation="ademe" aria-haspopup="dialog">ADEME, agence de la transition écologique</a></li>
+          <li><b>Eurostat</b> — statistiques européennes : production, échanges et déchets textiles à l'échelle de l'Union. <a class="lien-consultation" href="#consultation-source" data-consultation="eurostat" aria-haspopup="dialog">Eurostat, statistiques européennes en français</a></li>
+          <li><b>Agence européenne pour l'environnement</b> — état de l'environnement, textiles et économie circulaire en Europe. <a class="lien-consultation" href="#consultation-source" data-consultation="aee-textiles" aria-haspopup="dialog">Agence européenne pour l'environnement, les déchets textiles en Europe (en anglais)</a></li>
         </ul>
         <div class="renvoi"><p>→ <a href="#chapitre-5" data-chap="4">Chapitre 5, fibres, REACH, ADEME et Refashion</a> · <a href="#cadre-pollution" data-scroll="cadre-pollution" data-vue="vue-annexes">Annexe pollution textile</a> · <a href="#cadre-bibliographie" data-scroll="cadre-bibliographie" data-vue="vue-annexes">Retour à la bibliographie</a></p></div>
       </div>
@@ -6673,12 +6858,12 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
       <div class="texte-these">
         <p>Les fonds et collections d'où viennent les images du corpus — séparés de la bibliographie et de la sitographie. Les figures réunies sont dans le corpus, textes d'abord, images ensuite.</p>
         <ul class="parties">
-          <li><b>Gallica / BnF</b> — documents et images numérisés : histoire du vêtement, métiers du fil, presse et culture populaire. <a class="lien-consultation" href="#fiche-source-gallica" data-consultation="gallica" aria-haspopup="dialog">Gallica, bibliothèque numérique de la BnF</a></li>
-          <li><b>Victoria and Albert Museum</b> — collections textiles et vestimentaires, typologies régionales. <a class="lien-consultation" href="#fiche-source-vam" data-consultation="vam" aria-haspopup="dialog">Victoria and Albert Museum, les collections (en anglais)</a></li>
-          <li><b>The Vindolanda Trust / British Museum</b> — vestiges antiques, dont les pièces liées au pied du messager. <a class="lien-consultation" href="#fiche-source-vindolanda" data-consultation="vindolanda" aria-haspopup="dialog">The Vindolanda Trust, collection (en anglais)</a> · <a class="lien-consultation" href="#fiche-source-british-museum" data-consultation="british-museum" aria-haspopup="dialog">British Museum, les tablettes de Vindolanda (en anglais)</a></li>
-          <li><b>CNAM / Musée des arts et métiers</b> — métier Jacquard, cartes perforées et mémoire technique. <a class="lien-consultation" href="#fiche-source-arts-et-metiers" data-consultation="arts-et-metiers" aria-haspopup="dialog">Musée des arts et métiers, modèle du métier original de Jacquard</a></li>
-          <li><b>Science Museum Group Collection</b> — mécanographie, calcul et machines : la filiation du textile au traitement de l'information. <a class="lien-consultation" href="#fiche-source-science-museum" data-consultation="science-museum" aria-haspopup="dialog">Science Museum Group Collection, collection (en anglais)</a></li>
-          <li><b>Wikimedia Commons</b> — images libres, pour les usages contemporains et la culture populaire. <a class="lien-consultation" href="#fiche-source-wikimedia-commons" data-consultation="wikimedia-commons" aria-haspopup="dialog">Wikimedia Commons, médiathèque d'images libres</a></li>
+          <li><b>Gallica / BnF</b> — documents et images numérisés : histoire du vêtement, métiers du fil, presse et culture populaire. <a class="lien-consultation" href="#consultation-source" data-consultation="gallica" aria-haspopup="dialog">Gallica, bibliothèque numérique de la BnF</a></li>
+          <li><b>Victoria and Albert Museum</b> — collections textiles et vestimentaires, typologies régionales. <a class="lien-consultation" href="#consultation-source" data-consultation="vam" aria-haspopup="dialog">Victoria and Albert Museum, les collections (en anglais)</a></li>
+          <li><b>The Vindolanda Trust / British Museum</b> — vestiges antiques, dont les pièces liées au pied du messager. <a class="lien-consultation" href="#consultation-source" data-consultation="vindolanda" aria-haspopup="dialog">The Vindolanda Trust, collection (en anglais)</a> · <a class="lien-consultation" href="#consultation-source" data-consultation="british-museum" aria-haspopup="dialog">British Museum, les tablettes de Vindolanda (en anglais)</a></li>
+          <li><b>CNAM / Musée des arts et métiers</b> — métier Jacquard, cartes perforées et mémoire technique. <a class="lien-consultation" href="#consultation-source" data-consultation="arts-et-metiers" aria-haspopup="dialog">Musée des arts et métiers, modèle du métier original de Jacquard</a></li>
+          <li><b>Science Museum Group Collection</b> — mécanographie, calcul et machines : la filiation du textile au traitement de l'information. <a class="lien-consultation" href="#consultation-source" data-consultation="science-museum" aria-haspopup="dialog">Science Museum Group Collection, collection (en anglais)</a></li>
+          <li><b>Wikimedia Commons</b> — images libres, pour les usages contemporains et la culture populaire. <a class="lien-consultation" href="#consultation-source" data-consultation="wikimedia-commons" aria-haspopup="dialog">Wikimedia Commons, médiathèque d'images libres</a></li>
         </ul>
         <div class="renvoi"><p>→ <a href="#vue-images" data-aller="vue-images">Le corpus : les textes, puis les images</a> · <a href="#partie1-fil-code" data-scroll="partie1-fil-code" data-vue="vue-chapitres">Partie I, du fil tisseur à l'information codée</a> · <a href="#cadre-bibliographie" data-scroll="cadre-bibliographie" data-vue="vue-annexes">Retour à la bibliographie</a></p></div>
       </div>
@@ -6744,7 +6929,7 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
       <h2>♻️ Pollution textile : 70 tonnes par jour au Ghana</h2>
       <div class="ligne-btn retour-origine-ligne"><a class="btn btn-terre" href="#vue-chapitres" data-retour-origine>↩ Retour à la page où vous étiez : le chapitre 5</a></div>
       <p>Ces textes sont des annexes à la thèse. Ils rendent visible, en images simples, le volume des déchets textiles dont parle le chapitre 5 (fibres et brouillage du tri), et ils retrouvent le mot pollution dans tout le texte.</p>
-      <p><b>Le pays, vérifié : le Ghana, à Accra, au marché de Kantamanto.</b> Solomon Noi, responsable du service des déchets d'Accra, estime que 100 tonnes de vêtements quittent chaque jour le marché comme déchets ; la ville n'en collecte et n'en traite que 30 tonnes. Les <b>70 tonnes restantes</b> finissent, chaque jour, dans les décharges, les égouts, les lagunes, les zones humides et la mer. <span class="petit">Source : Unearthed / Greenpeace Africa, « UK brands found in ‘fast fashion graveyard’ in African conservation area », 18 juin 2025 — <a class="lien-consultation" href="#fiche-source-unearthed-ghana" data-consultation="unearthed-ghana" aria-haspopup="dialog">l'enquête d'Unearthed / Greenpeace Africa (en anglais)</a>. Le reportage de France 24 du 19 janvier 2022, « Le Ghana confronté au fléau de la pollution textile », montrait déjà Accra et les vêtements usagés sur la plage (Fig. 15 et 16).</span></p>
+      <p><b>Le pays, vérifié : le Ghana, à Accra, au marché de Kantamanto.</b> Solomon Noi, responsable du service des déchets d'Accra, estime que 100 tonnes de vêtements quittent chaque jour le marché comme déchets ; la ville n'en collecte et n'en traite que 30 tonnes. Les <b>70 tonnes restantes</b> finissent, chaque jour, dans les décharges, les égouts, les lagunes, les zones humides et la mer. <span class="petit">Source : Unearthed / Greenpeace Africa, « UK brands found in ‘fast fashion graveyard’ in African conservation area », 18 juin 2025 — <a class="lien-consultation" href="#consultation-source" data-consultation="unearthed-ghana" aria-haspopup="dialog">l'enquête d'Unearthed / Greenpeace Africa (en anglais)</a>. Le reportage de France 24 du 19 janvier 2022, « Le Ghana confronté au fléau de la pollution textile », montrait déjà Accra et les vêtements usagés sur la plage (Fig. 15 et 16).</span></p>
       <h3>En une journée, à Accra (Ghana) : 70 tonnes de déchets textiles déjetées</h3>
       <div class="chiffres">
         <div class="chiffre"><b>470 à 700 m³</b><span>en vrac, dans des sacs ou des bennes classiques (environ 550 m³ en moyenne)</span></div>
@@ -6914,7 +7099,7 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
         <ul>
           <li><a href="#cadre-maquette" data-scroll="cadre-maquette" data-vue="vue-chapitres">Maquette du manuscrit : Des fils aux chaussettes, introduction, 3 parties, 6 chapitres, conclusion, annexes, soutenance</a></li>
           <li><a href="#cadre-sommaire" data-scroll="cadre-sommaire" data-vue="vue-chapitres">Sommaire : 3 parties, 9 chapitres</a></li>
-          <li><a href="#cadre-introduction" data-scroll="cadre-introduction" data-vue="vue-chapitres">Introduction générale : problématique, état de l'art, corpus, méthodologie, jalons</a><br><a href="#cadrage-outils" data-scroll="cadrage-outils" data-vue="vue-chapitres">Le chapitre des outils utilisés : sur le terrain, sur la toile, dans les musées, les témoignages — archéologie et géologie de la méthode, étude in situ, voyage dans le temps</a></li>
+          <li><a href="#cadre-introduction" data-scroll="cadre-introduction" data-vue="vue-chapitres">Introduction générale : problématique, état de l'art, corpus, méthodologie, jalons</a><br><a href="#cadrage-hypotheses" data-scroll="cadrage-hypotheses" data-vue="vue-chapitres">Hypothèses de la thèse, H1 à H4 : les usages de la chaussette ; l'IA comme aide, pas comme verdict ; la clarté sur le terrain ; la filiation du codage, fil, Jacquard et IA</a> · <a href="#cadrage-h1" data-scroll="cadrage-h1" data-vue="vue-chapitres">H1</a> · <a href="#cadrage-h2" data-scroll="cadrage-h2" data-vue="vue-chapitres">H2</a> · <a href="#cadrage-h3" data-scroll="cadrage-h3" data-vue="vue-chapitres">H3</a> · <a href="#cadrage-h4" data-scroll="cadrage-h4" data-vue="vue-chapitres">H4</a><br><a href="#cadrage-outils" data-scroll="cadrage-outils" data-vue="vue-chapitres">Le chapitre des outils utilisés : sur le terrain, sur la toile, dans les musées, les témoignages — archéologie et géologie de la méthode, étude in situ, voyage dans le temps</a></li>
           <li>Partie I — Archéologie, histoire et sémiotique du fil :
             <a href="#chapitre-1" data-chap="0">Chapitre 1, aux origines de la maille et du fil</a> ·
             <a href="#chapitre-2" data-chap="1">Chapitre 2, codes, normes et circulations symboliques</a> ·
@@ -7018,7 +7203,7 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
     <div class="cadre" id="cadre-jeux-intro">
       <span class="etiquette">🎲 Jeux et exercices</span>
       <h2>Comprendre la thèse en jouant</h2>
-      <p><b>C’est cela, la « médiation » :</b> un jeu, une écoute ou un échange qui aide à comprendre, sans lire toute la thèse. Ici, d'abord le grand jeu « Le Fil du doute », où Lumina fait le tour du monde en triant les chaussettes orphelines, puis quatre petits exercices : retrouver les paires de chaussettes, répondre au quiz, choisir les gestes qui protègent la planète, et découvrir combien on économise en raccommodant une chaussette.</p>
+      <p><b>C’est cela, la « médiation » :</b> un jeu, une écoute ou un échange qui aide à comprendre, sans lire toute la thèse. Ici, d'abord le grand jeu « Le Fil du doute », où Lumina fait le tour du monde en triant les chaussettes orphelines, puis quatre petits exercices : retrouver les paires de chaussettes, répondre au quiz, choisir les gestes qui protègent la planète, et découvrir combien on économise en raccommodant une chaussette. C'est aussi l'<a href="#cadrage-h3" data-scroll="cadrage-h3" data-vue="vue-chapitres">hypothèse H3, la clarté sur le terrain</a> : des consignes simples et visibles, reliées à l'histoire du fil, pour trier plus durablement.</p>
     </div>
     <div class="cadre" id="cadre-lumina-jeu" data-no-i18n>
       <span class="etiquette">Le grand jeu de Lumina</span>
@@ -7237,7 +7422,7 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
         </div>
       </div>
       <p class="score" id="eco-score" aria-live="polite"></p>
-      <p class="eco-sources">Les chiffres sont des ordres de grandeur : ils changent selon la fibre et le pays de fabrication. Sources : ADEME / Ecobalyse 2024 pour l’empreinte eau, étude WRAP pour la durée de vie, chiffres ICAC 2018–2022 pour les pesticides du coton. <a class="lien-consultation" href="#fiche-source-agences-eau-empreinte" data-consultation="agences-eau-empreinte" aria-haspopup="dialog">Empreinte eau, ADEME et Agences de l’eau</a> · <a class="lien-consultation" href="#fiche-source-kingly-eau" data-consultation="kingly-eau" aria-haspopup="dialog">375 litres d’eau par paire de chaussettes, estimation BCome (en anglais)</a></p>
+      <p class="eco-sources">Les chiffres sont des ordres de grandeur : ils changent selon la fibre et le pays de fabrication. Sources : ADEME / Ecobalyse 2024 pour l’empreinte eau, étude WRAP pour la durée de vie, chiffres ICAC 2018–2022 pour les pesticides du coton. <a class="lien-consultation" href="#consultation-source" data-consultation="agences-eau-empreinte" aria-haspopup="dialog">Empreinte eau, ADEME et Agences de l’eau</a> · <a class="lien-consultation" href="#consultation-source" data-consultation="kingly-eau" aria-haspopup="dialog">375 litres d’eau par paire de chaussettes, estimation BCome (en anglais)</a></p>
     </div>
 
     <div class="barre-page"><a class="lien-retour" href="#vue-accueil" data-aller="vue-accueil">⌂ Retour à l’accueil</a><button class="btn-radio ouvrir-radio" type="button" data-radio-page="vue-jeu" aria-label="Lire toute cette page en entier">🔊</button><a class="lien-retour" href="#vue-images" data-aller="vue-images">Page suivante : Corpus, textes et images →</a></div>
@@ -7404,7 +7589,7 @@ header .in>div:not(.langue-choix):not(.liens-calendrier-haut){
       <div class="texte-these">
         <p><b>Les couleurs</b> se lisent dans la lumière visible : le faisceau distingue le rouge terre du bleu nuit, le crème du doré. <b>Les matières</b> se lisent surtout dans le proche infrarouge (NIR) : le coton, la laine et le polyester n'y renvoient pas la même signature.</p>
         <p>Mais une chaussette est un objet <b>mou et mélangé</b> : elle se plie, elle se froisse, ses fibres sont entremêlées, et les teintures très foncées absorbent la lumière au lieu de la renvoyer. La machine hésite alors — elle donne un résultat avec une <b>confiance</b> plus ou moins grande. C'est pour cela que la thèse propose de <b>renseigner les fils</b> dès la fabrication : si l'information voyage avec la chaussette, le tri n'a plus à deviner.</p>
-        <div class="renvoi"><p>🎓 <a href="#chapitre-7" data-chap="6">Chapitre 7, lisibilité des textiles déformables et limites techniques</a> · <a href="#chapitre-5" data-chap="4">Chapitre 5, typologie des fibres et brouillage du tri</a> · <a href="#cadre-dictionnaire" data-scroll="cadre-dictionnaire" data-vue="vue-annexes">NIR au dictionnaire de la thèse</a></p></div>
+        <div class="renvoi"><p>🎓 <a href="#cadrage-h2" data-scroll="cadrage-h2" data-vue="vue-chapitres">Lire H2, l'IA comme aide, pas comme verdict</a> · <a href="#chapitre-7" data-chap="6">Chapitre 7, lisibilité des textiles déformables et limites techniques</a> · <a href="#chapitre-5" data-chap="4">Chapitre 5, typologie des fibres et brouillage du tri</a> · <a href="#cadre-dictionnaire" data-scroll="cadre-dictionnaire" data-vue="vue-annexes">NIR au dictionnaire de la thèse</a></p></div>
       </div>
     </div>
 
@@ -12891,6 +13076,7 @@ var DESTINATIONS=[
   vue:"vue-chapitres",cible:"cadre-maquette"},
  {mots:["introduction generale","introduction"],vue:"vue-chapitres",cible:"cadre-introduction"},
  {mots:["problematique","questions de recherche"],vue:"vue-chapitres",cible:"cadrage-problematique"},
+ {mots:["hypotheses","hypothese","h1","h2","h3","h4","hypotheses de la these"],vue:"vue-chapitres",cible:"cadrage-hypotheses"},
  {mots:["etat de l art"],vue:"vue-chapitres",cible:"cadrage-etat-art"},
  {mots:["methodologie","methodology"],vue:"vue-chapitres",cible:"cadrage-methodologie"},
  {mots:["agenda","planning"],vue:"vue-chapitres",cible:"agenda-planning"},
