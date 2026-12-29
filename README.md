@@ -128,3 +128,5 @@ Version du 29 décembre 2026 (fin de matinée, suite) : journal de bord avec fic
 Version du 29 décembre 2026, fin de matinée : jeu Lumina et les Chaussettes Orphelines développé visuellement, tour du monde, petit soleil, haut-parleur jaune visible au début de chaque chapitre, vouvoiement, consultations des sources dans le site.
 
 Version du 29 décembre 2026, fin de matinée (suite) : page Jeux réparée — le jeu s'ouvre directement, sans fenêtre vide — et jeu renommé « Le Fil du doute », Lumina et les chaussettes orphelines en sous-titre, tour du monde, petit soleil, vouvoiement.
+
+Version du 29 décembre 2026, midi : typo noire sur fonds clairs (audit des contrastes), bouton « Hiver » écrit comme les autres saisons, boutons réduits, chevauchements haut-parleurs/badge/boutons corrigés ; jeu « Le Fil du doute » et page Jeux réparée.
