@@ -104,3 +104,5 @@ Lumina un peu plus grande, cercle avec ses satellites remis en place autour d'el
 Navigation unique : double navigation retirée, une seule navigation principale conservée (29 décembre 2026).
 
 Navigation en forme de ferme et de tableau : navigation principale du bas en cadre tableau (29 décembre 2026).
+
+Frame fixe : parties fixes en haut, en bas, à gauche et à droite (29 décembre 2026).

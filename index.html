@@ -1100,6 +1100,74 @@ body.lecteur-ouvert .retour-texte{bottom:calc(242px + max(env(safe-area-inset-bo
   .retour-texte{bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
   nav.bas.ferme-tableau a{font-size:10px}
 }
+
+
+:root{--frame-post:30px;--frame-haut:58px;
+  --frame-x:max(0px,calc(50vw - 380px - var(--frame-post)))}
+@media(min-width:700px){:root{--frame-post:48px}}
+html{scroll-padding-top:calc(var(--frame-haut) + 14px)}
+body{padding-top:calc(var(--frame-haut) + 6px);
+  padding-left:calc(var(--frame-post) + 2px);
+  padding-right:calc(var(--frame-post) + 2px)}
+main [id],header .portail-lumina{scroll-margin-top:calc(var(--frame-haut) + 14px)!important}
+
+header .in{position:fixed;top:0;left:var(--frame-x);right:var(--frame-x);z-index:44;
+  height:var(--frame-haut);max-width:none;margin:0;padding:6px 12px;
+  flex-wrap:nowrap;gap:8px;
+  background:
+    repeating-linear-gradient(90deg,rgba(255,255,255,.13) 0 7px,transparent 7px 14px),
+    repeating-linear-gradient(0deg,transparent 0 16px,rgba(107,68,35,.18) 16px 18px),
+    linear-gradient(180deg,#f4e0ba,#e9cb96);
+  border-bottom:3.5px solid #6b4423;
+  box-shadow:0 4px 14px rgba(61,42,22,.22)}
+header .titre{font-size:24px}
+@media(max-width:640px){
+  header .in{padding:6px 8px;gap:6px}
+  header .titre{font-size:21px}
+  header .ecouter.radio,header .btn-parler{font-size:12px;padding:7px 10px}
+}
+
+.frame-poste{position:fixed;top:var(--frame-haut);width:var(--frame-post);z-index:43;
+  bottom:calc(94px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;
+  padding:10px 0;overflow:hidden;
+  background:
+    repeating-linear-gradient(0deg,rgba(255,255,255,.13) 0 7px,transparent 7px 14px),
+    repeating-linear-gradient(90deg,transparent 0 16px,rgba(107,68,35,.20) 16px 18px),
+    linear-gradient(90deg,#e9cb96,#f4e0ba 55%,#e9cb96)}
+.frame-gauche{left:var(--frame-x);border-right:3.5px solid #6b4423;
+  box-shadow:4px 0 14px rgba(61,42,22,.16)}
+.frame-droite{right:var(--frame-x);border-left:3.5px solid #6b4423;
+  box-shadow:-4px 0 14px rgba(61,42,22,.16)}
+
+.frame-poste::before{content:"";position:absolute;top:8px;bottom:8px;
+  border-left:2.5px dashed rgba(164,74,40,.55)}
+.frame-gauche::before{right:5px}
+.frame-droite::before{left:5px}
+
+.frame-medaille{position:relative;z-index:1;flex:none;width:22px;height:22px;border-radius:50%;
+  background:#fffdf7;border:2px solid #8a5a2b;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 2px 5px rgba(61,42,22,.30)}
+.frame-medaille svg{width:14px;height:14px;display:block}
+@media(min-width:700px){
+  .frame-medaille{width:30px;height:30px}
+  .frame-medaille svg{width:19px;height:19px}
+}
+@media(max-height:560px){.frame-medaille.sup{display:none}}
+
+button.frame-haut{width:26px;height:26px;padding:0;cursor:pointer;
+  color:#9c4525;font-family:"Baloo 2",sans-serif;font-weight:800;font-size:15px;line-height:1}
+button.frame-haut:active{transform:scale(.94)}
+@media(min-width:700px){button.frame-haut{width:34px;height:34px;font-size:18px}}
+
+nav.bas.ferme-tableau{left:var(--frame-x);right:var(--frame-x);padding-left:0;padding-right:0}
+nav.bas.ferme-tableau .ferme-toit,nav.bas.ferme-tableau .in{max-width:none}
+nav.bas.ferme-tableau .in{border-radius:0}
+
+.lumina-toujours{right:calc(var(--frame-x) + var(--frame-post) + 3px)}
+.retour-texte{left:calc(var(--frame-x) + var(--frame-post) + 8px);
+  max-width:min(440px,calc(100vw - 2*var(--frame-post) - 118px))}
+#lecteur-barre{width:min(744px,calc(100vw - 2*var(--frame-post) - 16px))}
 </style>
 </head>
 <body>
@@ -2699,6 +2767,24 @@ Note méthodologique : les sources du carnet fournies ici ne contiennent pas l�
     <a href="#vue-images" data-aller="vue-images"><span class="ico"><svg class="ico-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C10 4.4 7 4 4 4.6v13c3-.6 6-.2 8 1.4 2-1.6 5-2 8-1.4v-13C17 4 14 4.4 12 6z" fill="#fff" stroke="#1f3a5f" stroke-width="2" stroke-linejoin="round"/><path d="M12 6v13" stroke="#c25e3a" stroke-width="2"/><path d="M6.5 8c1.5-.2 2.8 0 4 .7M6.5 11.5c1.5-.2 2.8 0 4 .7M13.5 8.7c1.2-.7 2.5-.9 4-.7M13.5 12.2c1.2-.7 2.5-.9 4-.7" stroke="#5a6a7d" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg></span>Corpus</a>
   </div>
 </nav>
+
+
+<aside class="frame-poste frame-gauche" data-no-i18n aria-label="Montant gauche de la frame">
+  <button class="frame-medaille frame-haut" id="btn-haut-frame" type="button" aria-label="Haut de page — Back to top">↑</button>
+  <span class="frame-medaille" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M16 5h16v19c0 4 2.4 6.4 5 8.8 2.8 2.8 3.2 7.4.4 10.6C34.6 46.6 29.6 47.8 25.6 46L16 41.4c-2.4-1.2-3.6-3.2-3.6-5.8V5z" fill="#17967f" transform="translate(2,-2)"/><path d="M18 12h16M18 18h16" stroke="#fff" stroke-width="3.6" transform="translate(2,-2)"/></svg></span>
+  <span class="frame-medaille" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 4l5.6 12.4L43 18l-10 9 2.8 13.4L24 33.8l-11.8 6.6L15 27 5 18l13.4-1.6z" fill="#f2b63c" stroke="#b57d16" stroke-width="2" stroke-linejoin="round"/></svg></span>
+  <span class="frame-medaille sup" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M40 6C24 8 11 18 9 34c-1 5 1 8 1 8s1-9 7-16C11 36 14 42 14 42c16-2 26-17 26-36z" fill="#12806f"/><path d="M12 40C20 28 29 19 38 11" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg></span>
+  <span class="frame-medaille sup" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17" fill="#d99a26"/><circle cx="24" cy="24" r="12.5" fill="none" stroke="#fff" stroke-width="2.4"/><circle cx="19" cy="19" r="2.6" fill="#fff"/><circle cx="29" cy="19" r="2.6" fill="#fff"/><circle cx="19" cy="29" r="2.6" fill="#fff"/><circle cx="29" cy="29" r="2.6" fill="#fff"/></svg></span>
+  <span class="frame-medaille sup" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="21" cy="24" r="15" fill="#c2527d"/><path d="M8 18c8 5 18 5 26 0M7 27c9 5 19 5 28 0M11 12c6 9 14 17 22 22M31 11C25 20 17 28 10 33" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M34 34c5 1 7 4 6 8" fill="none" stroke="#c2527d" stroke-width="3" stroke-linecap="round"/></svg></span>
+</aside>
+<aside class="frame-poste frame-droite" data-no-i18n aria-hidden="true">
+  <span class="frame-medaille"><svg viewBox="0 0 48 48"><path d="M24 4c7 10 13 17 13 25a13 13 0 1 1-26 0c0-8 6-15 13-25z" fill="#3a9ad9"/><path d="M17 28a7 7 0 0 0 5 8" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg></span>
+  <span class="frame-medaille"><svg viewBox="0 0 48 48"><path d="M4 14h24v20H4z" fill="#2b5ea7"/><path d="M28 20h9l7 7v7H28z" fill="#c25e3a"/><path d="M31 23h5l4 4h-9z" fill="#d9ecff"/><circle cx="13" cy="37" r="5" fill="#1e2a3a"/><circle cx="13" cy="37" r="2" fill="#fff"/><circle cx="35" cy="37" r="5" fill="#1e2a3a"/><circle cx="35" cy="37" r="2" fill="#fff"/></svg></span>
+  <span class="frame-medaille sup"><svg viewBox="0 0 48 48"><path d="M18 8h12v7l4 5v18a5 5 0 0 1-5 5H19a5 5 0 0 1-5-5V20l4-5z" fill="#6d4fa1"/><path d="M14 28c5-4 9 3 14 0 3-2 5-1 6 0v10a5 5 0 0 1-5 5H19a5 5 0 0 1-5-5z" fill="#9b7ed4"/><rect x="17" y="4" width="14" height="6" rx="2" fill="#1f3a5f"/></svg></span>
+  <span class="frame-medaille sup"><svg viewBox="0 0 48 48"><path d="M16 5h16v19c0 4 2.4 6.4 5 8.8 2.8 2.8 3.2 7.4.4 10.6C34.6 46.6 29.6 47.8 25.6 46L16 41.4c-2.4-1.2-3.6-3.2-3.6-5.8V5z" fill="#c25e3a" transform="translate(2,-2)"/><path d="M18 12h16M18 18h16" stroke="#fff" stroke-width="3.6" transform="translate(2,-2)"/></svg></span>
+  <span class="frame-medaille sup"><svg viewBox="0 0 48 48"><path d="M24 4l5.6 12.4L43 18l-10 9 2.8 13.4L24 33.8l-11.8 6.6L15 27 5 18l13.4-1.6z" fill="#f2b63c" stroke="#b57d16" stroke-width="2" stroke-linejoin="round"/></svg></span>
+  <span class="frame-medaille sup"><svg viewBox="0 0 48 48"><path d="M40 6C24 8 11 18 9 34c-1 5 1 8 1 8s1-9 7-16C11 36 14 42 14 42c16-2 26-17 26-36z" fill="#12806f"/><path d="M12 40C20 28 29 19 38 11" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg></span>
+</aside>
 
 
 <a href="#cadre-lumina-jour" class="lumina-toujours" data-scroll="cadre-lumina-jour"
@@ -6497,7 +6583,7 @@ function sansDessins(s){
 var A_SAUTER="script,style,nav,input,textarea,select,.mini-radio,.barre-page,.btn-radio,"+
   ".btn-voix,.ouvrir-radio,.langue-choix,.lumina-toujours,#retour-texte,#lecteur-barre,"+
   "#panneau-voix,#lecteur-annonce,.guide-barre,.tourniquet,.filtres,.agenda-bascule,"+
-  ".agenda-nav,.phare-branches,.saisons-btns,.voile";
+  ".agenda-nav,.phare-branches,.saisons-btns,.voile,.frame-poste";
 var BLOCS={P:1,LI:1,H1:1,H2:1,H3:1,H4:1,H5:1,H6:1,DIV:1,SECTION:1,ARTICLE:1,DETAILS:1,
   SUMMARY:1,FIGURE:1,FIGCAPTION:1,OL:1,UL:1,BLOCKQUOTE:1,FOOTER:1,HEADER:1,TR:1};
 function recueillir(noeud,racine,sortie){
@@ -7421,6 +7507,19 @@ etiqueterGrandsBoutons();
     }else{
       try{dit(document.execCommand("copy"));}catch(e){dit(false);}
     }
+  });
+})();
+</script>
+
+<script>
+/* la frame : le bouton « Haut de page », sur le montant de gauche,
+   ramène au début du centre, sans changer de page */
+(function(){
+  var b=document.getElementById("btn-haut-frame");
+  if(!b)return;
+  b.addEventListener("click",function(){
+    var doux=!window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({top:0,behavior:doux?"smooth":"auto"});
   });
 })();
 </script>
