@@ -124,3 +124,7 @@ Version du 29 décembre 2026 (fin de matinée) : 70 tonnes par jour sourcées au
 Version du 29 décembre 2026 (milieu de matinée) : fil soignant et vêtement-infirmier (détecter et traiter), liens extérieurs interdits — consultations des sources dans le site même, indications techniques retirées des pages, chaque bloc interactif.
 
 Version du 29 décembre 2026 (fin de matinée, suite) : journal de bord avec fiche et illustration, renseignements techniques (images générées à l'aide de l'IA, téléphone Samsung Galaxy S24, outils et applications), chapitre des outils utilisés sur le terrain, sur la toile, dans les musées et les témoignages.
+
+Version du 29 décembre 2026, fin de matinée : jeu Lumina et les Chaussettes Orphelines développé visuellement, tour du monde, petit soleil, haut-parleur jaune visible au début de chaque chapitre, vouvoiement, consultations des sources dans le site.
+
+Version du 29 décembre 2026, fin de matinée (suite) : page Jeux réparée — le jeu s'ouvre directement, sans fenêtre vide — et jeu renommé « Le Fil du doute », Lumina et les chaussettes orphelines en sous-titre, tour du monde, petit soleil, vouvoiement.
