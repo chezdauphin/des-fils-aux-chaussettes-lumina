@@ -110,3 +110,5 @@ Frame fixe : parties fixes en haut, en bas, à gauche et à droite (29 décembre
 Installation Android : bouton « Installer l'application », icône de l'application et instructions d'installation sur le portable Android (29 décembre 2026).
 
 Corrections reprises : aucune aventure de Nathalie, aucune météo, aucun Théo ni Villa Notilus dans la thèse ; Fig. 27 « Chaussettes-personnages » (29 décembre 2026).
+
+Proposition pour l'école doctorale 139 (ED 139) : correction en profondeur des petites phrases, proposition de thèse à destination du CNU 71 · ED 139, Université Paris Nanterre (29 décembre 2026).
