@@ -4,7 +4,7 @@
   "education",
   "books"
  ],
- "description": "Application de la thèse de Nathalie Courtaux Dauphin (2026, ED 139, Université Paris Nanterre) : sémiotique de la chaussette, mots et fils, économie circulaire et IA, avec Lumina au centre des échanges.",
+ "description": "Application de la proposition de thèse de Nathalie Courtaux Dauphin pour l'école doctorale 139 (ED 139), Université Paris Nanterre, 2026 : sémiotique de la chaussette, mots et fils, économie circulaire et IA, avec Lumina au centre des échanges.",
  "dir": "ltr",
  "display": "standalone",
  "display_override": [
@@ -45,11 +45,11 @@
  ],
  "id": "./index.html",
  "lang": "fr",
- "name": "Thèse Lumina",
+ "name": "Proposition de thèse Lumina",
  "orientation": "portrait",
  "prefer_related_applications": false,
  "scope": "./",
- "short_name": "Thèse Lumina",
+ "short_name": "Proposition Lumina",
  "shortcuts": [
   {
    "icons": [

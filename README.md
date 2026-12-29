@@ -114,3 +114,5 @@ Corrections reprises : aucune aventure de Nathalie, aucune météo, aucun Théo 
 Proposition pour l'école doctorale 139 (ED 139) : correction en profondeur des petites phrases, proposition de thèse à destination du CNU 71 · ED 139, Université Paris Nanterre (29 décembre 2026).
 
 Frame centre : le texte se déroule dans l'espace au centre du cadre, entre le menu du haut fixe, le menu du bas fixe et les colonnes fixes de gauche et de droite ; le texte ne passe plus sous le menu du bas (29 décembre 2026).
+
+Version bêta française : fond noir léger à trame, écriture blanche, présentation aérée et épurée, date permanente dans le menu du haut fixe, défilement automatique arrêtable, un seul son à la fois, calibres Gutenberg (titres relevés d'un corps, boutons du bas en Helvetica/Arial gras), petit haut-parleur seul pour écouter, encyclopédie de la chaussette, planche « Des fils aux chaussettes » en introduction avec cases interactives, annexe « Perturbateurs du recyclage — bonneterie » au chapitre 5, menu déroulant « Choisis ta langue » avec drapeaux (français et anglais actifs en bêta, autres langues en page en travaux) (29 décembre 2026).
